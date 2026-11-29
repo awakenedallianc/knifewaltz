@@ -667,8 +667,8 @@
   ]
  },
  "SI_F": {
-  "state": "NORMAL",
-  "since": "2026-11-14",
+  "state": "KNIFE_FALLING",
+  "since": "2026-11-30",
   "events": [
    {
     "d": "2026-10-31",
@@ -693,6 +693,12 @@
     "from": "CATCH",
     "to": "NORMAL",
     "note": "跌破接刀日低点（X-STOP）"
+   },
+   {
+    "d": "2026-11-30",
+    "from": "NORMAL",
+    "to": "KNIFE_FALLING",
+    "note": "刀落：dd52 -62.02% / 10日 -12.55%"
    }
   ],
   "catch_ref_price": 52.220001220703125,
@@ -1190,8 +1196,8 @@
   "expires": "2026-12-15"
  },
  "OJ_F": {
-  "state": "NORMAL",
-  "since": "2026-11-14",
+  "state": "KNIFE_FALLING",
+  "since": "2026-11-30",
   "events": [
    {
     "d": "2026-10-31",
@@ -1216,6 +1222,12 @@
     "from": "CATCH",
     "to": "NORMAL",
     "note": "跌破接刀日低点（X-STOP）"
+   },
+   {
+    "d": "2026-11-30",
+    "from": "NORMAL",
+    "to": "KNIFE_FALLING",
+    "note": "刀落：dd52 -48.46% / 10日 -12.38%"
    }
   ],
   "catch_ref_price": 1.435,
