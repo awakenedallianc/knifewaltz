@@ -740,7 +740,7 @@
   "events": []
  },
  "PL_F": {
-  "state": "KNIFE_FALLING",
+  "state": "STABILIZING",
   "since": "2026-11-29",
   "events": [
    {
@@ -772,6 +772,12 @@
     "from": "NORMAL",
     "to": "KNIFE_FALLING",
     "note": "刀落：dd52 -53.94% / 10日 -13.45%"
+   },
+   {
+    "d": "2026-11-29",
+    "from": "KNIFE_FALLING",
+    "to": "STABILIZING",
+    "note": "checklist 2/5"
    }
   ],
   "catch_ref_price": 1576.800048828125,
