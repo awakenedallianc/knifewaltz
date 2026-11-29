@@ -36,7 +36,7 @@
  },
  "BSX": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-11-29",
   "clear_streak": 0,
   "top_headline": "Is Penumbra (PEN) Fully Priced After The $7.66B Deal Funding?"
@@ -148,7 +148,7 @@
  },
  "PL_F": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-11-29",
   "clear_streak": 0,
   "top_headline": "NYMEX: Precious Metals Prices - 27-11-26 - Armenpress"
@@ -421,7 +421,7 @@
  },
  "WDC": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-11-29",
   "clear_streak": 0,
   "top_headline": "Western Digital Stock Gets A Lift From AI Storage Demand"
