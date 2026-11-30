@@ -16738,6 +16738,108 @@
   "settled": false
  },
  {
+  "id": "S-CATCH:0881_HK:2026-11-30",
+  "kind": "S-CATCH",
+  "symbol": "0881_HK",
+  "date": "2026-11-30",
+  "trigger_px": 1.6950000524520874,
+  "stop_price": 1.63,
+  "features": {
+   "dd52w": -86.88,
+   "dd250": -86.88,
+   "ret10": -10.08,
+   "rsi14": 20.0,
+   "vol_ratio": 0.66,
+   "close_pos": 0.87,
+   "falling": false,
+   "capitulation": false,
+   "hammer": false,
+   "checklist": {
+    "reversal_day": false,
+    "no_new_low_3d": true,
+    "vol_compress": true,
+    "gate_ok": true,
+    "rsi_divergence": false
+   },
+   "checklist_n": 3,
+   "tier_time": "B",
+   "days_from_peak": 778,
+   "stop_price": 1.63,
+   "last_date": "2026-11-30",
+   "cls": "equity_single",
+   "tier": "T2C",
+   "state": "CATCH",
+   "score_parts": {
+    "fall_40": 27.3,
+    "capitulation_20": 0.0,
+    "checklist_20": 12.0,
+    "gate_20": 20.0
+   }
+  },
+  "score": 59,
+  "market": {
+   "blade_index": 14,
+   "gate_state": "FLIP_BACK",
+   "vix": 23.809999465942383,
+   "vix_ratio": 0.9995801751045358
+  },
+  "jev": {
+   "news_heat": null,
+   "catch_prior": 0.38,
+   "outcome_defs": {
+    "p_terminal": "180 日内 X-EVENT 或较 veto 日再跌 90%",
+    "heat": "|5 日前向收益|>=2×ATR14%",
+    "catch_prior": "该笔 CATCH 按 A 档退出规则胜负"
+   }
+  },
+  "params_version": "v1.2-preregistered",
+  "engine_sha": "69e75ef468979668",
+  "features_sha": "7dc506c6d10c4910",
+  "realized": {
+   "ledger_ref": "0881.HK@2026-11-30"
+  },
+  "settled": false,
+  "stier": {
+   "rules_version": "s1",
+   "admitted": false,
+   "status": null,
+   "soft_score": 0.506,
+   "hard_pass": {
+    "H1": true,
+    "H2": false,
+    "H3": true,
+    "H4": true,
+    "H5": false,
+    "H6": true,
+    "H7": false,
+    "H8": false
+   },
+   "shadow": {
+    "H9": {
+     "would_block": true,
+     "lr": 1.0,
+     "grade": "线索"
+    },
+    "H10": {
+     "would_block": false,
+     "flip_back_age_days": 3
+    },
+    "H11": {
+     "would_block": false,
+     "close_pos": 0.87
+    }
+   },
+   "slice": {
+    "key": "None|FLIP_BACK|B|none|equity_single",
+    "lr": 1.0,
+    "n": 0,
+    "wins": 0,
+    "wilson95": null,
+    "grade": "线索"
+   }
+  }
+ },
+ {
   "id": "S-FALL:OJ_F:2026-11-30",
   "kind": "S-FALL",
   "symbol": "OJ_F",

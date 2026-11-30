@@ -667,7 +667,7 @@
   ]
  },
  "SI_F": {
-  "state": "KNIFE_FALLING",
+  "state": "STABILIZING",
   "since": "2026-11-30",
   "events": [
    {
@@ -699,6 +699,12 @@
     "from": "NORMAL",
     "to": "KNIFE_FALLING",
     "note": "刀落：dd52 -62.02% / 10日 -12.55%"
+   },
+   {
+    "d": "2026-11-30",
+    "from": "KNIFE_FALLING",
+    "to": "STABILIZING",
+    "note": "checklist 2/5"
    }
   ],
   "catch_ref_price": 52.220001220703125,
@@ -1196,7 +1202,7 @@
   "expires": "2026-12-15"
  },
  "OJ_F": {
-  "state": "KNIFE_FALLING",
+  "state": "STABILIZING",
   "since": "2026-11-30",
   "events": [
    {
@@ -1228,6 +1234,12 @@
     "from": "NORMAL",
     "to": "KNIFE_FALLING",
     "note": "刀落：dd52 -48.46% / 10日 -12.38%"
+   },
+   {
+    "d": "2026-11-30",
+    "from": "KNIFE_FALLING",
+    "to": "STABILIZING",
+    "note": "checklist 1/5"
    }
   ],
   "catch_ref_price": 1.435,
@@ -2291,8 +2303,8 @@
   ]
  },
  "0881_HK": {
-  "state": "STABILIZING",
-  "since": "2026-11-23",
+  "state": "CATCH",
+  "since": "2026-11-30",
   "events": [
    {
     "d": "2026-09-22",
@@ -2341,11 +2353,17 @@
     "from": "KNIFE_FALLING",
     "to": "STABILIZING",
     "note": "checklist 1/5"
+   },
+   {
+    "d": "2026-11-30",
+    "from": "STABILIZING",
+    "to": "CATCH",
+    "note": "checklist 3/5"
    }
   ],
-  "catch_ref_price": 2.869999885559082,
-  "catch_day_low": 2.865,
-  "expires": "2026-10-11",
+  "catch_ref_price": 1.6950000524520874,
+  "catch_day_low": 1.63,
+  "expires": "2026-12-16",
   "cooldown_until": "2026-10-15"
  },
  "COIN": {

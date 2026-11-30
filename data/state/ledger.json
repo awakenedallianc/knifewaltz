@@ -1412,5 +1412,17 @@
   "tier_time": "-",
   "status": "open",
   "snapshot_ref": "S-CATCH:HO_F:2026-11-29"
+ },
+ {
+  "kind": "live",
+  "signal": "S-CATCH",
+  "symbol": "0881.HK",
+  "date": "2026-11-30",
+  "entry": 1.6950000524520874,
+  "stop": 1.63,
+  "score": 59,
+  "tier_time": "B",
+  "status": "open",
+  "snapshot_ref": "S-CATCH:0881_HK:2026-11-30"
  }
 ]
