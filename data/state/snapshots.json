@@ -4349,7 +4349,14 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "e033bb3622e46134",
   "realized": {
-   "fwd5_pct": -4.92
+   "fwd5_pct": -4.92,
+   "fwd20_pct": -1.44,
+   "mae20_pct": -13.09,
+   "atier": {
+    "pnl_pct": -4.24,
+    "exit": "X-STOP@1日",
+    "exit_bar": 1
+   }
   },
   "settled": false
  },
@@ -4417,7 +4424,14 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "001aab2cb2008f2b",
   "realized": {
-   "fwd5_pct": 3.22
+   "fwd5_pct": 3.22,
+   "fwd20_pct": 4.22,
+   "mae20_pct": -7.78,
+   "atier": {
+    "pnl_pct": -6.98,
+    "exit": "X-STOP@15日",
+    "exit_bar": 15
+   }
   },
   "settled": false
  },
@@ -4485,7 +4499,14 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "a960f33d67706539",
   "realized": {
-   "fwd5_pct": -1.09
+   "fwd5_pct": -1.09,
+   "fwd20_pct": -39.44,
+   "mae20_pct": -45.03,
+   "atier": {
+    "pnl_pct": -6.83,
+    "exit": "X-STOP@1日",
+    "exit_bar": 1
+   }
   },
   "settled": false
  },
@@ -4554,7 +4575,14 @@
   "features_sha": "645d68f4f669cb55",
   "realized": {
    "ledger_ref": "ARM@2026-10-31",
-   "fwd5_pct": -16.7
+   "fwd5_pct": -16.7,
+   "fwd20_pct": -16.82,
+   "mae20_pct": -30.31,
+   "atier": {
+    "pnl_pct": -4.46,
+    "exit": "X-STOP@1日",
+    "exit_bar": 1
+   }
   },
   "settled": false,
   "stier": {
@@ -4662,7 +4690,14 @@
   "features_sha": "72d3bc4b6282ace6",
   "realized": {
    "ledger_ref": "COHR@2026-10-31",
-   "fwd5_pct": -9.26
+   "fwd5_pct": -9.26,
+   "fwd20_pct": 15.37,
+   "mae20_pct": -23.82,
+   "atier": {
+    "pnl_pct": -4.93,
+    "exit": "X-STOP@1日",
+    "exit_bar": 1
+   }
   },
   "settled": false,
   "stier": {
@@ -4769,7 +4804,14 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "0042588c0f754d9b",
   "realized": {
-   "fwd5_pct": -7.52
+   "fwd5_pct": -7.52,
+   "fwd20_pct": -27.61,
+   "mae20_pct": -33.9,
+   "atier": {
+    "pnl_pct": -4.68,
+    "exit": "X-STOP@4日",
+    "exit_bar": 4
+   }
   },
   "settled": false
  },
@@ -4824,7 +4866,14 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "29e2e1846f830309",
   "realized": {
-   "fwd5_pct": 12.74
+   "fwd5_pct": 12.74,
+   "fwd20_pct": 1.17,
+   "mae20_pct": -11.88,
+   "atier": {
+    "pnl_pct": -2.94,
+    "exit": "X-STOP@13日",
+    "exit_bar": 13
+   }
   },
   "settled": false
  },
@@ -4892,7 +4941,14 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "ea4dfdccae9eee0e",
   "realized": {
-   "fwd5_pct": -14.84
+   "fwd5_pct": -14.84,
+   "fwd20_pct": -9.98,
+   "mae20_pct": -25.24,
+   "atier": {
+    "pnl_pct": -8.8,
+    "exit": "X-STOP@1日",
+    "exit_bar": 1
+   }
   },
   "settled": false
  },
@@ -4947,7 +5003,9 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "c7129b4ef6fb8c75",
   "realized": {
-   "fwd5_pct": 19.81
+   "fwd5_pct": 19.81,
+   "fwd20_pct": 6.37,
+   "mae20_pct": 3.68
   },
   "settled": false
  },
@@ -5015,7 +5073,14 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "274b4838657e5251",
   "realized": {
-   "fwd5_pct": 5.17
+   "fwd5_pct": 5.17,
+   "fwd20_pct": -12.39,
+   "mae20_pct": -18.42,
+   "atier": {
+    "pnl_pct": -4.71,
+    "exit": "X-STOP@11日",
+    "exit_bar": 11
+   }
   },
   "settled": false
  },
@@ -11029,7 +11094,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "f453343384fda840",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": 3.45
+  },
   "settled": false
  },
  {
@@ -11095,7 +11162,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "1a9f2f8735dfaa6d",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": 4.26
+  },
   "settled": false
  },
  {
@@ -11161,7 +11230,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "787c8296816c275d",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": 1.9
+  },
   "settled": false
  },
  {
@@ -11214,7 +11285,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "3de9df908a613276",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": 3.41
+  },
   "settled": false
  },
  {
@@ -11280,7 +11353,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "f9f42b8acf65f017",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": 14.94
+  },
   "settled": false
  },
  {
@@ -11333,7 +11408,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "542fb87dad92bb8f",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": 2.87
+  },
   "settled": false
  },
  {
@@ -11454,7 +11531,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "a0fe2362376fde61",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": 3.45
+  },
   "settled": false
  },
  {
@@ -11520,7 +11599,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "84faf8b0db74e040",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": 35.14
+  },
   "settled": false
  },
  {
@@ -11586,7 +11667,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "50b37bb58afc35e5",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": 9.34
+  },
   "settled": false
  },
  {
@@ -11639,7 +11722,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "1314b7a9952b2867",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": 11.69
+  },
   "settled": false
  },
  {
@@ -11692,7 +11777,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "e94d3e6073edfa0e",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": 10.0
+  },
   "settled": false
  },
  {
@@ -11745,7 +11832,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "29e233aa9155a2ee",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": 1.76
+  },
   "settled": false
  },
  {
@@ -11811,7 +11900,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "affc985a69e8ef22",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": 14.94
+  },
   "settled": false
  },
  {
@@ -11877,7 +11968,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "18c6a6030b7e1d95",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": 2.87
+  },
   "settled": false
  },
  {
@@ -11943,7 +12036,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "49a2010507e07e24",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": 0.04
+  },
   "settled": false
  },
  {
@@ -12009,7 +12104,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "d0d9d8ed4f1c055e",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": 19.44
+  },
   "settled": false
  },
  {
@@ -12062,7 +12159,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "724cae76dac705d6",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": 6.29
+  },
   "settled": false
  },
  {
@@ -12128,7 +12227,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "858393a6724b8690",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": 12.29
+  },
   "settled": false
  },
  {
@@ -12181,7 +12282,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "9cf1022267857ef6",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": 10.9
+  },
   "settled": false
  },
  {
@@ -12247,7 +12350,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "61d0556191662d50",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": 10.02
+  },
   "settled": false
  },
  {
@@ -16957,5 +17062,326 @@
   "features_sha": "013d5cfc240fa5e6",
   "realized": {},
   "settled": false
+ },
+ {
+  "id": "S-CATCH:COPX:2026-12-01",
+  "kind": "S-CATCH",
+  "symbol": "COPX",
+  "date": "2026-12-01",
+  "trigger_px": 62.43000030517578,
+  "stop_price": 61.51,
+  "features": {
+   "dd52w": -35.27,
+   "dd250": -35.27,
+   "ret10": -9.82,
+   "rsi14": 29.5,
+   "vol_ratio": 0.88,
+   "close_pos": 0.93,
+   "falling": false,
+   "capitulation": false,
+   "hammer": false,
+   "checklist": {
+    "reversal_day": false,
+    "no_new_low_3d": true,
+    "vol_compress": true,
+    "gate_ok": true,
+    "rsi_divergence": false
+   },
+   "checklist_n": 3,
+   "tier_time": "DEAD_ZONE",
+   "days_from_peak": 65,
+   "stop_price": 61.51,
+   "last_date": "2026-11-30",
+   "cls": "commodity",
+   "tier": "T1",
+   "state": "CATCH",
+   "score_parts": {
+    "fall_40": 10.4,
+    "capitulation_20": 0.0,
+    "checklist_20": 12.0,
+    "gate_20": 20.0
+   }
+  },
+  "score": 42,
+  "market": {
+   "blade_index": 13,
+   "gate_state": "FLIP_BACK",
+   "vix": 21.959999084472656,
+   "vix_ratio": 0.9703932787829919
+  },
+  "jev": {
+   "family": "unclear",
+   "p_terminal": 0.0,
+   "conf": 0.59,
+   "veto": false,
+   "warn": false,
+   "news_heat": 0.12,
+   "catch_prior": null,
+   "outcome_defs": {
+    "p_terminal": "180 日内 X-EVENT 或较 veto 日再跌 90%",
+    "heat": "|5 日前向收益|>=2×ATR14%",
+    "catch_prior": "该笔 CATCH 按 A 档退出规则胜负"
+   }
+  },
+  "params_version": "v1.2-preregistered",
+  "engine_sha": "69e75ef468979668",
+  "features_sha": "8d40cf7e8a329dd2",
+  "realized": {
+   "ledger_ref": "COPX@2026-12-01"
+  },
+  "settled": false,
+  "stier": {
+   "rules_version": "s1",
+   "admitted": false,
+   "status": null,
+   "soft_score": 0.468,
+   "hard_pass": {
+    "H1": true,
+    "H2": false,
+    "H3": false,
+    "H4": false,
+    "H5": true,
+    "H6": true,
+    "H7": true,
+    "H8": false
+   },
+   "shadow": {
+    "H9": {
+     "would_block": true,
+     "lr": 1.0,
+     "grade": "线索"
+    },
+    "H10": {
+     "would_block": true,
+     "flip_back_age_days": 0
+    },
+    "H11": {
+     "would_block": false,
+     "close_pos": 0.93
+    }
+   },
+   "slice": {
+    "key": "unclear|FLIP_BACK|DEAD_ZONE|none|commodity",
+    "lr": 1.0,
+    "n": 0,
+    "wins": 0,
+    "wilson95": null,
+    "grade": "线索"
+   }
+  }
+ },
+ {
+  "id": "S-CATCH:FSLR:2026-12-01",
+  "kind": "S-CATCH",
+  "symbol": "FSLR",
+  "date": "2026-12-01",
+  "trigger_px": 147.97000122070312,
+  "stop_price": 146.295,
+  "features": {
+   "dd52w": -53.51,
+   "dd250": -53.51,
+   "ret10": -13.66,
+   "rsi14": 18.9,
+   "vol_ratio": 1.22,
+   "close_pos": 0.29,
+   "falling": false,
+   "capitulation": false,
+   "hammer": false,
+   "checklist": {
+    "reversal_day": false,
+    "no_new_low_3d": true,
+    "vol_compress": true,
+    "gate_ok": true,
+    "rsi_divergence": false
+   },
+   "checklist_n": 3,
+   "tier_time": "DEAD_ZONE",
+   "days_from_peak": 124,
+   "stop_price": 146.295,
+   "last_date": "2026-11-30",
+   "cls": "equity_single",
+   "tier": "T2",
+   "state": "CATCH",
+   "score_parts": {
+    "fall_40": 21.6,
+    "capitulation_20": 0.0,
+    "checklist_20": 12.0,
+    "gate_20": 20.0
+   }
+  },
+  "score": 54,
+  "market": {
+   "blade_index": 13,
+   "gate_state": "FLIP_BACK",
+   "vix": 21.959999084472656,
+   "vix_ratio": 0.9703932787829919
+  },
+  "jev": {
+   "family": "unclear",
+   "p_terminal": 0.01,
+   "conf": 0.45,
+   "veto": false,
+   "warn": false,
+   "news_heat": 0.25,
+   "catch_prior": null,
+   "outcome_defs": {
+    "p_terminal": "180 日内 X-EVENT 或较 veto 日再跌 90%",
+    "heat": "|5 日前向收益|>=2×ATR14%",
+    "catch_prior": "该笔 CATCH 按 A 档退出规则胜负"
+   }
+  },
+  "params_version": "v1.2-preregistered",
+  "engine_sha": "69e75ef468979668",
+  "features_sha": "c929145b9b57391d",
+  "realized": {
+   "ledger_ref": "FSLR@2026-12-01"
+  },
+  "settled": false,
+  "stier": {
+   "rules_version": "s1",
+   "admitted": false,
+   "status": null,
+   "soft_score": 0.516,
+   "hard_pass": {
+    "H1": true,
+    "H2": false,
+    "H3": false,
+    "H4": false,
+    "H5": true,
+    "H6": true,
+    "H7": true,
+    "H8": false
+   },
+   "shadow": {
+    "H9": {
+     "would_block": true,
+     "lr": 1.0,
+     "grade": "线索"
+    },
+    "H10": {
+     "would_block": true,
+     "flip_back_age_days": 0
+    },
+    "H11": {
+     "would_block": false,
+     "close_pos": 0.29
+    }
+   },
+   "slice": {
+    "key": "unclear|FLIP_BACK|DEAD_ZONE|none|equity_single",
+    "lr": 1.0,
+    "n": 0,
+    "wins": 0,
+    "wilson95": null,
+    "grade": "线索"
+   }
+  }
+ },
+ {
+  "id": "S-CATCH:MSTR:2026-12-01",
+  "kind": "S-CATCH",
+  "symbol": "MSTR",
+  "date": "2026-12-01",
+  "trigger_px": 79.55000305175781,
+  "stop_price": 77.26,
+  "features": {
+   "dd52w": -59.4,
+   "dd250": -59.4,
+   "ret10": -28.73,
+   "rsi14": 17.1,
+   "vol_ratio": 2.36,
+   "close_pos": 0.47,
+   "falling": true,
+   "capitulation": false,
+   "hammer": false,
+   "checklist": {
+    "reversal_day": false,
+    "no_new_low_3d": true,
+    "vol_compress": true,
+    "gate_ok": true,
+    "rsi_divergence": false
+   },
+   "checklist_n": 3,
+   "tier_time": "-",
+   "days_from_peak": 506,
+   "stop_price": 77.26,
+   "last_date": "2026-11-30",
+   "cls": "equity_single",
+   "tier": "T2",
+   "state": "CATCH",
+   "score_parts": {
+    "fall_40": 34.1,
+    "capitulation_20": 0.0,
+    "checklist_20": 12.0,
+    "gate_20": 20.0
+   }
+  },
+  "score": 66,
+  "market": {
+   "blade_index": 13,
+   "gate_state": "FLIP_BACK",
+   "vix": 21.959999084472656,
+   "vix_ratio": 0.9703932787829919
+  },
+  "jev": {
+   "family": "A_liquidity_panic",
+   "p_terminal": 0.0,
+   "conf": 0.36,
+   "veto": false,
+   "warn": false,
+   "news_heat": 0.473,
+   "catch_prior": 0.412,
+   "outcome_defs": {
+    "p_terminal": "180 日内 X-EVENT 或较 veto 日再跌 90%",
+    "heat": "|5 日前向收益|>=2×ATR14%",
+    "catch_prior": "该笔 CATCH 按 A 档退出规则胜负"
+   }
+  },
+  "params_version": "v1.2-preregistered",
+  "engine_sha": "69e75ef468979668",
+  "features_sha": "fd8703687b71da9e",
+  "realized": {
+   "ledger_ref": "MSTR@2026-12-01"
+  },
+  "settled": false,
+  "stier": {
+   "rules_version": "s1",
+   "admitted": false,
+   "status": null,
+   "soft_score": 0.542,
+   "hard_pass": {
+    "H1": true,
+    "H2": false,
+    "H3": false,
+    "H4": true,
+    "H5": true,
+    "H6": true,
+    "H7": true,
+    "H8": true
+   },
+   "shadow": {
+    "H9": {
+     "would_block": true,
+     "lr": 1.0,
+     "grade": "线索"
+    },
+    "H10": {
+     "would_block": true,
+     "flip_back_age_days": 0
+    },
+    "H11": {
+     "would_block": false,
+     "close_pos": 0.47
+    }
+   },
+   "slice": {
+    "key": "A_liquidity_panic|FLIP_BACK|-|none|equity_single",
+    "lr": 1.0,
+    "n": 0,
+    "wins": 0,
+    "wilson95": null,
+    "grade": "线索"
+   }
+  }
  }
 ]

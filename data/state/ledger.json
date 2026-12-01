@@ -1424,5 +1424,41 @@
   "tier_time": "B",
   "status": "open",
   "snapshot_ref": "S-CATCH:0881_HK:2026-11-30"
+ },
+ {
+  "kind": "live",
+  "signal": "S-CATCH",
+  "symbol": "MSTR",
+  "date": "2026-12-01",
+  "entry": 79.55000305175781,
+  "stop": 77.26,
+  "score": 66,
+  "tier_time": "-",
+  "status": "open",
+  "snapshot_ref": "S-CATCH:MSTR:2026-12-01"
+ },
+ {
+  "kind": "live",
+  "signal": "S-CATCH",
+  "symbol": "FSLR",
+  "date": "2026-12-01",
+  "entry": 147.97000122070312,
+  "stop": 146.295,
+  "score": 54,
+  "tier_time": "DEAD_ZONE",
+  "status": "open",
+  "snapshot_ref": "S-CATCH:FSLR:2026-12-01"
+ },
+ {
+  "kind": "live",
+  "signal": "S-CATCH",
+  "symbol": "COPX",
+  "date": "2026-12-01",
+  "entry": 62.43000030517578,
+  "stop": 61.51,
+  "score": 42,
+  "tier_time": "DEAD_ZONE",
+  "status": "open",
+  "snapshot_ref": "S-CATCH:COPX:2026-12-01"
  }
 ]
