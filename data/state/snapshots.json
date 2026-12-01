@@ -9268,7 +9268,8 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "659fbfda08436afb",
   "realized": {
-   "ledger_ref": "SNDK@2026-11-17"
+   "ledger_ref": "SNDK@2026-11-17",
+   "fwd5_pct": -21.78
   },
   "settled": false,
   "stier": {
@@ -17062,6 +17063,100 @@
   "features_sha": "013d5cfc240fa5e6",
   "realized": {},
   "settled": false
+ },
+ {
+  "id": "S-CATCH:0960_HK:2026-12-01",
+  "kind": "S-CATCH",
+  "symbol": "0960_HK",
+  "date": "2026-12-01",
+  "trigger_px": 3.805000066757202,
+  "stop_price": 3.515,
+  "features": {
+   "dd52w": -63.76,
+   "dd250": -63.76,
+   "ret10": 3.54,
+   "rsi14": 35.2,
+   "vol_ratio": 1.81,
+   "close_pos": 0.91,
+   "falling": false,
+   "capitulation": false,
+   "hammer": false,
+   "checklist": {
+    "reversal_day": true,
+    "no_new_low_3d": true,
+    "vol_compress": false,
+    "gate_ok": true,
+    "rsi_divergence": false
+   },
+   "checklist_n": 3,
+   "tier_time": "B",
+   "days_from_peak": 533,
+   "stop_price": 3.515,
+   "last_date": "2026-12-01",
+   "cls": "equity_single",
+   "tier": "T2C",
+   "state": "CATCH",
+   "score_parts": {
+    "fall_40": 21.0,
+    "capitulation_20": 0.0,
+    "checklist_20": 12.0,
+    "gate_20": 20.0
+   }
+  },
+  "score": 53,
+  "market": {
+   "blade_index": 9,
+   "gate_state": "FLIP_BACK",
+   "vix": 20.360000610351562,
+   "vix_ratio": 0.8996907364296101
+  },
+  "jev": null,
+  "params_version": "v1.2-preregistered",
+  "engine_sha": "69e75ef468979668",
+  "features_sha": "2211d292a06fded7",
+  "realized": {
+   "ledger_ref": "0960.HK@2026-12-01"
+  },
+  "settled": false,
+  "stier": {
+   "rules_version": "s1",
+   "admitted": false,
+   "status": null,
+   "soft_score": 0.512,
+   "hard_pass": {
+    "H1": true,
+    "H2": false,
+    "H3": true,
+    "H4": true,
+    "H5": false,
+    "H6": true,
+    "H7": false,
+    "H8": false
+   },
+   "shadow": {
+    "H9": {
+     "would_block": true,
+     "lr": 1.0,
+     "grade": "线索"
+    },
+    "H10": {
+     "would_block": false,
+     "flip_back_age_days": 4
+    },
+    "H11": {
+     "would_block": false,
+     "close_pos": 0.91
+    }
+   },
+   "slice": {
+    "key": "None|FLIP_BACK|B|none|equity_single",
+    "lr": 1.0,
+    "n": 0,
+    "wins": 0,
+    "wilson95": null,
+    "grade": "线索"
+   }
+  }
  },
  {
   "id": "S-CATCH:COPX:2026-12-01",

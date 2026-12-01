@@ -3349,8 +3349,8 @@
   ]
  },
  "0960_HK": {
-  "state": "STABILIZING",
-  "since": "2026-11-23",
+  "state": "CATCH",
+  "since": "2026-12-01",
   "events": [
    {
     "d": "2026-11-16",
@@ -3375,8 +3375,17 @@
     "from": "KNIFE_FALLING",
     "to": "STABILIZING",
     "note": "checklist 1/5"
+   },
+   {
+    "d": "2026-12-01",
+    "from": "STABILIZING",
+    "to": "CATCH",
+    "note": "checklist 3/5"
    }
-  ]
+  ],
+  "catch_ref_price": 3.805000066757202,
+  "catch_day_low": 3.515,
+  "expires": "2026-12-17"
  },
  "BE": {
   "state": "KNIFE_FALLING",
