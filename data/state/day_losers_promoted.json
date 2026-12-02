@@ -1,21 +1,21 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "source": "yahoo-screener",
  "promoted": [
   {
-   "symbol": "PCVX",
-   "key": "PCVX",
-   "name": "Vaxcyte, Inc.",
+   "symbol": "MDB",
+   "key": "MDB",
+   "name": "MongoDB, Inc.",
    "cls": "equity",
-   "pct_day": -23.12,
-   "mcap": 10401457152,
-   "dd52w": -32.27,
-   "ret10": -18.84,
-   "vol_ratio": 11.29,
-   "days_from_peak": 40,
-   "px": 50.0,
-   "asof": "2026-12-01",
-   "bars": 251
+   "pct_day": -17.54,
+   "mcap": 8770479104,
+   "dd52w": -41.34,
+   "ret10": -7.23,
+   "vol_ratio": 3.81,
+   "days_from_peak": 77,
+   "px": 277.04998779296875,
+   "asof": "2026-12-02",
+   "bars": 252
   }
  ],
  "degraded_reason": null

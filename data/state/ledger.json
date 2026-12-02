@@ -1532,5 +1532,53 @@
   "tier_time": "DEAD_ZONE",
   "status": "open",
   "snapshot_ref": "S-CATCH:GC_F:2026-12-02"
+ },
+ {
+  "kind": "live",
+  "signal": "S-CATCH",
+  "symbol": "SI=F",
+  "date": "2026-12-03",
+  "entry": 44.720001220703125,
+  "stop": 42.415,
+  "score": 72,
+  "tier_time": "DEAD_ZONE",
+  "status": "open",
+  "snapshot_ref": "S-CATCH:SI_F:2026-12-03"
+ },
+ {
+  "kind": "live",
+  "signal": "S-CATCH",
+  "symbol": "VNET",
+  "date": "2026-12-03",
+  "entry": 2.184999942779541,
+  "stop": 2.05,
+  "score": 62,
+  "tier_time": "B",
+  "status": "open",
+  "snapshot_ref": "S-CATCH:VNET:2026-12-03"
+ },
+ {
+  "kind": "live",
+  "signal": "S-CATCH",
+  "symbol": "QFIN",
+  "date": "2026-12-03",
+  "entry": 4.855000019073486,
+  "stop": 4.72,
+  "score": 56,
+  "tier_time": "B",
+  "status": "open",
+  "snapshot_ref": "S-CATCH:QFIN:2026-12-03"
+ },
+ {
+  "kind": "live",
+  "signal": "S-CATCH",
+  "symbol": "SLV",
+  "date": "2026-12-03",
+  "entry": 40.14500045776367,
+  "stop": 39.71,
+  "score": 53,
+  "tier_time": "B",
+  "status": "open",
+  "snapshot_ref": "S-CATCH:SLV:2026-12-03"
  }
 ]

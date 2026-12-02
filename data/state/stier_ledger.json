@@ -24,6 +24,16 @@
    "granted": 0,
    "candidate": 0,
    "jev_unavailable": false
+  },
+  "2026-12-03": {
+   "windows": 4,
+   "blocked": {
+    "H2": 4
+   },
+   "qualified": 0,
+   "granted": 0,
+   "candidate": 0,
+   "jev_unavailable": false
   }
  },
  "history": [
