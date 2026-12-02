@@ -1,6 +1,22 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "source": "yahoo-screener",
- "promoted": [],
+ "promoted": [
+  {
+   "symbol": "PCVX",
+   "key": "PCVX",
+   "name": "Vaxcyte, Inc.",
+   "cls": "equity",
+   "pct_day": -23.12,
+   "mcap": 10401457152,
+   "dd52w": -32.27,
+   "ret10": -18.84,
+   "vol_ratio": 11.29,
+   "days_from_peak": 40,
+   "px": 50.0,
+   "asof": "2026-12-01",
+   "bars": 251
+  }
+ ],
  "degraded_reason": null
 }

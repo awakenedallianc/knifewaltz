@@ -5149,7 +5149,9 @@
   "features_sha": "919915fef5ec9ef6",
   "realized": {
    "ledger_ref": "NG=F@2026-11-03",
-   "fwd5_pct": 10.81
+   "fwd5_pct": 10.81,
+   "fwd20_pct": 22.11,
+   "mae20_pct": -1.93
   },
   "settled": false,
   "stier": {
@@ -12472,7 +12474,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "dce1cd072fc9479a",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": 1.58
+  },
   "settled": false
  },
  {
@@ -17471,6 +17475,531 @@
    },
    "slice": {
     "key": "A_liquidity_panic|FLIP_BACK|-|none|equity_single",
+    "lr": 1.0,
+    "n": 0,
+    "wins": 0,
+    "wilson95": null,
+    "grade": "线索"
+   }
+  }
+ },
+ {
+  "id": "S-CATCH:1024_HK:2026-12-02",
+  "kind": "S-CATCH",
+  "symbol": "1024_HK",
+  "date": "2026-12-02",
+  "trigger_px": 20.719999313354492,
+  "stop_price": 20.12,
+  "features": {
+   "dd52w": -75.02,
+   "dd250": -75.02,
+   "ret10": -13.81,
+   "rsi14": 16.8,
+   "vol_ratio": 0.67,
+   "close_pos": 0.68,
+   "falling": false,
+   "capitulation": false,
+   "hammer": false,
+   "checklist": {
+    "reversal_day": false,
+    "no_new_low_3d": true,
+    "vol_compress": true,
+    "gate_ok": true,
+    "rsi_divergence": false
+   },
+   "checklist_n": 3,
+   "tier_time": "B",
+   "days_from_peak": 287,
+   "stop_price": 20.12,
+   "last_date": "2026-12-02",
+   "cls": "equity_single",
+   "tier": "T2C",
+   "state": "CATCH",
+   "score_parts": {
+    "fall_40": 29.6,
+    "capitulation_20": 0.0,
+    "checklist_20": 12.0,
+    "gate_20": 20.0
+   }
+  },
+  "score": 62,
+  "market": {
+   "blade_index": 5,
+   "gate_state": "GREEN",
+   "vix": 19.770000457763672,
+   "vix_ratio": 0.9513955632575641
+  },
+  "jev": {
+   "news_heat": null,
+   "catch_prior": 0.343,
+   "outcome_defs": {
+    "p_terminal": "180 日内 X-EVENT 或较 veto 日再跌 90%",
+    "heat": "|5 日前向收益|>=2×ATR14%",
+    "catch_prior": "该笔 CATCH 按 A 档退出规则胜负"
+   }
+  },
+  "params_version": "v1.2-preregistered",
+  "engine_sha": "69e75ef468979668",
+  "features_sha": "2029e557d4017daa",
+  "realized": {
+   "ledger_ref": "1024.HK@2026-12-02"
+  },
+  "settled": false,
+  "stier": {
+   "rules_version": "s1",
+   "admitted": false,
+   "status": null,
+   "soft_score": 0.5088,
+   "hard_pass": {
+    "H1": true,
+    "H2": false,
+    "H3": true,
+    "H4": true,
+    "H5": false,
+    "H6": true,
+    "H7": true,
+    "H8": false
+   },
+   "shadow": {
+    "H9": {
+     "would_block": true,
+     "lr": 1.0,
+     "grade": "线索"
+    },
+    "H10": {
+     "would_block": false,
+     "flip_back_age_days": null
+    },
+    "H11": {
+     "would_block": false,
+     "close_pos": 0.68
+    }
+   },
+   "slice": {
+    "key": "None|GREEN|B|none|equity_single",
+    "lr": 1.0,
+    "n": 0,
+    "wins": 0,
+    "wilson95": null,
+    "grade": "线索"
+   }
+  }
+ },
+ {
+  "id": "S-CATCH:GC_F:2026-12-02",
+  "kind": "S-CATCH",
+  "symbol": "GC_F",
+  "date": "2026-12-02",
+  "trigger_px": 3650.800048828125,
+  "stop_price": 3594.8,
+  "features": {
+   "dd52w": -31.36,
+   "dd250": -31.36,
+   "ret10": -5.52,
+   "rsi14": 31.6,
+   "vol_ratio": 0.24,
+   "close_pos": 0.94,
+   "falling": false,
+   "capitulation": false,
+   "hammer": false,
+   "checklist": {
+    "reversal_day": false,
+    "no_new_low_3d": true,
+    "vol_compress": true,
+    "gate_ok": true,
+    "rsi_divergence": false
+   },
+   "checklist_n": 3,
+   "tier_time": "DEAD_ZONE",
+   "days_from_peak": 180,
+   "stop_price": 3594.8,
+   "last_date": "2026-12-02",
+   "cls": "futures",
+   "tier": "T1F",
+   "state": "CATCH",
+   "score_parts": {
+    "fall_40": 5.8,
+    "capitulation_20": 0.0,
+    "checklist_20": 12.0,
+    "gate_20": 20.0
+   }
+  },
+  "score": 38,
+  "market": {
+   "blade_index": 5,
+   "gate_state": "GREEN",
+   "vix": 19.770000457763672,
+   "vix_ratio": 0.9513955632575641
+  },
+  "jev": {
+   "family": "unclear",
+   "p_terminal": 0.0,
+   "conf": 0.48,
+   "veto": false,
+   "warn": false,
+   "news_heat": 0.37,
+   "catch_prior": null,
+   "outcome_defs": {
+    "p_terminal": "180 日内 X-EVENT 或较 veto 日再跌 90%",
+    "heat": "|5 日前向收益|>=2×ATR14%",
+    "catch_prior": "该笔 CATCH 按 A 档退出规则胜负"
+   }
+  },
+  "params_version": "v1.2-preregistered",
+  "engine_sha": "69e75ef468979668",
+  "features_sha": "a486109d4b18ae1e",
+  "realized": {
+   "ledger_ref": "GC=F@2026-12-02"
+  },
+  "settled": false,
+  "stier": {
+   "rules_version": "s1",
+   "admitted": false,
+   "status": null,
+   "soft_score": 0.452,
+   "hard_pass": {
+    "H1": true,
+    "H2": false,
+    "H3": false,
+    "H4": false,
+    "H5": true,
+    "H6": true,
+    "H7": true,
+    "H8": false
+   },
+   "shadow": {
+    "H9": {
+     "would_block": true,
+     "lr": 1.0,
+     "grade": "线索"
+    },
+    "H10": {
+     "would_block": false,
+     "flip_back_age_days": null
+    },
+    "H11": {
+     "would_block": false,
+     "close_pos": 0.94
+    }
+   },
+   "slice": {
+    "key": "unclear|GREEN|DEAD_ZONE|none|futures",
+    "lr": 1.0,
+    "n": 0,
+    "wins": 0,
+    "wilson95": null,
+    "grade": "线索"
+   }
+  }
+ },
+ {
+  "id": "S-CATCH:GLD:2026-12-02",
+  "kind": "S-CATCH",
+  "symbol": "GLD",
+  "date": "2026-12-02",
+  "trigger_px": 330.6199951171875,
+  "stop_price": 329.4,
+  "features": {
+   "dd52w": -33.33,
+   "dd250": -33.33,
+   "ret10": -6.32,
+   "rsi14": 25.2,
+   "vol_ratio": 0.87,
+   "close_pos": 0.23,
+   "falling": false,
+   "capitulation": false,
+   "hammer": false,
+   "checklist": {
+    "reversal_day": false,
+    "no_new_low_3d": true,
+    "vol_compress": true,
+    "gate_ok": true,
+    "rsi_divergence": false
+   },
+   "checklist_n": 3,
+   "tier_time": "DEAD_ZONE",
+   "days_from_peak": 211,
+   "stop_price": 329.4,
+   "last_date": "2026-12-01",
+   "cls": "commodity",
+   "tier": "T1",
+   "state": "CATCH",
+   "score_parts": {
+    "fall_40": 7.2,
+    "capitulation_20": 0.0,
+    "checklist_20": 12.0,
+    "gate_20": 20.0
+   }
+  },
+  "score": 39,
+  "market": {
+   "blade_index": 5,
+   "gate_state": "GREEN",
+   "vix": 19.770000457763672,
+   "vix_ratio": 0.9513955632575641
+  },
+  "jev": {
+   "family": "unclear",
+   "p_terminal": 0.0,
+   "conf": 0.64,
+   "veto": false,
+   "warn": false,
+   "news_heat": 0.207,
+   "catch_prior": null,
+   "outcome_defs": {
+    "p_terminal": "180 日内 X-EVENT 或较 veto 日再跌 90%",
+    "heat": "|5 日前向收益|>=2×ATR14%",
+    "catch_prior": "该笔 CATCH 按 A 档退出规则胜负"
+   }
+  },
+  "params_version": "v1.2-preregistered",
+  "engine_sha": "69e75ef468979668",
+  "features_sha": "e3cd4ae71206ac26",
+  "realized": {
+   "ledger_ref": "GLD@2026-12-02"
+  },
+  "settled": false,
+  "stier": {
+   "rules_version": "s1",
+   "admitted": false,
+   "status": null,
+   "soft_score": 0.456,
+   "hard_pass": {
+    "H1": true,
+    "H2": false,
+    "H3": false,
+    "H4": false,
+    "H5": true,
+    "H6": true,
+    "H7": true,
+    "H8": false
+   },
+   "shadow": {
+    "H9": {
+     "would_block": true,
+     "lr": 1.0,
+     "grade": "线索"
+    },
+    "H10": {
+     "would_block": false,
+     "flip_back_age_days": null
+    },
+    "H11": {
+     "would_block": false,
+     "close_pos": 0.23
+    }
+   },
+   "slice": {
+    "key": "unclear|GREEN|DEAD_ZONE|none|commodity",
+    "lr": 1.0,
+    "n": 0,
+    "wins": 0,
+    "wilson95": null,
+    "grade": "线索"
+   }
+  }
+ },
+ {
+  "id": "S-CATCH:LX:2026-12-02",
+  "kind": "S-CATCH",
+  "symbol": "LX",
+  "date": "2026-12-02",
+  "trigger_px": 0.5370000004768372,
+  "stop_price": 0.507,
+  "features": {
+   "dd52w": -84.43,
+   "dd250": -84.43,
+   "ret10": -3.76,
+   "rsi14": 39.4,
+   "vol_ratio": 0.52,
+   "close_pos": 0.75,
+   "falling": false,
+   "capitulation": false,
+   "hammer": false,
+   "checklist": {
+    "reversal_day": false,
+    "no_new_low_3d": true,
+    "vol_compress": true,
+    "gate_ok": true,
+    "rsi_divergence": false
+   },
+   "checklist_n": 3,
+   "tier_time": "B",
+   "days_from_peak": 422,
+   "stop_price": 0.507,
+   "last_date": "2026-12-01",
+   "cls": "equity_single",
+   "tier": "ORNAMENT",
+   "state": "CATCH",
+   "score_parts": {
+    "fall_40": 24.0,
+    "capitulation_20": 0.0,
+    "checklist_20": 12.0,
+    "gate_20": 20.0
+   }
+  },
+  "score": 56,
+  "market": {
+   "blade_index": 5,
+   "gate_state": "GREEN",
+   "vix": 19.770000457763672,
+   "vix_ratio": 0.9513955632575641
+  },
+  "jev": {
+   "news_heat": null,
+   "catch_prior": 0.335,
+   "outcome_defs": {
+    "p_terminal": "180 日内 X-EVENT 或较 veto 日再跌 90%",
+    "heat": "|5 日前向收益|>=2×ATR14%",
+    "catch_prior": "该笔 CATCH 按 A 档退出规则胜负"
+   }
+  },
+  "params_version": "v1.2-preregistered",
+  "engine_sha": "69e75ef468979668",
+  "features_sha": "e32c84c734544f3b",
+  "realized": {
+   "ledger_ref": "LX@2026-12-02"
+  },
+  "settled": false,
+  "stier": {
+   "rules_version": "s1",
+   "admitted": false,
+   "status": null,
+   "soft_score": 0.4828,
+   "hard_pass": {
+    "H1": true,
+    "H2": false,
+    "H3": true,
+    "H4": true,
+    "H5": false,
+    "H6": true,
+    "H7": false,
+    "H8": false
+   },
+   "shadow": {
+    "H9": {
+     "would_block": true,
+     "lr": 1.0,
+     "grade": "线索"
+    },
+    "H10": {
+     "would_block": false,
+     "flip_back_age_days": null
+    },
+    "H11": {
+     "would_block": false,
+     "close_pos": 0.75
+    }
+   },
+   "slice": {
+    "key": "None|GREEN|B|none|equity_single",
+    "lr": 1.0,
+    "n": 0,
+    "wins": 0,
+    "wilson95": null,
+    "grade": "线索"
+   }
+  }
+ },
+ {
+  "id": "S-CATCH:PL_F:2026-12-02",
+  "kind": "S-CATCH",
+  "symbol": "PL_F",
+  "date": "2026-12-02",
+  "trigger_px": 1296.0,
+  "stop_price": 1273.6,
+  "features": {
+   "dd52w": -54.56,
+   "dd250": -54.56,
+   "ret10": -9.13,
+   "rsi14": 23.5,
+   "vol_ratio": 1065.42,
+   "close_pos": 0.67,
+   "falling": false,
+   "capitulation": true,
+   "hammer": true,
+   "checklist": {
+    "reversal_day": true,
+    "no_new_low_3d": true,
+    "vol_compress": false,
+    "gate_ok": true,
+    "rsi_divergence": false
+   },
+   "checklist_n": 3,
+   "tier_time": "DEAD_ZONE",
+   "days_from_peak": 183,
+   "stop_price": 1273.6,
+   "last_date": "2026-12-02",
+   "cls": "futures",
+   "tier": "T1F",
+   "state": "CATCH",
+   "score_parts": {
+    "fall_40": 19.2,
+    "capitulation_20": 20.0,
+    "checklist_20": 12.0,
+    "gate_20": 20.0
+   }
+  },
+  "score": 71,
+  "market": {
+   "blade_index": 5,
+   "gate_state": "GREEN",
+   "vix": 19.770000457763672,
+   "vix_ratio": 0.9513955632575641
+  },
+  "jev": {
+   "family": "unclear",
+   "p_terminal": 0.0,
+   "conf": 0.77,
+   "veto": false,
+   "warn": false,
+   "news_heat": 0.057,
+   "catch_prior": 0.642,
+   "outcome_defs": {
+    "p_terminal": "180 日内 X-EVENT 或较 veto 日再跌 90%",
+    "heat": "|5 日前向收益|>=2×ATR14%",
+    "catch_prior": "该笔 CATCH 按 A 档退出规则胜负"
+   }
+  },
+  "params_version": "v1.2-preregistered",
+  "engine_sha": "69e75ef468979668",
+  "features_sha": "1e5f98be5604b138",
+  "realized": {
+   "ledger_ref": "PL=F@2026-12-02"
+  },
+  "settled": false,
+  "stier": {
+   "rules_version": "s1",
+   "admitted": false,
+   "status": null,
+   "soft_score": 0.6195,
+   "hard_pass": {
+    "H1": true,
+    "H2": false,
+    "H3": false,
+    "H4": false,
+    "H5": true,
+    "H6": true,
+    "H7": true,
+    "H8": true
+   },
+   "shadow": {
+    "H9": {
+     "would_block": true,
+     "lr": 1.0,
+     "grade": "线索"
+    },
+    "H10": {
+     "would_block": false,
+     "flip_back_age_days": null
+    },
+    "H11": {
+     "would_block": false,
+     "close_pos": 0.67
+    }
+   },
+   "slice": {
+    "key": "unclear|GREEN|DEAD_ZONE|hammer|futures",
     "lr": 1.0,
     "n": 0,
     "wins": 0,
