@@ -5333,7 +5333,14 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "cc3129e9a3fee031",
   "realized": {
-   "fwd5_pct": -25.24
+   "fwd5_pct": -25.24,
+   "fwd20_pct": -36.04,
+   "mae20_pct": -52.41,
+   "atier": {
+    "pnl_pct": -7.91,
+    "exit": "X-STOP@1日",
+    "exit_bar": 1
+   }
   },
   "settled": false
  },
@@ -5401,7 +5408,14 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "2bd1ac0cad41f325",
   "realized": {
-   "fwd5_pct": 2.54
+   "fwd5_pct": 2.54,
+   "fwd20_pct": -9.87,
+   "mae20_pct": -17.3,
+   "atier": {
+    "pnl_pct": -0.84,
+    "exit": "X-STOP@7日",
+    "exit_bar": 7
+   }
   },
   "settled": false
  },
@@ -13042,7 +13056,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "3f2556ec6ad44c4d",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": 8.9
+  },
   "settled": false
  },
  {
@@ -18441,5 +18457,58 @@
     "grade": "线索"
    }
   }
+ },
+ {
+  "id": "S-FALL:NOAH:2026-12-03",
+  "kind": "S-FALL",
+  "symbol": "NOAH",
+  "date": "2026-12-03",
+  "trigger_px": 5.170000076293945,
+  "stop_price": 5.01,
+  "features": {
+   "dd52w": -58.04,
+   "dd250": -58.04,
+   "ret10": -18.45,
+   "rsi14": 19.0,
+   "vol_ratio": 0.54,
+   "close_pos": 0.5,
+   "falling": true,
+   "capitulation": false,
+   "hammer": false,
+   "checklist": {
+    "reversal_day": false,
+    "no_new_low_3d": false,
+    "vol_compress": false,
+    "gate_ok": false,
+    "rsi_divergence": false
+   },
+   "checklist_n": 0,
+   "tier_time": "-",
+   "days_from_peak": 636,
+   "stop_price": 5.01,
+   "last_date": "2026-12-02",
+   "cls": "equity_single",
+   "tier": "ORNAMENT",
+   "state": "KNIFE_FALLING",
+   "score_parts": {
+    "fall_40": 26.9,
+    "capitulation_20": 0.0,
+    "checklist_20": 0.0,
+    "gate_20": 0.0
+   }
+  },
+  "score": 27,
+  "market": {
+   "blade_index": 19,
+   "gate_state": "RED",
+   "vix": 20.760000228881836,
+   "vix_ratio": 1.025185196487992
+  },
+  "jev": null,
+  "params_version": "v1.2-preregistered",
+  "engine_sha": "69e75ef468979668",
+  "features_sha": "575a118701976919",
+  "realized": {},
+  "settled": false
  }
 ]

@@ -2221,8 +2221,8 @@
   "expires": "2026-12-18"
  },
  "NOAH": {
-  "state": "STABILIZING",
-  "since": "2026-11-28",
+  "state": "KNIFE_FALLING",
+  "since": "2026-12-03",
   "events": [
    {
     "d": "2026-11-26",
@@ -2235,6 +2235,12 @@
     "from": "KNIFE_FALLING",
     "to": "STABILIZING",
     "note": "checklist 1/5"
+   },
+   {
+    "d": "2026-12-03",
+    "from": "STABILIZING",
+    "to": "KNIFE_FALLING",
+    "note": "企稳失败"
    }
   ]
  },

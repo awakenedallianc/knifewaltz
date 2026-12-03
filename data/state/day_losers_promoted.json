@@ -7,15 +7,30 @@
    "key": "MDB",
    "name": "MongoDB, Inc.",
    "cls": "equity",
-   "pct_day": -17.54,
-   "mcap": 8770479104,
-   "dd52w": -41.34,
-   "ret10": -7.23,
-   "vol_ratio": 3.81,
+   "pct_day": -19.38,
+   "mcap": 74969202688,
+   "dd52w": -42.65,
+   "ret10": -9.29,
+   "vol_ratio": 6.37,
    "days_from_peak": 77,
-   "px": 277.04998779296875,
+   "px": 270.8800048828125,
    "asof": "2026-12-02",
-   "bars": 252
+   "bars": 251
+  },
+  {
+   "symbol": "M",
+   "key": "M",
+   "name": "Macy's Inc",
+   "cls": "equity",
+   "pct_day": -15.38,
+   "mcap": 74969202688,
+   "dd52w": -19.99,
+   "ret10": -10.35,
+   "vol_ratio": 4.71,
+   "days_from_peak": 84,
+   "px": 20.969999313354492,
+   "asof": "2026-12-02",
+   "bars": 251
   }
  ],
  "degraded_reason": null

@@ -2,7 +2,7 @@
  "settlement": "2026-11-13",
  "staleness_note": "双月·滞后约9工作日",
  "source": "finra",
- "fetched_at": "2026-12-03T01:28:44+07:00",
+ "fetched_at": "2026-12-03T20:50:19+07:00",
  "rows": {
   "ALAB": {
    "short": 8909969,
@@ -93,6 +93,11 @@
    "short": 29390451,
    "days_to_cover": 2.08,
    "chg_pct": 6.87
+  },
+  "M": {
+   "short": 33602556,
+   "days_to_cover": 6.37,
+   "chg_pct": -4.34
   },
   "MDB": {
    "short": 2682915,
