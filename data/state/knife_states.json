@@ -1085,8 +1085,8 @@
   "events": []
  },
  "MSTR": {
-  "state": "CATCH",
-  "since": "2026-12-01",
+  "state": "NORMAL",
+  "since": "2026-12-04",
   "events": [
    {
     "d": "2026-10-20",
@@ -1129,11 +1129,18 @@
     "from": "STABILIZING",
     "to": "CATCH",
     "note": "checklist 3/5"
+   },
+   {
+    "d": "2026-12-04",
+    "from": "CATCH",
+    "to": "NORMAL",
+    "note": "跌破接刀日低点（X-STOP）"
    }
   ],
   "catch_ref_price": 79.55000305175781,
   "catch_day_low": 77.26,
-  "expires": "2026-12-17"
+  "expires": "2026-12-17",
+  "cooldown_until": "2026-12-20"
  },
  "FICO": {
   "state": "NORMAL",
@@ -1701,8 +1708,8 @@
   "events": []
  },
  "BILI": {
-  "state": "STABILIZING",
-  "since": "2026-11-24",
+  "state": "CATCH",
+  "since": "2026-12-04",
   "events": [
    {
     "d": "2026-11-19",
@@ -1727,8 +1734,17 @@
     "from": "KNIFE_FALLING",
     "to": "STABILIZING",
     "note": "checklist 1/5"
+   },
+   {
+    "d": "2026-12-04",
+    "from": "STABILIZING",
+    "to": "CATCH",
+    "note": "checklist 3/5"
    }
-  ]
+  ],
+  "catch_ref_price": 11.859999656677246,
+  "catch_day_low": 11.6,
+  "expires": "2026-12-20"
  },
  "IQ": {
   "state": "NORMAL",
@@ -2221,8 +2237,8 @@
   "expires": "2026-12-18"
  },
  "NOAH": {
-  "state": "KNIFE_FALLING",
-  "since": "2026-12-03",
+  "state": "STABILIZING",
+  "since": "2026-12-04",
   "events": [
    {
     "d": "2026-11-26",
@@ -2241,6 +2257,12 @@
     "from": "STABILIZING",
     "to": "KNIFE_FALLING",
     "note": "企稳失败"
+   },
+   {
+    "d": "2026-12-04",
+    "from": "KNIFE_FALLING",
+    "to": "STABILIZING",
+    "note": "checklist 1/5"
    }
   ]
  },
@@ -2301,8 +2323,8 @@
   "cooldown_until": "2026-11-14"
  },
  "BZ": {
-  "state": "STABILIZING",
-  "since": "2026-11-17",
+  "state": "CATCH",
+  "since": "2026-12-04",
   "events": [
    {
     "d": "2026-11-13",
@@ -2327,8 +2349,17 @@
     "from": "KNIFE_FALLING",
     "to": "STABILIZING",
     "note": "checklist 1/5"
+   },
+   {
+    "d": "2026-12-04",
+    "from": "STABILIZING",
+    "to": "CATCH",
+    "note": "checklist 3/5"
    }
-  ]
+  ],
+  "catch_ref_price": 14.239999771118164,
+  "catch_day_low": 13.94,
+  "expires": "2026-12-20"
  },
  "KC": {
   "state": "CATCH",
@@ -2441,8 +2472,8 @@
   "expires": "2026-12-18"
  },
  "0241_HK": {
-  "state": "STABILIZING",
-  "since": "2026-11-28",
+  "state": "CATCH",
+  "since": "2026-12-04",
   "events": [
    {
     "d": "2026-11-19",
@@ -2455,8 +2486,17 @@
     "from": "KNIFE_FALLING",
     "to": "STABILIZING",
     "note": "checklist 1/5"
+   },
+   {
+    "d": "2026-12-04",
+    "from": "STABILIZING",
+    "to": "CATCH",
+    "note": "checklist 3/5"
    }
-  ]
+  ],
+  "catch_ref_price": 2.630000114440918,
+  "catch_day_low": 2.585,
+  "expires": "2026-12-20"
  },
  "0881_HK": {
   "state": "NORMAL",

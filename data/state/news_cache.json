@@ -1,2870 +1,2832 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "by_key": {
   "KWEB": [
    {
-    "t": "KWEB Dec 2026 21.500 put (KWEB261204P00021500) interactive stock chart - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 9.7
+    "t": "KWEB Dec 2026 23.500 put (KWEB261204P00023500) stock price, news, quote and history - Yahoo Finance Australia",
+    "src": "Yahoo Finance Australia",
+    "age_h": 13.3
    },
    {
-    "t": "KWEB Dec 2026 23.500 put (KWEB261204P00023500) stock price, news, quote and history - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 11.3
+    "t": "KraneShares CSI China Internet ETF (Derivatives) Price Today | Live KWEB Price, Chart & Market Data - Binance",
+    "src": "Binance",
+    "age_h": 14.2
    },
    {
-    "t": "KWEB Dec 2026 16.000 put (KWEB261211P00016000) Seasonal returns chart - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 11.6
-   },
-   {
-    "t": "KWEB Dec 2026 25.000 put (KWEB261211P00025000) interactive stock chart - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 11.7
-   },
-   {
-    "t": "KWEB261204P00023500 Interactive Stock Chart | KWEB Dec 2026 23.500 put Stock - Yahoo Finance",
+    "t": "KWEB280121P00032000 Interactive Stock Chart | KWEB Jan 2028 32.000 put Stock - Yahoo Finance",
     "src": "Yahoo Finance",
-    "age_h": 12.2
+    "age_h": 16.9
    },
    {
-    "t": "KWEB Jan 2027 16.000 put (KWEB270115P00016000) Seasonal returns chart - Yahoo Finance UK",
+    "t": "KWEB Dec 2026 50.000 put (KWEB261218P00050000) stock price, news, quote and history - Yahoo Finance UK",
     "src": "Yahoo Finance UK",
-    "age_h": 14.7
+    "age_h": 18.4
    },
    {
-    "t": "Understanding Momentum Shifts in (KWEB) - Stock Traders Daily",
-    "src": "Stock Traders Daily",
-    "age_h": 15.8
-   },
-   {
-    "t": "KWEB Dec 2026 19.000 call (KWEB261231C00019000) interactive stock chart - Yahoo Finance UK",
+    "t": "KWEB May 2027 34.000 call (KWEB270521C00034000) interactive stock chart - Yahoo Finance UK",
     "src": "Yahoo Finance UK",
-    "age_h": 19.7
+    "age_h": 22.2
+   },
+   {
+    "t": "KWEB261231C00019000 Interactive Stock Chart | KWEB Dec 2026 19.000 call Stock - Yahoo Finance",
+    "src": "Yahoo Finance",
+    "age_h": 28.5
+   },
+   {
+    "t": "KWEB261204P00028500 Interactive Stock Chart | KWEB Dec 2026 28.500 put Stock - Yahoo Finance",
+    "src": "Yahoo Finance",
+    "age_h": 31.6
+   },
+   {
+    "t": "KWEB May 2027 16.000 put (KWEB270521P00016000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "src": "Yahoo! Finance Canada",
+    "age_h": 32.2
    }
   ],
   "GLD": [
    {
-    "t": "GLD Dec 2026 327.000 put (GLD261202P00327000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-    "src": "Yahoo! Finance Canada",
-    "age_h": 2.5
-   },
-   {
-    "t": "GLD Dec 2026 354.000 call (GLD261202C00354000) stock price, news, quote and history - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 4.6
-   },
-   {
-    "t": "GLD261201C00351000 Interactive Stock Chart | GLD Dec 2026 351.000 call Stock - Yahoo Finance",
-    "src": "Yahoo Finance",
-    "age_h": 5.3
-   },
-   {
-    "t": "GLD Dec 2026 380.000 put (GLD261202P00380000) interactive stock chart - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 7.1
-   },
-   {
-    "t": "GLD Dec 2026 335.000 put (GLD261207P00335000) interactive stock chart - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 7.2
-   },
-   {
-    "t": "GLD Dec 2026 300.000 call (GLD261202C00300000) stock historical prices and data - Yahoo Finance Australia",
+    "t": "GLD Jan 2027 333.000 call (GLD270108C00333000) stock price, news, quote and history - Yahoo Finance Australia",
     "src": "Yahoo Finance Australia",
+    "age_h": 3.6
+   },
+   {
+    "t": "GLD Dec 2026 374.000 call (GLD261211C00374000) stock price, news, quote and history - Yahoo Finance Australia",
+    "src": "Yahoo Finance Australia",
+    "age_h": 4.1
+   },
+   {
+    "t": "GLD Dec 2026 334.000 put (GLD261203P00334000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "src": "Yahoo! Finance Canada",
+    "age_h": 6.4
+   },
+   {
+    "t": "GLD Dec 2026 386.000 call (GLD261207C00386000) interactive stock chart - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 6.4
+   },
+   {
+    "t": "GLD Dec 2026 340.000 call (GLD261210C00340000) stock price, news, quote and history - Yahoo Finance Australia",
+    "src": "Yahoo Finance Australia",
+    "age_h": 6.4
+   },
+   {
+    "t": "GLD Dec 2026 371.000 put (GLD261203P00371000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "src": "Yahoo! Finance Canada",
     "age_h": 7.5
    },
    {
-    "t": "GLD Dec 2026 351.000 put (GLD261201P00351000) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
-    "src": "Yahoo! Finance Canada",
-    "age_h": 7.6
+    "t": "GLD261203P00305000 Interactive Stock Chart | GLD Dec 2026 305.000 put Stock - Yahoo Finance",
+    "src": "Yahoo Finance",
+    "age_h": 8.0
    },
    {
-    "t": "GLD Dec 2026 351.000 put (GLD261201P00351000) stock price, news, quote and history - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 7.7
+    "t": "Gold Miners ETF Climbs 16% in Under Two Weeks as Precious Metals Rebound",
+    "src": "yahoo",
+    "age_h": 8.9
    }
   ],
   "SLV": [
    {
-    "t": "SLV261231P00033000 Interactive Stock Chart | SLV Dec 2026 33.000 put Stock - Yahoo Finance",
-    "src": "Yahoo Finance",
-    "age_h": 7.5
+    "t": "SLV Mar 2027 29.000 put (SLV270319P00029000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "src": "Yahoo! Finance Canada",
+    "age_h": 3.2
    },
    {
-    "t": "SLV271217P00057000 Interactive Stock Chart | SLV Dec 2027 57.000 put Stock - Yahoo Finance",
-    "src": "Yahoo Finance",
-    "age_h": 9.0
+    "t": "SLV Jan 2027 35.000 put (SLV270108P00035000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "src": "Yahoo! Finance Canada",
+    "age_h": 5.4
    },
    {
-    "t": "SLV270617P00110000 Interactive Stock Chart | SLV Jun 2027 110.000 put Stock - Yahoo Finance",
-    "src": "Yahoo Finance",
-    "age_h": 12.3
+    "t": "SLV Dec 2026 45.000 put (SLV261211P00045000) stock price, news, quote and history - Yahoo Finance Australia",
+    "src": "Yahoo Finance Australia",
+    "age_h": 6.3
    },
    {
-    "t": "Pakistan and Russia Agree to Collaborate on Space Technology, Including Rockets & Satellites - Quwa",
-    "src": "Quwa",
-    "age_h": 13.9
+    "t": "SLV Dec 2026 43.500 put (SLV261202P00043500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "src": "Yahoo! Finance Canada",
+    "age_h": 6.6
    },
    {
-    "t": "SLV261202P00031500 Interactive Stock Chart | SLV Dec 2026 31.500 put Stock - Yahoo Finance",
-    "src": "Yahoo Finance",
-    "age_h": 18.4
-   },
-   {
-    "t": "SLV271217C00052000 Interactive Stock Chart | SLV Dec 2027 52.000 call Stock - Yahoo Finance",
-    "src": "Yahoo Finance",
-    "age_h": 19.5
-   },
-   {
-    "t": "SLV270108C00035500 Interactive Stock Chart | SLV Jan 2027 35.500 call Stock - Yahoo Finance",
-    "src": "Yahoo Finance",
-    "age_h": 20.7
-   },
-   {
-    "t": "Gold and Silver Prices Just Fell for a Third Straight Month",
+    "t": "Gold Miners ETF Climbs 16% in Under Two Weeks as Precious Metals Rebound",
     "src": "yahoo",
-    "age_h": 23.1
+    "age_h": 8.9
+   },
+   {
+    "t": "SLV Dec 2026 41.500 put (SLV261204P00041500) interactive stock chart - Yahoo Finance Australia",
+    "src": "Yahoo Finance Australia",
+    "age_h": 9.2
+   },
+   {
+    "t": "SLV Dec 2026 29.000 put (SLV261204P00029000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "src": "Yahoo! Finance Canada",
+    "age_h": 9.8
+   },
+   {
+    "t": "SLV Feb 2027 29.000 put (SLV270219P00029000) stock price, news, quote and history - Yahoo Finance Australia",
+    "src": "Yahoo Finance Australia",
+    "age_h": 10.6
    }
   ],
   "UNG": [
    {
-    "t": "Foreign Minister Nominee Im Ung-soon Accused of Plagiarism in Master's Thesis and 6-Month Officer Service - SBS 뉴스",
-    "src": "SBS 뉴스",
-    "age_h": 2.2
+    "t": "Recall Season: How worried should Shoppers be? - ungvanguard.org",
+    "src": "ungvanguard.org",
+    "age_h": 2.5
    },
    {
-    "t": "Park Jeong-su and Jeong Ung-tae Receive 2026 Sogang Economics Award - 조선일보",
-    "src": "조선일보",
-    "age_h": 2.6
+    "t": "STAR Clinic marks 10 years of service - University of North Georgia",
+    "src": "University of North Georgia",
+    "age_h": 2.8
    },
    {
-    "t": "UNG Dec 2026 12.000 call (UNG261231C00012000) stock price, news, quote and history - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 8.8
+    "t": "UNG Students Study the Invasive Redswamp Crayfish - Vanguard",
+    "src": "Vanguard",
+    "age_h": 3.5
    },
    {
-    "t": "UNG Nov 2026 15.000 call (UNG261127C00015000) stock price, news, quote and history - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 9.6
+    "t": "Estrella grew Japanese skills as student at UNG - University of North Georgia",
+    "src": "University of North Georgia",
+    "age_h": 3.6
    },
    {
-    "t": "UNG Apr 2027 3.000 put (UNG270416P00003000) interactive stock chart - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 10.2
+    "t": "Positive Changes to FAFSA Doesn’t Overlook the Past - Vanguard",
+    "src": "Vanguard",
+    "age_h": 3.7
    },
    {
-    "t": "Raising tilapia according to VietGAP standards in Ung Hoa yields an income of 140 million VND/hectare. - Vietnam.vn",
-    "src": "Vietnam.vn",
-    "age_h": 12.5
+    "t": "AI Detection Tools Raise Concerns About Academic Integrity - Vanguard",
+    "src": "Vanguard",
+    "age_h": 4.1
    },
    {
-    "t": "UNG261202C00011000 Interactive Stock Chart | UNG Dec 2026 11.000 call Stock - Yahoo Finance",
-    "src": "Yahoo Finance",
-    "age_h": 13.7
+    "t": "New UNG president named by chancellor - The Dahlonega Nugget",
+    "src": "The Dahlonega Nugget",
+    "age_h": 5.2
    },
    {
-    "t": "UNG Faculty Senate Censures Board of Regents - Wisevoter",
-    "src": "Wisevoter",
-    "age_h": 20.2
+    "t": "Senior earns award for historical research - University of North Georgia",
+    "src": "University of North Georgia",
+    "age_h": 7.7
    }
   ],
   "COPX": [
    {
-    "t": "COPX Dec 2026 55.000 put (COPX261211P00055000) interactive stock chart - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 10.5
-   },
-   {
-    "t": "COPX Dec 2026 71.000 put (COPX261231P00071000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-    "src": "Yahoo! Finance Canada",
-    "age_h": 13.6
-   },
-   {
-    "t": "COPX Dec 2026 74.000 put (COPX261218P00074000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-    "src": "Yahoo! Finance Canada",
-    "age_h": 16.4
-   },
-   {
-    "t": "Global X Copper Miners (Shares (^COPX-SO) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
-    "src": "Yahoo! Finance Canada",
-    "age_h": 18.1
-   },
-   {
-    "t": "COPX Dec 2026 60.000 call (COPX261231C00060000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-    "src": "Yahoo! Finance Canada",
-    "age_h": 19.3
-   },
-   {
-    "t": "COPX261204C00089500 Interactive Stock Chart | COPX Dec 2026 89.500 call Stock - Yahoo Finance",
-    "src": "Yahoo Finance",
-    "age_h": 19.9
-   },
-   {
-    "t": "COPX270716C00070000 Interactive Stock Chart | COPX Jul 2027 70.000 call Stock - Yahoo Finance",
-    "src": "Yahoo Finance",
-    "age_h": 21.6
-   },
-   {
-    "t": "COPX Dec 2026 66.000 put (COPX261211P00066000) stock price, news, quote and history - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 22.4
-   }
-  ],
-  "URA": [
-   {
-    "t": "URA, KACITA Train Traders on Goods Clearance and Warehouse Management - ChimpReports",
-    "src": "ChimpReports",
-    "age_h": 2.0
-   },
-   {
-    "t": "Old partners Khalifa and Nkata meet as Kawempe face URA - Daily Monitor",
-    "src": "Daily Monitor",
-    "age_h": 4.8
-   },
-   {
-    "t": "URA Dec 2026 23.500 put (URA261211P00023500) interactive stock chart - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 5.5
-   },
-   {
-    "t": "URA Dec 2026 38.500 put (URA261204P00038500) stock price, news, quote and history - Yahoo Finance UK",
+    "t": "COPX Dec 2026 57.500 put (COPX261211P00057500) interactive stock chart - Yahoo Finance UK",
     "src": "Yahoo Finance UK",
     "age_h": 5.6
    },
    {
-    "t": "URA Jun 2027 25.000 put (URA270617P00025000) interactive stock chart - Yahoo Finance UK",
+    "t": "COPX Dec 2026 60.000 call (COPX261211C00060000) stock price, news, quote and history - Yahoo Finance UK",
     "src": "Yahoo Finance UK",
-    "age_h": 6.0
+    "age_h": 6.4
    },
    {
-    "t": "URA261204C00029000 Interactive Stock Chart | URA Dec 2026 29.000 call Stock - Yahoo Finance",
+    "t": "COPX Dec 2026 68.000 call (COPX261211C00068000) interactive stock chart - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 11.2
+   },
+   {
+    "t": "COPX Dec 2026 73.000 put (COPX261204P00073000) interactive stock chart - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 13.2
+   },
+   {
+    "t": "COPX Dec 2026 95.000 call (COPX261211C00095000) stock price, news, quote and history - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 14.7
+   },
+   {
+    "t": "COPX Dec 2026 69.500 put (COPX261231P00069500) interactive stock chart - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 16.4
+   },
+   {
+    "t": "COPX Dec 2026 76.500 call (COPX261211C00076500) interactive stock chart - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 17.6
+   },
+   {
+    "t": "COPX261231P00077500 Interactive Stock Chart | COPX Dec 2026 77.500 put Stock - Yahoo Finance",
     "src": "Yahoo Finance",
-    "age_h": 6.1
+    "age_h": 23.6
+   }
+  ],
+  "URA": [
+   {
+    "t": "URA Dec 2026 35.500 put (URA261224P00035500) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "src": "Yahoo! Finance Canada",
+    "age_h": 2.4
    },
    {
-    "t": "Ssimbwa rues slow start as URA winning run ends with Lugazi draw - Kawowo Sports",
-    "src": "Kawowo Sports",
-    "age_h": 7.5
+    "t": "Rock Springs Library and URA team up for three Downtown December Story Walks - Wyo4News",
+    "src": "Wyo4News",
+    "age_h": 3.1
    },
    {
-    "t": "URA261231P00035000 Interactive Stock Chart | URA Dec 2026 35.000 put Stock - Yahoo Finance",
+    "t": "URA Plans 4-Chapter Marina Bay Fireworks for Singapore 2027 - deeparrival.com",
+    "src": "deeparrival.com",
+    "age_h": 4.9
+   },
+   {
+    "t": "URA Moves to Resolve Bottlenecks Stalling Uganda’s Free Ports - ChimpReports",
+    "src": "ChimpReports",
+    "age_h": 9.7
+   },
+   {
+    "t": "Business: Customs agents protest URA licensing process - NewVision.co.ug",
+    "src": "NewVision.co.ug",
+    "age_h": 11.3
+   },
+   {
+    "t": "Dances from the \"Ura e Fshajt\" in Gjakova, a 78-year-old tradition always with high adrenaline - Bota Sot",
+    "src": "Bota Sot",
+    "age_h": 12.9
+   },
+   {
+    "t": "URA261224P00032000 Interactive Stock Chart | URA Dec 2026 32.000 put Stock - Yahoo Finance",
     "src": "Yahoo Finance",
-    "age_h": 7.7
+    "age_h": 13.1
+   },
+   {
+    "t": "URA261224P00035500 Interactive Stock Chart | URA Dec 2026 35.500 put Stock - Yahoo Finance",
+    "src": "Yahoo Finance",
+    "age_h": 13.2
    }
   ],
   "BTC-USD": [
    {
-    "t": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
-    "src": "decrypt",
-    "age_h": 0.9
-   },
-   {
-    "t": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
-    "src": "cointelegraph",
-    "age_h": 1.3
-   },
-   {
-    "t": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
-    "src": "decrypt",
-    "age_h": 1.4
-   },
-   {
-    "t": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
-    "src": "cointelegraph",
-    "age_h": 5.0
-   },
-   {
-    "t": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
+    "t": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
     "src": "coindesk",
+    "age_h": 0.6
+   },
+   {
+    "t": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
+    "src": "decrypt",
+    "age_h": 1.7
+   },
+   {
+    "t": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
+    "src": "decrypt",
+    "age_h": 2.7
+   },
+   {
+    "t": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
+    "src": "cointelegraph",
+    "age_h": 4.2
+   },
+   {
+    "t": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
+    "src": "decrypt",
+    "age_h": 4.2
+   },
+   {
+    "t": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+    "src": "coindesk",
+    "age_h": 5.2
+   },
+   {
+    "t": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
+    "src": "decrypt",
     "age_h": 5.3
    },
    {
-    "t": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
-    "src": "coindesk",
-    "age_h": 5.9
-   },
-   {
-    "t": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
-    "src": "coindesk",
-    "age_h": 6.7
-   },
-   {
-    "t": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
+    "t": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
     "src": "cointelegraph",
-    "age_h": 7.4
+    "age_h": 5.4
    }
   ],
   "ETH-USD": [
    {
-    "t": "Bitmine's Tom Lee Is Making the Case That \"ETH Is Money.\" Is It the Key to Unlocking Ethereum's Value? - The Motley Fool",
-    "src": "The Motley Fool",
-    "age_h": 0.1
-   },
-   {
-    "t": "BNB Chain overtakes Ethereum as the top home for tokenized US Treasuries - Crypto Briefing",
-    "src": "Crypto Briefing",
-    "age_h": 0.4
-   },
-   {
-    "t": "Ethereum Developers Propose New Lighthouse Security Checks Amid Network Validation Concerns - CoinGape",
-    "src": "CoinGape",
-    "age_h": 0.8
-   },
-   {
-    "t": "Ethereum Researcher Flags AI as Bigger Threat Than Quantum to Crypto: Zcash Theft Could Go Unnoticed - BigGo Finance",
-    "src": "BigGo Finance",
+    "t": "Ethereum and Solana accelerate quantum security upgrades as Bitcoin faces a tougher choice - CryptoSlate",
+    "src": "CryptoSlate",
     "age_h": 1.1
    },
    {
-    "t": "Starknet’s design offers a shorter path to quantum resistance - Cryptonews.net",
-    "src": "Cryptonews.net",
-    "age_h": 1.4
-   },
-   {
-    "t": "BlackRock moves $411.85 million in Bitcoin and Ethereum to Coinbase Prime - TradingView",
-    "src": "TradingView",
-    "age_h": 1.7
-   },
-   {
-    "t": "Solana's Toly on crypto moving past its '90s era - CoinDesk",
-    "src": "CoinDesk",
+    "t": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares - The Block",
+    "src": "The Block",
     "age_h": 1.9
    },
    {
-    "t": "Ethereum’s Justin Drake warns AI could expose Zcash to hidden theft - Crypto News",
-    "src": "Crypto News",
-    "age_h": 1.9
+    "t": "1 Ethereum or 1,000 XRP: Which Could Be Worth More by 2035? - 24/7 Wall St.",
+    "src": "24/7 Wall St.",
+    "age_h": 2.0
+   },
+   {
+    "t": "Ethereum Rises 1.76% in One Minute on Binance, Trades at $1,606.19 - bloomingbit",
+    "src": "bloomingbit",
+    "age_h": 2.1
+   },
+   {
+    "t": "Ethereum Beats Bitcoin by 7% as Quantum Fears Rattle Crypto Markets - BigGo Finance",
+    "src": "BigGo Finance",
+    "age_h": 2.2
+   },
+   {
+    "t": "Ethereum Devs Pencil In Jan. 26th for Glamsterdam Mainnet - Yahoo Tech",
+    "src": "Yahoo Tech",
+    "age_h": 2.5
+   },
+   {
+    "t": "Ethereum Foundation-Linked Wallet Converts 2,800 ETH to Stablecoin as Ether Slips Toward $1,500 - BigGo Finance",
+    "src": "BigGo Finance",
+    "age_h": 2.7
+   },
+   {
+    "t": "Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's",
+    "src": "Barron's",
+    "age_h": 3.1
    }
   ],
   "GC_F": [
    {
-    "t": "Gold Silver Rate Today: Gold and Silver Prices Witness Vola… - theopenpress.in",
+    "t": "Gold and Silver Rate Today: Both Metals Rise on MCX; Check 24K, 22K Gold and Silver Prices on December 4 - theopenpress.in",
     "src": "theopenpress.in",
-    "age_h": 0.9
+    "age_h": 0.6
    },
    {
-    "t": "Gold, Silver Prices Today: MCX Bullion Market Sees Mixed Trend - The Indian Awaaz",
-    "src": "The Indian Awaaz",
-    "age_h": 2.6
+    "t": "Gold Rises as Weak Jobs Data Lifts Prices - Wisevoter",
+    "src": "Wisevoter",
+    "age_h": 1.9
    },
    {
-    "t": "Gold Price Today, December 2, 2026: Spot Near $3,630, UBS Cuts Target - The Eastern Herald",
-    "src": "The Eastern Herald",
-    "age_h": 4.3
+    "t": "Gold futures jump nearly 3% as bitcoin falls 9% on quantum security co… - Rich Picks Daily",
+    "src": "Rich Picks Daily",
+    "age_h": 2.3
    },
    {
-    "t": "Gold Outlook: $3,505 Breakdown Could Trigger Another Wave of Selling - Investing.com",
-    "src": "Investing.com",
-    "age_h": 4.9
+    "t": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - Reuters",
+    "src": "Reuters",
+    "age_h": 3.2
    },
    {
-    "t": "Dow Futures Today: Nasdaq Contracts Fall Before US Open - JournalArta",
-    "src": "JournalArta",
-    "age_h": 5.4
+    "t": "Gold Jumps Back Above $3,700: What Friday's Jobs Report Means for the Rally - Around Prague",
+    "src": "Around Prague",
+    "age_h": 4.6
    },
    {
-    "t": "Gold Holds up as the Dollar’s Breakout Waits for Confirmation - FXEmpire",
-    "src": "FXEmpire",
-    "age_h": 6.0
+    "t": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - The Korea Times",
+    "src": "The Korea Times",
+    "age_h": 5.1
    },
    {
-    "t": "Gold futures close lower on strong US data, Fed tightening expectations - NST Online",
-    "src": "NST Online",
-    "age_h": 6.5
+    "t": "Gold Silver Rate Today: 24K Gold Near ₹1.26 Lakh; Check 22K, 24K Prices in Mumbai, Delhi and Other Cities - theopenpress.in",
+    "src": "theopenpress.in",
+    "age_h": 6.6
    },
    {
-    "t": "Gold price forecast: UBS cuts year-end target but keeps $5,000 call - Invezz",
-    "src": "Invezz",
-    "age_h": 7.8
+    "t": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - Merced Sun-Star",
+    "src": "Merced Sun-Star",
+    "age_h": 6.8
    }
   ],
   "SI_F": [
    {
-    "t": "Gold Silver Rate Today: Gold and Silver Prices Witness Vola… - theopenpress.in",
+    "t": "Gold and Silver Rate Today: Both Metals Rise on MCX; Check 24K, 22K Gold and Silver Prices on December 4 - theopenpress.in",
     "src": "theopenpress.in",
-    "age_h": 0.9
+    "age_h": 0.6
    },
    {
-    "t": "Gold Silver Price Today: Gold Falls by ₹1,275, Silver Drops Over ₹3,000; Check 10 Gram 24K, 22K and 20K Rates - theopenpress.in",
-    "src": "theopenpress.in",
-    "age_h": 1.0
+    "t": "Silver Price Today, Dec 3, 2026: Spot Jumps 3.7% to $46, India ₹170 a Gram - The Eastern Herald",
+    "src": "The Eastern Herald",
+    "age_h": 5.9
    },
    {
-    "t": "Gold, Silver Prices Today: MCX Bullion Market Sees Mixed Trend - The Indian Awaaz",
+    "t": "Gold, Silver Stage Strong Recovery; Crude Oil Eases on Supply Concerns - The Indian Awaaz",
     "src": "The Indian Awaaz",
-    "age_h": 2.6
+    "age_h": 6.3
    },
    {
-    "t": "spot silver rises nearly 3% to $44.44 an ounce - JournalArta",
+    "t": "Why Is Silver Up Today? Futures Jump 5.4% to $46.62 an Ounce as the Dow Slips 301 Points and the S&P 500 Dips 0.39% - Around Prague",
+    "src": "Around Prague",
+    "age_h": 6.4
+   },
+   {
+    "t": "Gold Price Today: Futures Jump as Silver Advances - JournalArta",
     "src": "JournalArta",
-    "age_h": 3.8
+    "age_h": 9.2
    },
    {
-    "t": "Silver and Copper Are Moving, But Not Breaking Free - Investorideas.com",
-    "src": "Investorideas.com",
-    "age_h": 6.0
+    "t": "Bitcoin Crashes Below $53,000, Gold and Silver Surge — Peter Schiff Says Markets Are ‘Acting Rationally’ - TradingView",
+    "src": "TradingView",
+    "age_h": 9.3
    },
    {
-    "t": "3 global triggers that could push gold and silver prices lower - The Financial Express",
-    "src": "The Financial Express",
-    "age_h": 10.5
-   },
-   {
-    "t": "Gold, Silver Prices Rise in Futures Trade on Firm Global Trends - Deccan Chronicle",
-    "src": "Deccan Chronicle",
-    "age_h": 10.8
-   },
-   {
-    "t": "Silver's Rebound Fizzles After One Day... $42.66 an Ounce as Rates, Dollar Weigh - BigGo Finance",
-    "src": "BigGo Finance",
+    "t": "Gold price exceeds $3,700 on commodity markets - UPDATED - Apa.az",
+    "src": "Apa.az",
     "age_h": 10.9
+   },
+   {
+    "t": "Nippon Silver ETF Share Price Gains Nearly 4% as Silver Rallies Ahead of US Jobs Data and Fed Decision - Kotak Neo",
+    "src": "Kotak Neo",
+    "age_h": 11.6
    }
   ],
   "NG_F": [
    {
-    "t": "EEX NBP EGSI Natural Gas Day Futures (Dec 2026 D02) Trade Ideas — EEX:G902Z2026 - TradingView",
+    "t": "Natural Gas Futures Price Forecast — NGF27 ($3.50) $3.70 Upside Target on 24 Bcf Draw - TradingNEWS",
+    "src": "TradingNEWS",
+    "age_h": 0.9
+   },
+   {
+    "t": "Topsy-Turvy Natural Gas Futures Find Path to Higher Ground Despite Lean Storage Print - Natural Gas Intelligence",
+    "src": "Natural Gas Intelligence",
+    "age_h": 2.3
+   },
+   {
+    "t": "January Natural Gas Climbs Despite Mild Outlook, Cash Prices Retreat - Natural Gas Intelligence",
+    "src": "Natural Gas Intelligence",
+    "age_h": 5.1
+   },
+   {
+    "t": "US natural gas storage falls 24 Bcf to 3,834 Bcf in the week to Nov. 27 - MLQ.ai",
+    "src": "MLQ.ai",
+    "age_h": 5.7
+   },
+   {
+    "t": "U.S. natural gas inventory net change of -24 Bcf for week ended November 27 – EIA - TradingView",
     "src": "TradingView",
-    "age_h": 3.7
+    "age_h": 6.8
    },
    {
-    "t": "US Natural Gas Prices Fall 4% to 11-Week Low on Record Output - EnergyNow.com",
-    "src": "EnergyNow.com",
-    "age_h": 6.7
-   },
-   {
-    "t": "US Natural Gas Drops in Thin Trading as Options Contracts Expire - EnergyNow.com",
-    "src": "EnergyNow.com",
-    "age_h": 8.7
+    "t": "Natural Gas News: Warm Forecast Gives Sellers an Edge Ahead of EIA Report - FXEmpire",
+    "src": "FXEmpire",
+    "age_h": 8.1
    },
    {
     "t": "US Natgas Falls 4% to 8-Week Low on Milder Weather Outlook, Lower LNG Export Flows - EnergyNow.com",
     "src": "EnergyNow.com",
-    "age_h": 9.2
-   },
-   {
-    "t": "California Sues Pilot as US Natural Gas Prices Rise - cwibc.co.id",
-    "src": "cwibc.co.id",
-    "age_h": 9.5
+    "age_h": 8.4
    },
    {
     "t": "US Natgas Futures Rise 3% as Output Falls and Waha Prices Stay Negative - EnergyNow.com",
     "src": "EnergyNow.com",
-    "age_h": 20.3
-   },
-   {
-    "t": "Natural Gas Futures Price Forecast — NGF27 ($3.485) $3.70 Upside Target on Short Squeeze and LNG - TradingNEWS",
-    "src": "TradingNEWS",
-    "age_h": 21.4
-   },
-   {
-    "t": "Record Diesel Prices Are Quietly Squeezing U.S. Shale Margins - Crude Oil Prices Today | OilPrice.com",
-    "src": "Crude Oil Prices Today | OilPrice.com",
-    "age_h": 21.5
+    "age_h": 8.4
    }
   ],
   "PL_F": [
    {
-    "t": "NYMEX: Precious Metals Prices - 01-12-26 - Armenpress",
-    "src": "Armenpress",
-    "age_h": 12.7
+    "t": "Where are Precious Metals Heading in 2027? - Barchart.com",
+    "src": "Barchart.com",
+    "age_h": 2.3
    },
    {
-    "t": "FTSE 100 today: Stocks extend gains as miners rally, UK PMI hits six-month high - Investing.com Australia",
-    "src": "Investing.com Australia",
-    "age_h": 28.0
-   },
-   {
-    "t": "Gold, Silver Rebound After Sharp November Loss - FXDailyReport.Com",
-    "src": "FXDailyReport.Com",
-    "age_h": 28.1
-   },
-   {
-    "t": "FTSE 100 today: Stocks climb as miners rally, UK PMI hits six-month high - Investing.com UK",
-    "src": "Investing.com UK",
-    "age_h": 34.2
-   },
-   {
-    "t": "NYMEX: Precious Metals Prices Down - 30-11-26 - Armenpress",
-    "src": "Armenpress",
-    "age_h": 37.1
+    "t": "What I am Watching Today: EUR/USD, AUD/USD, Copper, and Platinum - FXEmpire",
+    "src": "FXEmpire",
+    "age_h": 7.7
    },
    {
     "t": "Gold Stages 2.1% Comeback, Yet RHB Sees More Room To Fall - Moomoo",
     "src": "Moomoo",
-    "age_h": 41.3
+    "age_h": 7.9
+   },
+   {
+    "t": "NYMEX: Precious Metals Prices Up - 02-12-26 - Armenpress",
+    "src": "Armenpress",
+    "age_h": 17.1
+   },
+   {
+    "t": "NYMEX: Precious Metals Prices - 01-12-26 - Armenpress",
+    "src": "Armenpress",
+    "age_h": 40.6
    }
   ],
   "KC_F": [
    {
+    "t": "London cocoa falls after setting a six-week high, arabica jumps - Livemint",
+    "src": "Livemint",
+    "age_h": 1.6
+   },
+   {
+    "t": "Coffee Prices Finish Higher on Mild Short Covering - Nasdaq",
+    "src": "Nasdaq",
+    "age_h": 25.2
+   },
+   {
     "t": "Will coffee futures break above 270.83 resistance amid seller dominance? - Traders Union",
     "src": "Traders Union",
-    "age_h": 4.3
+    "age_h": 32.1
    },
    {
     "t": "Coffee prices fell across the board today, December 2nd, but there is no sign of a sell-off; How are trading partners reacting to the US's new tariff plan? - Vi",
     "src": "Vietnam.vn",
-    "age_h": 7.8
-   },
-   {
-    "t": "Coffee prices today, December 2nd, 2026: Breaking a four-session winning streak, still 3.4 million VND/ton higher than last week. - Vietnam.vn",
-    "src": "Vietnam.vn",
-    "age_h": 13.4
+    "age_h": 35.7
    },
    {
     "t": "Coffee futures fall in the first trading session of December as Brazilian specialty Robusta commands $700 per kilo - Comunicaffe International",
     "src": "Comunicaffe International",
-    "age_h": 18.6
+    "age_h": 46.4
    },
    {
     "t": "Coffee prices today, December 1st: Robusta reverses course and falls, breaking a streak of 3 consecutive days of gains. - Vietnam.vn",
     "src": "Vietnam.vn",
-    "age_h": 18.7
-   },
-   {
-    "t": "Cocoa Futures Rebound on Ivory Coast Dryness - Wisevoter",
-    "src": "Wisevoter",
-    "age_h": 24.4
-   },
-   {
-    "t": "Coffee futures price falls amid sustained selling and oversold technical signals - Traders Union",
-    "src": "Traders Union",
-    "age_h": 28.3
-   },
-   {
-    "t": "Coffee prices today, December 1st: Robusta rises for the third consecutive session, reaching a one-week high. - Vietnam.vn",
-    "src": "Vietnam.vn",
-    "age_h": 42.4
+    "age_h": 46.5
    }
   ],
   "HE_F": [
    {
+    "t": "Lean Hogs (HEUSX) Price Forecast & Prediction 2026–2030 - CoinCodex",
+    "src": "CoinCodex",
+    "age_h": 14.9
+   },
+   {
+    "t": "Lean Hogs (HEUSX) Price History & Historical Data - CoinCodex",
+    "src": "CoinCodex",
+    "age_h": 26.6
+   },
+   {
     "t": "Grains Extend Rally With Oil, Add War/Export Premium - AgWeb",
     "src": "AgWeb",
-    "age_h": 1.9
+    "age_h": 29.8
+   },
+   {
+    "t": "Lean Hogs (HEUSX) Live Price & Chart - CoinCodex",
+    "src": "CoinCodex",
+    "age_h": 31.6
    }
   ],
-  "RB_F": [
+  "RB_F": [],
+  "HO_F": [
    {
-    "t": "Gas prices for 12/01/26: What are drivers paying to start December? - Yahoo Finance",
+    "t": "Diesel Price SHOCK: Futures Soar 16 Cents Amid Market Chaos - Yahoo Finance",
     "src": "Yahoo Finance",
-    "age_h": 26.8
+    "age_h": 32.0
    }
   ],
   "OJ_F": [],
   "SMH": [
    {
-    "t": "Chip Stocks Just Had Their Best Start to December Since 1997",
+    "t": "Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials",
     "src": "yahoo",
-    "age_h": 1.4
+    "age_h": 2.6
    },
    {
-    "t": "SMH vs. SOXX: Nvidia is the Tiebreaker Right Now",
+    "t": "Waiting On IGV To Catch Chips? History Is Mixed",
     "src": "yahoo",
-    "age_h": 3.9
+    "age_h": 2.7
    },
    {
-    "t": "Own AMD? Watch Chip Stocks, Not Nvidia",
+    "t": "Top Semiconductor ETFs to Buy Before 2026 Ends",
     "src": "yahoo",
-    "age_h": 4.6
+    "age_h": 10.4
    },
    {
-    "t": "Taiwan Semiconductor is Down 10% in 6 Months: This Wall Street Desk Says 165% Gains to Come",
+    "t": "Pending Huang Capitol Show Dents Wall Street Pre-Bell; Asia, Europe Up",
     "src": "yahoo",
-    "age_h": 4.7
+    "age_h": 11.1
    },
    {
-    "t": "Huang Capitol Hill Show Triggers Tech Slump Pre-Bell; Asia Mixed, Europe Up",
-    "src": "yahoo",
-    "age_h": 7.2
-   },
-   {
-    "t": "S&P 500, Nasdaq Gain On Support From Revival In AI Trade — AMD, NVDA, TSLA, CBRS In Focus",
-    "src": "yahoo",
-    "age_h": 19.6
-   },
-   {
-    "t": "Update: US Equity Indexes Rise as Communication Services, Technology Boost AI Trade; Treasury Yields Surge With Crude Oil",
-    "src": "yahoo",
-    "age_h": 20.2
-   },
-   {
-    "t": "Update: US Equity Indexes Advance as Communication Services, Technology Boost AI Trade",
-    "src": "yahoo",
-    "age_h": 21.6
-   }
-  ],
-  "XME": [
-   {
-    "t": "XME Mar 2027 96.000 put (XME270319P00096000) stock price, news, quote and history - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 10.2
-   },
-   {
-    "t": "XME Jan 2029 70.000 put (XME290119P00070000) stock price, news, quote and history - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 11.5
-   },
-   {
-    "t": "XME Dec 2026 85.000 call (XME261218C00085000) Seasonal returns chart - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 11.9
-   },
-   {
-    "t": "XME Mar 2027 113.000 call (XME270319C00113000) stock price, news, quote and history - Yahoo Finance Singapore",
-    "src": "Yahoo Finance Singapore",
-    "age_h": 13.6
-   },
-   {
-    "t": "XME Mar 2027 93.000 call (XME270319C00093000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-    "src": "Yahoo! Finance Canada",
-    "age_h": 19.1
-   },
-   {
-    "t": "XME Mar 2027 122.000 put (XME270319P00122000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-    "src": "Yahoo! Finance Canada",
-    "age_h": 19.8
-   },
-   {
-    "t": "Graphique interactif des capital-actions XME270319C00155000| Capital-actions XME Mar 2027 155.000 call - Yahoo Finance France",
-    "src": "Yahoo Finance France",
-    "age_h": 19.9
-   },
-   {
-    "t": "Graphique interactif des capital-actions XME270319C00093000| Capital-actions XME Mar 2027 93.000 call - Yahoo Finance France",
-    "src": "Yahoo Finance France",
-    "age_h": 19.9
-   }
-  ],
-  "GDX": [
-   {
-    "t": "GDX Dec 2026 65.000 call (GDX261207C00065000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-    "src": "Yahoo! Finance Canada",
-    "age_h": 4.6
-   },
-   {
-    "t": "GDX Jan 2029 101.000 put (GDX290119P00101000) interactive stock chart - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 7.6
-   },
-   {
-    "t": "GDX Jan 2027 59.000 put (GDX270115P00059000) interactive stock chart - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 7.6
-   },
-   {
-    "t": "GDX Mar 2027 56.000 call (GDX270319C00056000) interactive stock chart - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 8.8
-   },
-   {
-    "t": "GDX Jun 2028 65.000 call (GDX280616C00065000) interactive stock chart - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 9.8
-   },
-   {
-    "t": "GDX Dec 2026 71.500 put (GDX261211P00071500) interactive stock chart - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 9.9
-   },
-   {
-    "t": "GDX Jan 2028 92.000 put (GDX280121P00092000) interactive stock chart - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 13.0
-   },
-   {
-    "t": "GDX Jan 2029 108.000 call (GDX290119C00108000) stock price, news, quote and history - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 13.1
-   }
-  ],
-  "GDXJ": [
-   {
-    "t": "GDXJ Jan 2029 85.000 call (GDXJ290119C00085000) stock price, news, quote and history - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 7.2
-   },
-   {
-    "t": "GDXJ Dec 2026 90.000 put (GDXJ261211P00090000) stock price, news, quote and history - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 9.8
-   },
-   {
-    "t": "GDXJ Jan 2027 88.000 put (GDXJ270115P00088000) interactive stock chart - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 12.4
-   },
-   {
-    "t": "Options Whale Alert: $179K Bullish Short Put Opened on $GDXJ - Moomoo",
-    "src": "Moomoo",
-    "age_h": 16.9
-   },
-   {
-    "t": "GDXJ261224P00082000 Interactive Stock Chart | GDXJ Dec 2026 82.000 put Stock - Yahoo Finance",
-    "src": "Yahoo Finance",
-    "age_h": 17.1
-   },
-   {
-    "t": "GDXJ Jan 2027 133.000 call (GDXJ270115C00133000) interactive stock chart - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 18.3
-   },
-   {
-    "t": "GDXJ Dec 2026 101.500 call (GDXJ261224C00101500) interactive stock chart - Yahoo Finance Australia",
-    "src": "Yahoo Finance Australia",
-    "age_h": 19.8
-   },
-   {
-    "t": "GDXJ Dec 2026 125.000 put (GDXJ261224P00125000) interactive stock chart - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 19.9
-   }
-  ],
-  "SNDK": [
-   {
-    "t": "Why Sandisk Stock Is Down Today",
-    "src": "yahoo",
-    "age_h": 0.4
-   },
-   {
-    "t": "Nvidia, Marvell, Astera Labs, Berkshire, MongoDB, and More Stocks That Explain Today’s Market",
-    "src": "yahoo",
-    "age_h": 0.9
-   },
-   {
-    "t": "Wall Street’s AI Wunderkind Lost 67% in One Month. His Latest 167-Page Manifesto Reveals He’s Still Betting Big on AI.",
-    "src": "yahoo",
-    "age_h": 1.5
-   },
-   {
-    "t": "Sandisk Stock Is Down 35% in 1 Month. History Says This Is What Happens Next",
-    "src": "yahoo",
-    "age_h": 1.8
-   },
-   {
-    "t": "Does SanDisk Stock's Wild Year Change Anything?",
-    "src": "yahoo",
-    "age_h": 2.9
-   },
-   {
-    "t": "Sandisk Sinks 8% as Nvidia China Probe Hits AI Stocks: Lawmakers Accuse Huang of “Willful Blindness”",
-    "src": "yahoo",
-    "age_h": 3.0
-   },
-   {
-    "t": "BC-Most Active Stocks",
-    "src": "yahoo",
-    "age_h": 3.0
-   },
-   {
-    "t": "Not Micron. Not Sandisk. This Artificial Intelligence (AI) Chip Stock Will Be the Biggest Winner of the Memory Boom in 2027",
-    "src": "yahoo",
-    "age_h": 3.5
-   }
-  ],
-  "CTVA": [
-   {
-    "t": "Global Gene-Edited Seeds Market Report 2026-2036 | Projected to Reach $23.7 Billion as Regulatory Support and Climate-Resilient Crops Drive 19.7% CAGR",
-    "src": "yahoo",
-    "age_h": 3.0
-   },
-   {
-    "t": "Corteva Inc. stock outperforms competitors on strong trading day - MarketWatch",
-    "src": "MarketWatch",
-    "age_h": 20.1
-   },
-   {
-    "t": "Does The Drop In Corteva Stock Change Anything?",
-    "src": "yahoo",
-    "age_h": 24.8
-   },
-   {
-    "t": "10 biggest materials stock losers in November 2026 amid market volatility - TradingView",
-    "src": "TradingView",
-    "age_h": 30.2
-   },
-   {
-    "t": "Corteva, Inc. (CTVA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-    "src": "Yahoo! Finance Canada",
-    "age_h": 36.8
-   },
-   {
-    "t": "\"Violent Night 2\" unveiled at the Los Angeles premiere - KarloBag.eu",
-    "src": "KarloBag.eu",
-    "age_h": 37.0
-   }
-  ],
-  "ALNY": [
-   {
-    "t": "Alnylam’s HELIOS-A Update Strengthens the Case for Amvuttra - TipRanks",
-    "src": "TipRanks",
-    "age_h": 2.0
-   },
-   {
-    "t": "ALNY Jan 2028 180.000 put (ALNY280121P00180000) stock price, news, quote and history - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 8.7
-   },
-   {
-    "t": "ALNY Mar 2027 155.000 put (ALNY270319P00155000) stock historical prices and data - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 12.5
-   },
-   {
-    "t": "ALNY Jan 2029 160.000 put (ALNY290119P00160000) stock price, news, quote and history - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 12.9
-   },
-   {
-    "t": "ALNY Jan 2027 220.000 call (ALNY270115C00220000) Seasonal returns chart - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 13.4
-   },
-   {
-    "t": "Learn Why The Bull Case For Alnylam Pharmaceuticals (ALNY) Could Change Following FDA Approval - Simply Wall St",
-    "src": "Simply Wall St",
-    "age_h": 17.3
-   },
-   {
-    "t": "Alnylam Pharmaceuticals, Inc. (ALNY) stock price, news, quote and history - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 19.3
-   },
-   {
-    "t": "ALNY280121C00130000 Interactive Stock Chart | ALNY Jan 2028 130.000 call Stock - Yahoo Finance",
-    "src": "Yahoo Finance",
-    "age_h": 20.0
-   }
-  ],
-  "NBIS": [
-   {
-    "t": "Michael Burry on Nvidia Chip Rents Falling 30% to 40%: “Prices Have Some Catching Up to Do”",
-    "src": "yahoo",
-    "age_h": 2.9
-   },
-   {
-    "t": "Nebius Expands Partner Ecosystem: Can Enterprise Demand Fuel Growth?",
-    "src": "yahoo",
-    "age_h": 4.9
-   },
-   {
-    "t": "AIB Data Centers to Host Institutional Investor Meetings at StoneX Discovery and Northland Growth Conferences in December",
-    "src": "yahoo",
-    "age_h": 5.0
-   },
-   {
-    "t": "CoreWeave, Nebius and IREN Fall as Nvidia Tightens Neocloud Requirements",
-    "src": "yahoo",
-    "age_h": 5.5
-   },
-   {
-    "t": "Can Qureight Deal Boost CRWV's Position in the AI Healthcare Market?",
-    "src": "yahoo",
-    "age_h": 6.1
-   },
-   {
-    "t": "Stock Market News for Dec 2, 2026",
-    "src": "yahoo",
-    "age_h": 8.2
-   },
-   {
-    "t": "Nvidia’s CFO Says It Has to “Be Selective” With Neoclouds. That’s Bad News for CoreWeave",
-    "src": "yahoo",
-    "age_h": 8.4
-   },
-   {
-    "t": "Is TD SYNNEX (SNX) Undervalued After Its Microsoft AI Push?",
-    "src": "yahoo",
-    "age_h": 9.4
-   }
-  ],
-  "FICO": [
-   {
-    "t": "Vouched Joins FICO Marketplace to Help Enterprises Verify the Humans Behind AI Agents",
-    "src": "yahoo",
-    "age_h": 28.7
-   },
-   {
-    "t": "SoFi Bank, National Association Joins Growing Roster of FICO® Preferred Program Lenders",
-    "src": "yahoo",
-    "age_h": 29.0
-   },
-   {
-    "t": "FICO Redefines Enterprise Fraud Defense With Real-Time Customer Context",
-    "src": "yahoo",
-    "age_h": 29.5
-   },
-   {
-    "t": "Your Credit Score Runs Through One Company—Now It Trades at 18x P/E",
-    "src": "yahoo",
-    "age_h": 34.3
-   },
-   {
-    "t": "Visa unveils Visa Marketing 360, enabling hyper-personalised customer engagement for clients in Asia Pacific",
-    "src": "yahoo",
-    "age_h": 40.5
-   }
-  ],
-  "RDDT": [
-   {
-    "t": "Why Is Palantir Technologies (PLTR) Up 2.9% Since Last Earnings Report?",
-    "src": "yahoo",
-    "age_h": 3.0
-   },
-   {
-    "t": "Reddit (RDDT) vs. META and PINS: Can Reddit Turn Its Loyal User Base Into a Sustainable Growth Engine?",
-    "src": "yahoo",
-    "age_h": 8.9
-   },
-   {
-    "t": "I've Been Day Trading Since Last November and My Strategy Suddenly Stopped Making Money. How Do I Know if It's Me or the Market?",
-    "src": "yahoo",
-    "age_h": 23.3
-   },
-   {
-    "t": "Reddit vs. The Trade Desk: Which Digital Advertising Stock Is a Better Buy for 2027?",
-    "src": "yahoo",
-    "age_h": 23.5
-   },
-   {
-    "t": "Snap Soars 9% on Wells Fargo’s Raised $7 Price Target",
-    "src": "yahoo",
-    "age_h": 26.1
-   },
-   {
-    "t": "Reddit to Present at the Wells Fargo 10th Annual TMT Summit",
-    "src": "yahoo",
-    "age_h": 28.5
-   },
-   {
-    "t": "Google Wants Search to Become a “Personal Knowledge Agent.” That’s Alphabet’s Answer to the AI Threat",
-    "src": "yahoo",
-    "age_h": 43.2
-   }
-  ],
-  "CRWV": [
-   {
-    "t": "What Just Happened To CoreWeave Stock?",
-    "src": "yahoo",
-    "age_h": 0.3
-   },
-   {
-    "t": "Michael Burry on Nvidia Chip Rents Falling 30% to 40%: “Prices Have Some Catching Up to Do”",
-    "src": "yahoo",
-    "age_h": 2.9
-   },
-   {
-    "t": "Update: Market Chatter: CoreWeave to Raise $4.3 Billion Through Loan Backed by Meta Contract",
-    "src": "yahoo",
-    "age_h": 3.0
-   },
-   {
-    "t": "CoreWeave Is the Real Loser as OpenAI Is “Struggling to Close” Its $20 Billion Round",
-    "src": "yahoo",
-    "age_h": 3.8
-   },
-   {
-    "t": "IREN’s $20 Billion Backlog Could Change Its Stock Outlook",
-    "src": "yahoo",
-    "age_h": 3.9
-   },
-   {
-    "t": "Bill Ackman Warns: “The Fed Is About to Make Another Mistake” as Fed Governor Pushes for 50 Basis Point Hike",
-    "src": "yahoo",
-    "age_h": 3.9
-   },
-   {
-    "t": "Nebius Expands Partner Ecosystem: Can Enterprise Demand Fuel Growth?",
-    "src": "yahoo",
-    "age_h": 4.9
-   },
-   {
-    "t": "CoreWeave, Nebius and IREN Fall as Nvidia Tightens Neocloud Requirements",
-    "src": "yahoo",
-    "age_h": 5.5
-   }
-  ],
-  "COIN": [
-   {
-    "t": "What Triggered The Move In Robinhood Stock?",
-    "src": "yahoo",
-    "age_h": 0.4
-   },
-   {
-    "t": "Why Did Coinbase Stock Jump?",
-    "src": "yahoo",
-    "age_h": 0.9
-   },
-   {
-    "t": "Coinbase has some love advice for crypto investors",
-    "src": "yahoo",
-    "age_h": 1.0
-   },
-   {
-    "t": "Is Coinbase Stock Stronger Than It Looks?",
-    "src": "yahoo",
-    "age_h": 1.7
-   },
-   {
-    "t": "Can Prediction Markets Unlock Long-Term Growth for ICE Shares?",
-    "src": "yahoo",
-    "age_h": 1.8
-   },
-   {
-    "t": "Coinbase CEO Sees 99.999% of Transactions Going Agent-to-Agent. On Black Friday, Crypto Rails Barely Moved",
-    "src": "yahoo",
-    "age_h": 4.4
-   },
-   {
-    "t": "Cathie Wood Just Bought $6 Million of Robinhood Markets",
-    "src": "yahoo",
-    "age_h": 9.2
-   },
-   {
-    "t": "CFTC names Coinbase, Goldman, CME and crypto firms for Dec. 15 24/7 trading roundtable",
-    "src": "yahoo",
-    "age_h": 9.7
-   }
-  ],
-  "RKLB": [
-   {
-    "t": "This Company’s Backlog Could Tell Investors Something Important About Its Future",
-    "src": "yahoo",
-    "age_h": 0.4
-   },
-   {
-    "t": "Is Rocket Lab Stock Increasing Your Market Risk?",
-    "src": "yahoo",
-    "age_h": 4.7
-   },
-   {
-    "t": "SpaceX's $24 Billion AI Supercomputer Plan Sends Space Stocks Higher",
-    "src": "yahoo",
-    "age_h": 6.9
-   },
-   {
-    "t": "Rocket Lab (RKLB) Could Be 36% Undervalued As Valuation Views Split",
-    "src": "yahoo",
-    "age_h": 7.3
-   },
-   {
-    "t": "AST SpaceMobile Soars 25% in a Week, but Two Analysts Just Cut Their Targets to $30",
-    "src": "yahoo",
-    "age_h": 11.5
-   },
-   {
-    "t": "Tesla, SpaceX, and Rocket Lab Stock: Only 1 Is a Buy to Me",
-    "src": "yahoo",
-    "age_h": 14.9
-   },
-   {
-    "t": "RKLB Stock Slips Overnight: Rocket Lab CFO Files To Sell $7.6M In Shares — Traders Weigh Upside Against SpaceX",
-    "src": "yahoo",
-    "age_h": 16.5
-   },
-   {
-    "t": "What Just Happened To Rocket Lab Stock?",
-    "src": "yahoo",
-    "age_h": 23.3
-   }
-  ],
-  "ALB": [
-   {
-    "t": "Can Albemarle's Cash Carry Its Stock To $120?",
-    "src": "yahoo",
-    "age_h": 2.9
-   },
-   {
-    "t": "Mercury - Global Strategic Business Report 2026: Secure Share of the $5.1 Billion Market by 2032 as ACI Alloys, Albemarle Corporation, Henan Tianfu Chemical and",
-    "src": "yahoo",
-    "age_h": 3.9
-   },
-   {
-    "t": "Do You Like Cash? Consider Albemarle Stock",
-    "src": "yahoo",
-    "age_h": 24.8
-   },
-   {
-    "t": "5 Best Battery and EV Stocks to Buy in 2027",
-    "src": "yahoo",
-    "age_h": 27.5
-   },
-   {
-    "t": "Lithium Americas Down 68% YTD: Is This Penny Stock a Buy on the Dip?",
-    "src": "yahoo",
-    "age_h": 29.1
-   }
-  ],
-  "FIS": [
-   {
-    "t": "Freeski’s finest set for showdown at Shougang for Beijing Big Air - International Ski and Snowboard Federation (FIS)",
-    "src": "International Ski and Snowboard Federati",
-    "age_h": 3.7
-   },
-   {
-    "t": "Hagen homes in on more success as women's season takes off in Trondheim - International Ski and Snowboard Federation (FIS)",
-    "src": "International Ski and Snowboard Federati",
-    "age_h": 3.8
-   },
-   {
-    "t": "Singapore Fintech Festival 2026: FIS's Carson Pickens on the future of agentic AI - FF News",
-    "src": "FF News",
-    "age_h": 4.7
-   },
-   {
-    "t": "Warwickshire service wins national award for reaching local families - Warwickshire County Council",
-    "src": "Warwickshire County Council",
-    "age_h": 5.1
-   },
-   {
-    "t": "FIS: Fuel Oil Report 2 Dec - engine.online",
-    "src": "engine.online",
-    "age_h": 5.2
-   },
-   {
-    "t": "Audi FIS World Cup returns to Killington for the ninth time – ABC22 & FOX44 - MyChamplainValley.com",
-    "src": "MyChamplainValley.com",
-    "age_h": 5.8
-   },
-   {
-    "t": "Confidence boost for Singapore alpine skier Faiz Basha after breakthroughs in UAE, Belgium - The Straits Times",
-    "src": "The Straits Times",
-    "age_h": 6.5
-   },
-   {
-    "t": "FIS controller explains requirements for jumpsuit sleeves — Interia Sport - UA.NEWS",
-    "src": "UA.NEWS",
-    "age_h": 7.4
-   }
-  ],
-  "ARM": [
-   {
-    "t": "Arm’s Server Market Share Could Top 60%. Here’s What That Means for Investors",
-    "src": "yahoo",
-    "age_h": 3.4
-   },
-   {
-    "t": "Should Investors Buy ARM as AI Growth Collides With a Rich Valuation?",
-    "src": "yahoo",
-    "age_h": 3.7
-   },
-   {
-    "t": "Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck",
-    "src": "yahoo",
-    "age_h": 3.8
-   },
-   {
-    "t": "ARM Jumps 12.7% in 1 Week as AI Growth Meets Steep Valuation Risks",
-    "src": "yahoo",
-    "age_h": 4.0
-   },
-   {
-    "t": "Arm's AWS Graviton5 Push Could Deepen Its Data Center Royalty Base",
-    "src": "yahoo",
-    "age_h": 4.0
-   },
-   {
-    "t": "Arm Holdings (ARM) Extends Strong Growth, Is The Upside Already Priced In?",
+    "t": "Nvidia Drops 3% After Huang's Testimony. Sell Before He Testifies Again?",
     "src": "yahoo",
     "age_h": 11.2
    },
    {
-    "t": "Arm Holdings (ARM) Takes A Stake In AI CPU Startup",
+    "t": "Chip Stocks Just Had Their Best Start to December Since 1997",
     "src": "yahoo",
-    "age_h": 12.3
+    "age_h": 29.2
    },
    {
-    "t": "Intel’s Custom Chip Run Rate Tops $5B Under CEO Lip-Bu Tan — Now It’s Coming For Arm’s Server Chip Designs",
+    "t": "SMH vs. SOXX: Nvidia is the Tiebreaker Right Now",
     "src": "yahoo",
-    "age_h": 13.3
+    "age_h": 31.7
+   },
+   {
+    "t": "Own AMD? Watch Chip Stocks, Not Nvidia",
+    "src": "yahoo",
+    "age_h": 32.4
    }
   ],
-  "INTU": [
+  "XME": [
    {
-    "t": "Can Intuit's 12% Cash Yield Lift It To $410?",
-    "src": "yahoo",
-    "age_h": 3.0
+    "t": "XME Mar 2027 116.000 put (XME270319P00116000) interactive stock chart - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 6.5
    },
    {
-    "t": "3 AI Stocks Trading At Least 41% Below Fair Value",
-    "src": "yahoo",
-    "age_h": 19.2
+    "t": "XME Mar 2027 116.000 put (XME270319P00116000) stock price, news, quote and history - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 7.2
    },
    {
-    "t": "Intuit CTO Alex Balazs to Present at the Barclays 24th Annual Global Technology Conference",
-    "src": "yahoo",
-    "age_h": 21.5
+    "t": "XME Mar 2027 109.000 call (XME270319C00109000) stock price, news, quote and history - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 11.7
    },
    {
-    "t": "Intuit CFO Sandeep Aujla to Present at the Nasdaq 55th Investor Conference",
-    "src": "yahoo",
-    "age_h": 21.5
+    "t": "XME Mar 2027 109.000 call (XME270319C00109000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "src": "Yahoo! Finance Canada",
+    "age_h": 11.9
    },
    {
-    "t": "Intuit Expands AI Reach: Can Partnerships Drive Growth?",
+    "t": "XME Jan 2027 85.000 put (XME270115P00085000) Seasonal returns chart - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 21.2
+   },
+   {
+    "t": "XME Mar 2027 110.000 put (XME270319P00110000) interactive stock chart - Yahoo Finance Australia",
+    "src": "Yahoo Finance Australia",
+    "age_h": 24.3
+   },
+   {
+    "t": "XME270115P00064000 interactive stock chart | XME Jan 2027 64.000 put stock - Yahoo Finance Australia",
+    "src": "Yahoo Finance Australia",
+    "age_h": 27.5
+   },
+   {
+    "t": "XME Mar 2027 89.000 put (XME270319P00089000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "src": "Yahoo! Finance Canada",
+    "age_h": 33.0
+   }
+  ],
+  "GDX": [
+   {
+    "t": "Gold Miners ETF Climbs 16% in Under Two Weeks as Precious Metals Rebound - Quantisnow",
+    "src": "Quantisnow",
+    "age_h": 8.7
+   },
+   {
+    "t": "Gold Miners ETF Climbs 16% in Under Two Weeks as Precious Metals Rebound",
     "src": "yahoo",
+    "age_h": 8.9
+   },
+   {
+    "t": "GDX261224P00082500 Interactive Stock Chart | GDX Dec 2026 82.500 put Stock - Yahoo Finance",
+    "src": "Yahoo Finance",
+    "age_h": 9.4
+   },
+   {
+    "t": "GDX: Beware The Value Trap (NYSEARCA:GDX) - Seeking Alpha",
+    "src": "Seeking Alpha",
+    "age_h": 23.9
+   },
+   {
+    "t": "GDXY: Eroding Rapidly, And The Underlying Faces A Tough Year Ahead - Seeking Alpha",
+    "src": "Seeking Alpha",
     "age_h": 24.6
    },
    {
-    "t": "Is Intuit (INTU) A Bargain Following FY2027 Guidance And Its Dividend Raise?",
-    "src": "yahoo",
-    "age_h": 27.3
+    "t": "GDX261211P00075000 Interactive Stock Chart | GDX Dec 2026 75.000 put Stock - Yahoo Finance",
+    "src": "Yahoo Finance",
+    "age_h": 27.4
    },
    {
-    "t": "Quicken Names Mike Grossman CEO as Eric Dunn Transitions to Chairman",
-    "src": "yahoo",
-    "age_h": 28.4
+    "t": "General Dynamics Corporation (GDX.F) Seasonal returns chart - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 28.5
    },
    {
-    "t": "Which stocks carry the highest fair value upside into year end?",
-    "src": "yahoo",
-    "age_h": 29.7
+    "t": "VanEck Gold Miners ETF (GDX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "src": "Yahoo! Finance Canada",
+    "age_h": 28.6
    }
   ],
-  "ALAB": [
+  "GDXJ": [
    {
-    "t": "Nvidia, Marvell, Astera Labs, Berkshire, MongoDB, and More Stocks That Explain Today’s Market",
-    "src": "yahoo",
-    "age_h": 0.9
+    "t": "GDXJ Feb 2027 120.000 put (GDXJ270219P00120000) stock price, news, quote and history - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 13.2
    },
    {
-    "t": "Astera Labs Chairman's Stock Sale Plan Rattles Investors",
-    "src": "yahoo",
-    "age_h": 1.3
+    "t": "GDXJ261211C00090000 interactive stock chart | GDXJ Dec 2026 90.000 call stock - Yahoo Finance Australia",
+    "src": "Yahoo Finance Australia",
+    "age_h": 13.9
    },
    {
-    "t": "Astera Labs Slides as Marvell Says UALink Switches Are Over",
-    "src": "yahoo",
-    "age_h": 1.4
+    "t": "GDXJ270115P00096000 Interactive Stock Chart | GDXJ Jan 2027 96.000 put Stock - Yahoo Finance",
+    "src": "Yahoo Finance",
+    "age_h": 15.7
    },
    {
-    "t": "Credo Stock Sinks After Earnings: The Margin Guide That Spoiled a Blowout Quarter",
-    "src": "yahoo",
-    "age_h": 2.0
+    "t": "GDXJ Dec 2026 90.000 call (GDXJ261204C00090000) stock price, news, quote and history - Yahoo Finance Australia",
+    "src": "Yahoo Finance Australia",
+    "age_h": 16.2
    },
    {
-    "t": "What Changed For Astera Labs Stock, And What Didn't?",
+    "t": "GDXJ Dec 2026 97.000 put (GDXJ261231P00097000) Interactive Stock Chart - Yahoo Finance",
+    "src": "Yahoo Finance",
+    "age_h": 17.4
+   },
+   {
+    "t": "GDXJ Dec 2026 76.000 put (GDXJ261204P00076000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "src": "Yahoo! Finance Canada",
+    "age_h": 22.9
+   },
+   {
+    "t": "GDXJ Dec 2026 79.000 put (GDXJ261204P00079000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "src": "Yahoo! Finance Canada",
+    "age_h": 23.8
+   },
+   {
+    "t": "GDXJ Dec 2026 87.500 put (GDXJ261204P00087500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "src": "Yahoo! Finance Canada",
+    "age_h": 24.4
+   }
+  ],
+  "SNDK": [
+   {
+    "t": "Sandisk's CEO Says Investors Are Reading Too Much Into Falling Flash Memory Spot Prices. Here's My Take on the Stock.",
+    "src": "yahoo",
+    "age_h": 0.4
+   },
+   {
+    "t": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
+    "src": "yahoo",
+    "age_h": 2.1
+   },
+   {
+    "t": "Billionaire Ray Dalio’s Bridgewater Grew Its SanDisk Stake From 317 Shares to 66,756",
     "src": "yahoo",
     "age_h": 2.7
    },
    {
-    "t": "Astera Labs, Coherent, Applied Optoelectronics Drop. Why Marvell Hit Networking Stocks.",
-    "src": "yahoo",
-    "age_h": 3.2
-   },
-   {
-    "t": "Amazon Trainium Deal Could Reshape The Case For Astera Labs Stock",
-    "src": "yahoo",
-    "age_h": 3.2
-   },
-   {
-    "t": "Astera Labs (ALAB) Stock Looks Fully Valued On Future Cash Flow",
-    "src": "yahoo",
-    "age_h": 4.3
-   }
-  ],
-  "MSTR": [
-   {
-    "t": "If You Ran Strategy, What Would You Do?",
-    "src": "yahoo",
-    "age_h": 0.6
-   },
-   {
-    "t": "Strong Demand and Bookings Momentum Drove Nutanix (NTNX) in Q3",
-    "src": "yahoo",
-    "age_h": 0.7
-   },
-   {
-    "t": "Transitory Headwinds Give Way to Stronger Earnings Growth for NRG Energy (NRG)",
-    "src": "yahoo",
-    "age_h": 0.8
-   },
-   {
-    "t": "Jabil (JBL) Declined in Q3 Despite a Favorable Earnings Report",
-    "src": "yahoo",
-    "age_h": 1.0
-   },
-   {
-    "t": "Renaissance Investment Management Sold Copart (CPRT) Amid Rising Competition",
-    "src": "yahoo",
-    "age_h": 1.1
-   },
-   {
-    "t": "Does Autodesk (ADSK) Offer a Compelling Valuation Opportunity?",
-    "src": "yahoo",
-    "age_h": 1.2
-   },
-   {
-    "t": "Competition Concerns Weighed on AppLovin’s (APP) Performance in Q3",
-    "src": "yahoo",
-    "age_h": 1.3
-   },
-   {
-    "t": "Full Production of Vera Rubin Platform Strengthens NVIDIA Corporation (NVDA)",
-    "src": "yahoo",
-    "age_h": 4.2
-   }
-  ],
-  "APTV": [
-   {
-    "t": "APTV: China and adjacent-market growth, cost discipline and 2027 repurchases anchor the outlook - TradingView",
-    "src": "TradingView",
-    "age_h": 3.8
-   },
-   {
-    "t": "APTV Jan 2029 30.000 call (APTV290119C00030000) stock price, news, quote and history - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 12.1
-   },
-   {
-    "t": "APTV Feb 2027 72.500 put (APTV270219P00072500) Seasonal returns chart - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 12.8
-   },
-   {
-    "t": "APTV261218C00042500 Interactive Stock Chart | APTV Dec 2026 42.500 call Stock - Yahoo Finance",
-    "src": "Yahoo Finance",
-    "age_h": 25.1
-   },
-   {
-    "t": "Can Aptiv (NYSE:APTV) Build Momentum Through Strong Execution? - Kalkine Media",
-    "src": "Kalkine Media",
-    "age_h": 26.2
-   },
-   {
-    "t": "Here is What to Know Beyond Why Aptiv PLC (APTV) is a Trending Stock",
-    "src": "yahoo",
-    "age_h": 29.5
-   },
-   {
-    "t": "Here is What to Know Beyond Why Aptiv PLC (APTV) is a Trending Stock - Yahoo Finance",
-    "src": "Yahoo Finance",
-    "age_h": 29.5
-   },
-   {
-    "t": "APTV270521C00035000 interactive stock chart | APTV May 2027 35.000 call stock - Yahoo Finance Australia",
-    "src": "Yahoo Finance Australia",
-    "age_h": 35.7
-   }
-  ],
-  "ORCL": [
-   {
-    "t": "Is Nvidia the AI stock still worth 'betting the farm' on?",
-    "src": "yahoo",
-    "age_h": 0.4
-   },
-   {
-    "t": "If You Ran Strategy, What Would You Do?",
-    "src": "yahoo",
-    "age_h": 0.6
-   },
-   {
-    "t": "Bloom Energy’s 138% Growth Attacks the Real AI Bottleneck—While Vertiv Just Cools What Already Has Power",
-    "src": "yahoo",
-    "age_h": 0.7
-   },
-   {
-    "t": "Bloom Energy’s 2027 Bull Case: A 4.3GW SpaceX Catalyst Could Turn Today’s ~$220 Price Into $350",
-    "src": "yahoo",
-    "age_h": 0.7
-   },
-   {
-    "t": "Palantir Stock Nearly Flat Over a Year: Is PLTR Worth Buying Now?",
-    "src": "yahoo",
-    "age_h": 1.3
-   },
-   {
-    "t": "Bloom Energy Just Gained 43% in a Week. Is SpaceX’s 4.3GW Plan Really That Good?",
-    "src": "yahoo",
-    "age_h": 3.1
-   },
-   {
-    "t": "Amazon Is Selling Its First Convertible Bonds Since the Dot-Com Era",
-    "src": "yahoo",
-    "age_h": 3.3
-   },
-   {
-    "t": "MongoDB Earnings Beat But Stock Slides. Here's Why.",
-    "src": "yahoo",
-    "age_h": 3.4
-   }
-  ],
-  "PODD": [
-   {
-    "t": "Labcorp Stock Gains 39.9% Over the Past Year: What's Driving the Rise?",
-    "src": "yahoo",
-    "age_h": 4.2
-   },
-   {
-    "t": "Is This the Right Time to Add Bio-Rad Stock to Your Portfolio?",
-    "src": "yahoo",
-    "age_h": 4.5
-   },
-   {
-    "t": "Haemonetics Gains 50.8% Year to Date: What's Driving the Rally?",
-    "src": "yahoo",
-    "age_h": 5.9
-   },
-   {
-    "t": "Does TNDM Stock Still Deserve a Place in Your Portfolio?",
-    "src": "yahoo",
-    "age_h": 24.7
-   },
-   {
-    "t": "Should You Continue to Hold DGX Stock in Your Portfolio?",
-    "src": "yahoo",
-    "age_h": 29.8
-   }
-  ],
-  "INTC": [
-   {
-    "t": "Is Nvidia the AI stock still worth 'betting the farm' on?",
-    "src": "yahoo",
-    "age_h": 0.4
-   },
-   {
-    "t": "Intel Stock Gets Snagged in Report of Delay at Elon Musk’s Chip-Making Operation",
-    "src": "yahoo",
-    "age_h": 0.8
-   },
-   {
-    "t": "What Did Texas Instruments Do That Intel Did Not?",
-    "src": "yahoo",
-    "age_h": 0.9
-   },
-   {
-    "t": "Good News for Nvidia: Incoming Intel Chair Is “A Lot Less Interested in Jensen Huang” Than Alice Huang",
-    "src": "yahoo",
-    "age_h": 1.4
-   },
-   {
-    "t": "Why Did Intel Stock Jump?",
-    "src": "yahoo",
-    "age_h": 1.4
-   },
-   {
-    "t": "Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027?",
-    "src": "yahoo",
-    "age_h": 1.6
-   },
-   {
-    "t": "Scott Galloway: “Nvidia Has Been Nationalized.” Trump’s Team Now Weighs a Stake, and Intel Shows What Comes Next",
-    "src": "yahoo",
-    "age_h": 2.4
-   },
-   {
-    "t": "Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says",
-    "src": "yahoo",
-    "age_h": 2.6
-   }
-  ],
-  "WDC": [
-   {
-    "t": "Western Digital (WDC) Upgraded to Strong Buy: Here's What You Should Know",
-    "src": "yahoo",
-    "age_h": 2.5
-   },
-   {
-    "t": "Micron Falls 24% in Three Months: Why Investors Should Hold MU Stock",
+    "t": "A Few Tech Stocks Are Winning in the Encryption Warning Aftermath",
     "src": "yahoo",
     "age_h": 4.1
    },
    {
-    "t": "SanDisk Falls 5%, Micron Dips 2% as DOJ’s NVIDIA Subpoena in China Smuggling Probes Hits AI Chip Stocks; Seagate Slides 3%",
+    "t": "SanDisk’s 2027 Setup: Why a $15.5B Buyback Could Send This $90 Stock Past $200",
     "src": "yahoo",
-    "age_h": 4.3
+    "age_h": 4.5
    },
    {
-    "t": "Seagate Just Dropped 14% in a Month. Analyst Mark Newman: “Our Top Pick Is Still Seagate”",
+    "t": "SanDisk Rallies 9% With $100 in Sight: Is SNDK the Best Value in Tech Today?",
+    "src": "yahoo",
+    "age_h": 6.3
+   },
+   {
+    "t": "BC-Most Active Stocks",
     "src": "yahoo",
     "age_h": 6.8
    },
    {
-    "t": "Zacks Investment Ideas feature highlights: Western Digital and Sandisk",
+    "t": "Sandisk Soars 9% as Goldman Sachs Favors It Over Newly Upgraded Micron",
     "src": "yahoo",
-    "age_h": 11.7
-   },
-   {
-    "t": "Morgan Stanley’s 5 Best Data Center and Memory Stocks To Buy for 2027",
-    "src": "yahoo",
-    "age_h": 18.0
-   },
-   {
-    "t": "What Is Driving Micron Stock?",
-    "src": "yahoo",
-    "age_h": 23.3
-   },
-   {
-    "t": "What Sent Seagate Stock Higher On Monday?",
-    "src": "yahoo",
-    "age_h": 23.5
+    "age_h": 7.0
    }
   ],
-  "BSX": [
+  "CTVA": [
    {
-    "t": "Why You Need To Pay Attention To Boston Scientific Stock?",
-    "src": "yahoo",
-    "age_h": 1.6
-   },
-   {
-    "t": "Is Boston Scientific Stock Underperforming the S&P 500?",
-    "src": "yahoo",
-    "age_h": 6.3
-   },
-   {
-    "t": "Abbott wins FDA approval for next-generation LAA occluder",
-    "src": "yahoo",
-    "age_h": 10.6
-   },
-   {
-    "t": "Boston Scientific announces completion of $3 billion and €4.25 billion offerings of senior notes",
-    "src": "yahoo",
-    "age_h": 21.3
-   },
-   {
-    "t": "Can Boston Scientific Stock Jump 30%?",
-    "src": "yahoo",
-    "age_h": 26.3
-   },
-   {
-    "t": "Veterinary Endoscopy Systems Market Intelligence Report 2026-2030: Capitalize on 8.7% CAGR with Johnson & Johnson, Medtronic, Fujifilm, Stryker, and Boston Scie",
-    "src": "yahoo",
-    "age_h": 27.9
-   }
-  ],
-  "GLW": [
-   {
-    "t": "Corning Appoints Daniel Eggers to Its Board of Directors",
-    "src": "yahoo",
-    "age_h": 1.5
-   },
-   {
-    "t": "Corning Stock Slides 41.1% in Six Months: Buy, Hold or Sell?",
-    "src": "yahoo",
-    "age_h": 3.2
-   },
-   {
-    "t": "Can Corning's Healthcare Innovations Create New Growth Opportunities?",
-    "src": "yahoo",
-    "age_h": 29.1
-   },
-   {
-    "t": "How U.S. Manufacturing Expansion Will Impact Corning (GLW) Stock",
-    "src": "yahoo",
-    "age_h": 29.3
-   },
-   {
-    "t": "Nvidia Shares Jump. Its New AI Deals Stretch From U.S. Factories to Space",
-    "src": "yahoo",
-    "age_h": 30.3
-   },
-   {
-    "t": "NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers",
-    "src": "yahoo",
-    "age_h": 32.5
-   }
-  ],
-  "AMAT": [
-   {
-    "t": "Is Nvidia the AI stock still worth 'betting the farm' on?",
-    "src": "yahoo",
-    "age_h": 0.4
-   },
-   {
-    "t": "Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines",
-    "src": "yahoo",
-    "age_h": 2.7
-   },
-   {
-    "t": "AMAT Surges 30% in a Year: Time to Buy, Sell or Hold the Stock?",
-    "src": "yahoo",
-    "age_h": 3.8
-   },
-   {
-    "t": "The Real AI Bottleneck Isn’t New Fabs—It’s ASML Slots Priced Into 2030",
-    "src": "yahoo",
-    "age_h": 4.7
-   },
-   {
-    "t": "ASML (ASML) vs. AMAT and LRCX: Can the EUV Monopoly Keep Compounding Through the AI Chip Boom?",
-    "src": "yahoo",
-    "age_h": 8.9
-   },
-   {
-    "t": "Freedom Broker Cut Its Applied Materials Target to $490 After a Beat. It Still Sees 47% Upside",
-    "src": "yahoo",
-    "age_h": 16.9
-   },
-   {
-    "t": "Nvidia Says Micron Will Put Over $250 Billion Into U.S. Memory Manufacturing. That Competes With Its Buyback",
-    "src": "yahoo",
-    "age_h": 17.8
-   },
-   {
-    "t": "David Tepper and 8 Other Big Funds Bought Lam Research Last Quarter. Stanley Druckenmiller and 23 Others Sold. Who’s Right?",
-    "src": "yahoo",
-    "age_h": 21.3
-   }
-  ],
-  "LRCX": [
-   {
-    "t": "Semiconductor Specific Process Local Scrubber Market - Global Forecast 2026-2032: Wet, Dry and Hybrid Abatement Assessed Across CVD, Etch and CMP, Profiling Eba",
-    "src": "yahoo",
-    "age_h": 4.4
-   },
-   {
-    "t": "The Real AI Bottleneck Isn’t New Fabs—It’s ASML Slots Priced Into 2030",
-    "src": "yahoo",
-    "age_h": 4.7
-   },
-   {
-    "t": "New buybacks will offer support to chip stocks: BofA",
-    "src": "yahoo",
-    "age_h": 5.5
-   },
-   {
-    "t": "Lam Research Sees Advanced Packaging Growth Above 70% as Chipmakers Push for Speed",
-    "src": "yahoo",
-    "age_h": 6.3
-   },
-   {
-    "t": "ASML (ASML) vs. AMAT and LRCX: Can the EUV Monopoly Keep Compounding Through the AI Chip Boom?",
-    "src": "yahoo",
-    "age_h": 8.9
-   },
-   {
-    "t": "The Zacks Analyst Blog Highlights Chevron, Lam Research, BlackRock and Utah Medical",
-    "src": "yahoo",
-    "age_h": 10.1
-   },
-   {
-    "t": "Lam Research (LRCX) Generates Cash as Chipmaking Becomes More Complex",
-    "src": "yahoo",
-    "age_h": 14.5
-   },
-   {
-    "t": "Nvidia Says Micron Will Put Over $250 Billion Into U.S. Memory Manufacturing. That Competes With Its Buyback",
-    "src": "yahoo",
-    "age_h": 17.8
-   }
-  ],
-  "BABA": [
-   {
-    "t": "Top Midday Stories: Huang Acknowledges Nvidia Chip Diversions to China; 'Oracle of Omaha' Warren Buffett Dies at 96",
-    "src": "yahoo",
-    "age_h": 1.2
-   },
-   {
-    "t": "How Nvidia and Amazon are chasing China's open-source AI lead",
-    "src": "yahoo",
-    "age_h": 5.0
-   },
-   {
-    "t": "China Stock Traverses Long Road Toward Buy Zone. Will It Blast Through Great Wall Of Resistance?",
-    "src": "yahoo",
-    "age_h": 5.5
-   },
-   {
-    "t": "This Tech Company Is Quietly Growing Its AI Business. And No, It’s Not Alphabet or Amazon.",
-    "src": "yahoo",
-    "age_h": 6.2
-   },
-   {
-    "t": "Nvidia stock faces fresh China worries -- Why the biggest buyers are looking elsewhere",
-    "src": "yahoo",
-    "age_h": 6.5
-   },
-   {
-    "t": "A $1.5 Billion Hedge Fund Bought These 3 Stocks Last Quarter",
-    "src": "yahoo",
-    "age_h": 8.7
-   },
-   {
-    "t": "Market Chatter: Alibaba, Tencent, ByteDance Plan to Shift 2027 Nvidia Budgets to Domestic Chip Options",
-    "src": "yahoo",
-    "age_h": 9.2
-   },
-   {
-    "t": "NVDA, AMD, MU, SMCI Slide Overnight: Retail Weighs DOJ’s Move To Subpoena Nvidia In China Chip-Smuggling Probes",
-    "src": "yahoo",
-    "age_h": 10.6
-   }
-  ],
-  "BIDU": [
-   {
-    "t": "BIDU Dec 2026 80.000 put (BIDU261204P00080000) stock price, news, quote and history - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 4.0
-   },
-   {
-    "t": "BIDU Dec 2026 76.000 call (BIDU261204C00076000) stock price, news, quote and history - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 4.6
-   },
-   {
-    "t": "BIDU Dec 2026 73.000 put (BIDU261204P00073000) stock price, news, quote and history - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 4.6
-   },
-   {
-    "t": "BIDU Dec 2026 73.000 put (BIDU261231P00073000) Seasonal returns chart - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 7.5
-   },
-   {
-    "t": "Baidu investors urged to act before Nov 13 lead plaintiff deadline - scanx.trade",
-    "src": "scanx.trade",
-    "age_h": 9.0
-   },
-   {
-    "t": "BIDU Dec 2026 81.000 call (BIDU261204C00081000) stock price, news, quote and history - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 9.7
-   },
-   {
-    "t": "BIDU261218C00063000 Interactive Stock Chart | BIDU Dec 2026 63.000 call Stock - Yahoo Finance",
-    "src": "Yahoo Finance",
-    "age_h": 9.7
-   },
-   {
-    "t": "BIDU Dec 2026 53.000 put (BIDU261204P00053000) Seasonal returns chart - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 11.3
-   }
-  ],
-  "TME": [
-   {
-    "t": "Panasonic Names 2026 Distribution Award Winners - Wisevoter",
-    "src": "Wisevoter",
-    "age_h": 5.5
-   },
-   {
-    "t": "Editorial: Community series in implications of immune landscape in tumor microenvironment, volume II - Frontiers",
-    "src": "Frontiers",
-    "age_h": 9.5
-   },
-   {
-    "t": "BIGBANG 2026-2027 WORLD TOUR IN HONG KONG Concludes Successfully - ANTARA News",
-    "src": "ANTARA News",
-    "age_h": 10.3
-   },
-   {
-    "t": "TME Jan 2027 35.000 call (TME270115C00035000) stock price, news, quote and history - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 10.6
-   },
-   {
-    "t": "Merlin strikes licensing deal with ByteDance’s Soda Music in China, two years after TikTok let its Merlin agreement expire - Music Business Worldwide",
-    "src": "Music Business Worldwide",
-    "age_h": 31.9
-   },
-   {
-    "t": "TME Signs Global Distribution Deal With Isocom Components for Optoelectronic Products - Electronics For You BUSINESS",
-    "src": "Electronics For You BUSINESS",
-    "age_h": 34.3
-   },
-   {
-    "t": "Our Top Sellers This Month - The Mom Edit",
-    "src": "The Mom Edit",
-    "age_h": 39.7
-   },
-   {
-    "t": "‘Nils – The New Adventure’ Takes Flight with Türkiye Release & International Deals - Animation Magazine",
-    "src": "Animation Magazine",
-    "age_h": 45.6
-   }
-  ],
-  "BILI": [
-   {
-    "t": "Target downgraded, Amgen upgraded: Wall Street's top analyst calls",
-    "src": "yahoo",
-    "age_h": 3.8
-   },
-   {
-    "t": "Bilibili named a new long at Hedgeye (BILI:NASDAQ) - Seeking Alpha",
-    "src": "Seeking Alpha",
-    "age_h": 4.1
-   },
-   {
-    "t": "Bilibili named a new long at Hedgeye - TradingView",
-    "src": "TradingView",
-    "age_h": 4.1
-   },
-   {
-    "t": "Goldman resumed coverage on Bilibili with a new price target - Quantisnow",
+    "t": "Corteva upgraded by BNP Paribas Exane with a new price target - Quantisnow",
     "src": "Quantisnow",
-    "age_h": 5.9
+    "age_h": 9.7
    },
    {
-    "t": "Goldman Sachs Maintains Bilibili(BILI.US) With Buy Rating, Cuts Target Price to $17 - 富途牛牛",
-    "src": "富途牛牛",
-    "age_h": 11.3
+    "t": "Corteva upgraded to Outperform from Neutral at BNP Paribas - TipRanks",
+    "src": "TipRanks",
+    "age_h": 12.2
    },
    {
-    "t": "Goldman Sachs Reinstates Bilibili (BILI) at Buy - StreetInsider",
-    "src": "StreetInsider",
-    "age_h": 11.5
+    "t": "CTVA270319P00020000 interactive stock chart | CTVA Mar 2027 20.000 put stock - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 13.2
    },
    {
-    "t": "Goldman Sachs Restarts Bilibili (BILI) Coverage at Buy With $17 Target - GuruFocus",
-    "src": "GuruFocus",
-    "age_h": 18.7
+    "t": "CTVA Mar 2027 20.000 put (CTVA270319P00020000) interactive stock chart - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 13.9
    },
    {
-    "t": "BILI Dec 2026 6.000 put (BILI261218P00006000) Seasonal Returns Chart - Yahoo Finance",
+    "t": "Corteva’s (CTVA) 8.75% Yield and Insider Buying: Bargain or Trap Today?",
+    "src": "yahoo",
+    "age_h": 21.1
+   },
+   {
+    "t": "Corteva’s (CTVA) 8.75% Yield and Insider Buying: Bargain or Trap Today? - Yahoo Finance",
     "src": "Yahoo Finance",
-    "age_h": 23.9
+    "age_h": 21.1
+   },
+   {
+    "t": "CTVA: Brazil pressures near-term results, but 2029 commitments remain intact - TradingView",
+    "src": "TradingView",
+    "age_h": 26.4
+   },
+   {
+    "t": "Global Gene-Edited Seeds Market Report 2026-2036 | Projected to Reach $23.7 Billion as Regulatory Support and Climate-Resilient Crops Drive 19.7% CAGR",
+    "src": "yahoo",
+    "age_h": 30.8
    }
   ],
-  "IQ": [
+  "COIN": [
    {
-    "t": "South Dakota Department of Health Announces New Elder Care IQ Resource for South Dakotans - mykxlg.com",
-    "src": "mykxlg.com",
+    "t": "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings",
+    "src": "yahoo",
+    "age_h": 0.3
+   },
+   {
+    "t": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
+    "src": "yahoo",
     "age_h": 1.0
    },
    {
-    "t": "Foo Fighters ‘biggest ever tour’ extended in latest tour news - IQ Magazine",
-    "src": "IQ Magazine",
-    "age_h": 1.2
-   },
-   {
-    "t": "First wave of programme details roll out for ILMC 39 - IQ Magazine",
-    "src": "IQ Magazine",
-    "age_h": 1.2
-   },
-   {
-    "t": "JPMorgan Launches Insights IQ: Can AI Drive Asset Management Growth? - The Globe and Mail",
-    "src": "The Globe and Mail",
-    "age_h": 2.1
-   },
-   {
-    "t": "Catalyst IQ Forecasts Smaller Vehicles Will Gain Ground in 2027 as Affordability Reshapes the New-Car Market - Business Wire",
-    "src": "Business Wire",
-    "age_h": 2.4
-   },
-   {
-    "t": "Asian Equities Traded in the US as American Depositary Receipts Fall in Wednesday Trading",
+    "t": "Coinbase Global (COIN) Warned AI Could Undermine Crypto Encryption",
     "src": "yahoo",
-    "age_h": 2.8
+    "age_h": 2.0
    },
    {
-    "t": "Chloe Watson Trial: Psychologist Clashes Over Dowling’s IQ and ADHD? - The Daily Dazzling Dawn",
-    "src": "The Daily Dazzling Dawn",
-    "age_h": 3.4
-   },
-   {
-    "t": "Weather IQ: How to get your home ready for winter weather - WCNC",
-    "src": "WCNC",
-    "age_h": 3.6
-   }
-  ],
-  "NIO": [
-   {
-    "t": "NIO Stock Extends Selloff After ‘Weak’ Q3 Results: Analysts Flag Margin Pressure, Underwhelming Outlook",
-    "src": "yahoo",
-    "age_h": 0.4
-   },
-   {
-    "t": "Nio Sinks 6% on HSBC Downgrade as Price Target Is Slashed to $3 From $6.40",
-    "src": "yahoo",
-    "age_h": 1.8
-   },
-   {
-    "t": "Nio Slides 5% as Citi Cuts Price Target to $4.40 From $7.10 After Q3 Margin Miss; XPeng Drops 6%, Tesla Holds Steady",
+    "t": "Coinbase CEO Sounds 'Code Red' Alarm To Fast-Track Post-Quantum Security",
     "src": "yahoo",
     "age_h": 2.5
    },
    {
-    "t": "Asian Equities Traded in the US as American Depositary Receipts Fall in Wednesday Trading",
+    "t": "Bitcoin Nears ‘Death Cross.’ Crypto’s Existential Threat Could Come Faster Than Anyone Imagined.",
     "src": "yahoo",
-    "age_h": 2.8
+    "age_h": 3.1
    },
    {
-    "t": "Nio Q3 Earnings: 3 Key Takeaways for Long-Term Investors",
+    "t": "The NSA never said bitcoin was at risk: Why it fell 13% anyway",
     "src": "yahoo",
-    "age_h": 3.6
+    "age_h": 3.9
    },
    {
-    "t": "Target downgraded, Amgen upgraded: Wall Street's top analyst calls",
+    "t": "Bitcoin crash drags Strategy, Coinbase, Circle stocks down",
     "src": "yahoo",
-    "age_h": 3.8
+    "age_h": 4.3
    },
    {
-    "t": "NIO Q3 Earnings Call Maps Out Premium EV Push as Deliveries Slow",
+    "t": "Bitcoin Rebounds at the Wall Street Open as Crypto CEOs Calm Encryption Fears",
+    "src": "yahoo",
+    "age_h": 4.8
+   }
+  ],
+  "FICO": [
+   {
+    "t": "Fair Isaac Falls as Mortgage-Score Pressures and Analyst Caution Weigh on Shares - Quiver Quantitative",
+    "src": "Quiver Quantitative",
+    "age_h": 4.7
+   },
+   {
+    "t": "FICO Dec 2026 1000.000 call (FICO261204C01000000) stock price, news, quote and history - Yahoo Finance Australia",
+    "src": "Yahoo Finance Australia",
+    "age_h": 6.6
+   },
+   {
+    "t": "FICO Dec 2026 750.000 put (FICO261218P00750000) stock price, news, quote and history - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 8.6
+   },
+   {
+    "t": "FICO Dec 2026 900.000 call (FICO261204C00900000) interactive stock chart - Yahoo Finance Australia",
+    "src": "Yahoo Finance Australia",
+    "age_h": 8.8
+   },
+   {
+    "t": "Pia Fico Balotelli: Number 45 on the Court - Il Mattino",
+    "src": "Il Mattino",
+    "age_h": 8.9
+   },
+   {
+    "t": "FICO Jan 2027 1210.000 put (FICO270115P01210000) interactive stock chart - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 9.4
+   },
+   {
+    "t": "Is FICO Stock Worth The Wait?",
+    "src": "yahoo",
+    "age_h": 9.6
+   },
+   {
+    "t": "Is FICO Stock Worth The Wait? - Trefis",
+    "src": "Trefis",
+    "age_h": 9.8
+   }
+  ],
+  "MSTR": [
+   {
+    "t": "Elon Musk Calls the Encryption Push ‘Very Important’ as Strategy Plunges 17%, Rigetti Jumps 15%; D-Wave Rallies 13%",
+    "src": "yahoo",
+    "age_h": 2.1
+   },
+   {
+    "t": "Lattice Semiconductor Soars 16% on NSA Encryption Warning: Cloudflare CEO Warns “Do Not Ignore This”",
+    "src": "yahoo",
+    "age_h": 2.7
+   },
+   {
+    "t": "Bitcoin Nears ‘Death Cross.’ Crypto’s Existential Threat Could Come Faster Than Anyone Imagined.",
+    "src": "yahoo",
+    "age_h": 3.1
+   },
+   {
+    "t": "Bitcoin crash drags Strategy, Coinbase, Circle stocks down",
+    "src": "yahoo",
+    "age_h": 4.3
+   },
+   {
+    "t": "Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market",
+    "src": "yahoo",
+    "age_h": 4.6
+   },
+   {
+    "t": "Bitcoin Rebounds at the Wall Street Open as Crypto CEOs Calm Encryption Fears",
+    "src": "yahoo",
+    "age_h": 4.8
+   },
+   {
+    "t": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+    "src": "yahoo",
+    "age_h": 5.7
+   },
+   {
+    "t": "NRG Energy (NRG): Core Power Fundamentals Intact Despite Short-Term Texas Audit Headwinds",
+    "src": "yahoo",
+    "age_h": 5.7
+   }
+  ],
+  "RDDT": [
+   {
+    "t": "Pinterest vs. Reddit: Which Social Media Stock Is a Better Buy for 2027?",
+    "src": "yahoo",
+    "age_h": 0.2
+   },
+   {
+    "t": "He's 41, Makes Six Figures and Has $125K Saved. Reddit Can't Agree on Whether He's Behind",
+    "src": "yahoo",
+    "age_h": 3.7
+   },
+   {
+    "t": "Landlords Say Living Off Rental Income Is Getting Harder. 'It Was Definitely Better 3 Years Ago'",
+    "src": "yahoo",
+    "age_h": 6.6
+   },
+   {
+    "t": "Reddit Inc. (RDDT) Is a Trending Stock: Facts to Know Before Betting on It",
+    "src": "yahoo",
+    "age_h": 9.3
+   },
+   {
+    "t": "Caught Out By Reddit's 56% Fall? What Investors Missed",
+    "src": "yahoo",
+    "age_h": 25.1
+   },
+   {
+    "t": "Reddit Is Down 63% From Its High. Piper Sandler Still Sees $135",
+    "src": "yahoo",
+    "age_h": 26.2
+   },
+   {
+    "t": "Why Is Palantir Technologies (PLTR) Up 2.9% Since Last Earnings Report?",
+    "src": "yahoo",
+    "age_h": 30.8
+   },
+   {
+    "t": "Reddit (RDDT) vs. META and PINS: Can Reddit Turn Its Loyal User Base Into a Sustainable Growth Engine?",
+    "src": "yahoo",
+    "age_h": 36.7
+   }
+  ],
+  "ALNY": [
+   {
+    "t": "Nucleic Acid Therapeutics Market Forecast to Grow from $4.81 Billion (2025) to $16.1 Billion by 2035, Profiling Alnylam, Ionis, Sarepta, Silence Therapeutics & ",
+    "src": "yahoo",
+    "age_h": 6.2
+   },
+   {
+    "t": "Amgen (AMGN) Up 0.8% Since Last Earnings Report: Can It Continue?",
+    "src": "yahoo",
+    "age_h": 6.8
+   },
+   {
+    "t": "RNA Therapy Clinical Trials - Global Strategic Business Report 2026: Capitalize on the $3.4 Billion Market Shift by 2032 with Alnylam, Moderna, BioNTech, Ionis,",
+    "src": "yahoo",
+    "age_h": 7.3
+   },
+   {
+    "t": "Alnylam Appoints Alisha Alaimo as Chief Commercialization Officer",
+    "src": "yahoo",
+    "age_h": 9.8
+   }
+  ],
+  "FIS": [
+   {
+    "t": "FIS Appoints Debbie Segers as First Chief Trust Officer to Lead AI Governance - FF News",
+    "src": "FF News",
+    "age_h": 1.0
+   },
+   {
+    "t": "Skorokhodova pockets second gold at FIS event in Austria - Qazinform",
+    "src": "Qazinform",
+    "age_h": 3.3
+   },
+   {
+    "t": "Beaver Creek World Cup Downhill Canceled After Snowfall - Ski Racing Media",
+    "src": "Ski Racing Media",
+    "age_h": 3.7
+   },
+   {
+    "t": "Skorokhodova pockets second gold at FIS event in Austria - jiji press",
+    "src": "jiji press",
+    "age_h": 4.3
+   },
+   {
+    "t": "Fidelity National Information Services or Northwest Bancshares: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine",
+    "src": "yahoo",
+    "age_h": 4.8
+   },
+   {
+    "t": "2026/27 Slopestyle World Cup season preview - International Ski and Snowboard Federation (FIS)",
+    "src": "International Ski and Snowboard Federati",
+    "age_h": 5.1
+   },
+   {
+    "t": "2026/2027 Para Alpine World Cup season preview - International Ski and Snowboard Federation (FIS)",
+    "src": "International Ski and Snowboard Federati",
+    "age_h": 5.8
+   },
+   {
+    "t": "Giant slalom queen Sara Hector fired up to land final career goals - International Ski and Snowboard Federation (FIS)",
+    "src": "International Ski and Snowboard Federati",
+    "age_h": 7.1
+   }
+  ],
+  "CRWV": [
+   {
+    "t": "CoreWeave vs. Nebius: Analyst Sees 207% Upside in One Neocloud as Funding Outlook Strengthens",
+    "src": "yahoo",
+    "age_h": 0.2
+   },
+   {
+    "t": "CoreWeave’s $4.3B Loan Offering Is Getting Enough Takers, Helping Reduce Its Financing Cost",
+    "src": "yahoo",
+    "age_h": 0.3
+   },
+   {
+    "t": "Trump Signs Data Center Energy Bill: Why It Matters",
+    "src": "yahoo",
+    "age_h": 0.3
+   },
+   {
+    "t": "A Stark Warning: The “AI Debt Crisis Is Getting Worse.” Here’s Who Falls First.",
+    "src": "yahoo",
+    "age_h": 0.8
+   },
+   {
+    "t": "CoreWeave to Participate in the Nasdaq London Investor Conference",
+    "src": "yahoo",
+    "age_h": 1.2
+   },
+   {
+    "t": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+    "src": "yahoo",
+    "age_h": 2.1
+   },
+   {
+    "t": "CoreWeave Cuts $4.3 Billion Loan Cost as Orders Top $10 Billion",
+    "src": "yahoo",
+    "age_h": 2.9
+   },
+   {
+    "t": "CoreWeave Soars 7% as $4.3 Billion Meta-Backed Chip Loan Draws Over $8 Billion in Orders",
+    "src": "yahoo",
+    "age_h": 4.2
+   }
+  ],
+  "ALB": [
+   {
+    "t": "Why Is Everyone Ignoring Albemarle Stock's High Cash Yield?",
+    "src": "yahoo",
+    "age_h": 11.2
+   },
+   {
+    "t": "5 Best Battery Stocks to Buy According to Billionaires",
+    "src": "yahoo",
+    "age_h": 22.2
+   },
+   {
+    "t": "Can Albemarle's Cash Carry Its Stock To $120?",
+    "src": "yahoo",
+    "age_h": 30.7
+   },
+   {
+    "t": "Mercury - Global Strategic Business Report 2026: Secure Share of the $5.1 Billion Market by 2032 as ACI Alloys, Albemarle Corporation, Henan Tianfu Chemical and",
+    "src": "yahoo",
+    "age_h": 31.7
+   }
+  ],
+  "RKLB": [
+   {
+    "t": "Rocket Lab Stock Is Down Over 60% From Its Peak, but Customers Are Paying More to Wait in Line",
+    "src": "yahoo",
+    "age_h": 1.6
+   },
+   {
+    "t": "Rocket Lab Rises 5%, AST SpaceMobile Advances 4% as Space Stocks Extend a Weeklong Rally; SpaceX Dips",
+    "src": "yahoo",
+    "age_h": 4.4
+   },
+   {
+    "t": "Yorkville Ives Initiates Coverage Of RKLB Stock – Highlights Market’s Recognition Of Generational Shift In US Military, Space Technology",
     "src": "yahoo",
     "age_h": 4.5
    },
    {
-    "t": "NIO Q3 Earnings Beat, Q4 View Muted: Is the Stock a Buy Below $3?",
+    "t": "SpaceX Prints $4.4B in Q3 Profit While Rocket Lab Pushes Neutron to 2027—Choose Proven Scale or Challenger Upside",
     "src": "yahoo",
-    "age_h": 7.0
+    "age_h": 6.5
+   },
+   {
+    "t": "Prime Delivery: Amazon Orders 120 More Launches From Blue Origin",
+    "src": "yahoo",
+    "age_h": 7.4
+   },
+   {
+    "t": "Parallax Space Emerges from Stealth Following Successful Launches on SpaceX Transporter-17 and Transporter-18",
+    "src": "yahoo",
+    "age_h": 8.8
+   },
+   {
+    "t": "Top 3 Growth Stocks To Watch In December 2026",
+    "src": "yahoo",
+    "age_h": 10.1
+   },
+   {
+    "t": "Within 5 Years, Musk Sees SpaceX Launching More AI Each Year Than “the Cumulative Total on Earth”",
+    "src": "yahoo",
+    "age_h": 12.0
    }
   ],
-  "XPEV": [
+  "NBIS": [
    {
-    "t": "Nio Sinks 6% on HSBC Downgrade as Price Target Is Slashed to $3 From $6.40",
+    "t": "CoreWeave vs. Nebius: Analyst Sees 207% Upside in One Neocloud as Funding Outlook Strengthens",
     "src": "yahoo",
-    "age_h": 1.8
+    "age_h": 0.2
    },
    {
-    "t": "Nio Slides 5% as Citi Cuts Price Target to $4.40 From $7.10 After Q3 Margin Miss; XPeng Drops 6%, Tesla Holds Steady",
+    "t": "Nebius Group (NBIS) Just Gave Investors Something To Think About",
     "src": "yahoo",
-    "age_h": 2.5
+    "age_h": 1.1
    },
    {
-    "t": "Tesla's November Europe Sales Rise as France Leads the Growth",
+    "t": "Nebius Surges 10%, CoreWeave Gains 6% After Dylan Patel Says They’ve ‘Struck Gold’; IREN Rises 3%",
     "src": "yahoo",
-    "age_h": 4.4
+    "age_h": 5.4
    },
    {
-    "t": "NIO Q3 Earnings Beat, Q4 View Muted: Is the Stock a Buy Below $3?",
+    "t": "Nebius Soars 10% on Snowflake Expansion: Enterprise Pipeline Is “Turning Into Live Customers”",
     "src": "yahoo",
-    "age_h": 7.0
+    "age_h": 6.3
    },
    {
-    "t": "Stock Market Today, Dec. 1: Nio Sinks on Weaker Fourth-Quarter Revenue Outlook",
+    "t": "What the Hearing Means for Nvidia Stock",
     "src": "yahoo",
-    "age_h": 20.3
+    "age_h": 7.1
    },
    {
-    "t": "Strong Sales No Help to NIO and BYD Stocks. Price Competition Is Brutal.",
+    "t": "CoreWeave Has Plummeted 27% Year-to-Date: Following Downward Revisions This Pro Analyst Still Predicts 245% Gains",
     "src": "yahoo",
-    "age_h": 20.9
+    "age_h": 10.0
    },
    {
-    "t": "NIO Sinks 7% on Weak Fourth-Quarter Outlook Despite Third-Quarter Earnings Beat",
+    "t": "CoreWeave's $39B CapEx Ambitions: Can AI Demand Justify the Spend?",
     "src": "yahoo",
-    "age_h": 27.4
+    "age_h": 11.0
    },
    {
-    "t": "Tesla Rival XPeng Smashes Monthly EV Delivery Record",
+    "t": "CRWV Stock Crashes 42% in 3 Months: Should You Bet, Hold or Fold?",
     "src": "yahoo",
-    "age_h": 30.7
+    "age_h": 11.2
    }
   ],
-  "LI": [
+  "INTU": [
    {
-    "t": "Nio Sinks 6% on HSBC Downgrade as Price Target Is Slashed to $3 From $6.40",
+    "t": "Where Does Intuit (INTU) Value Sit After The Mailchimp Sale?",
     "src": "yahoo",
-    "age_h": 1.8
+    "age_h": 1.1
    },
    {
-    "t": "Nio Slides 5% as Citi Cuts Price Target to $4.40 From $7.10 After Q3 Margin Miss; XPeng Drops 6%, Tesla Holds Steady",
+    "t": "Intuit (INTU) Expands To More Than 650 Tax Expert Locations Nationwide",
     "src": "yahoo",
-    "age_h": 2.5
+    "age_h": 2.1
    },
    {
-    "t": "NIO Q3 Earnings Beat, Q4 View Muted: Is the Stock a Buy Below $3?",
+    "t": "12 Big Funds Bought Intuit Last Quarter, While 7 Sold. Who’s Right?",
     "src": "yahoo",
-    "age_h": 7.0
+    "age_h": 3.5
    },
    {
-    "t": "Stock Market Today, Dec. 1: Nio Sinks on Weaker Fourth-Quarter Revenue Outlook",
+    "t": "AI Is Hurting Credit Karma, Intuit’s CFO Says. Is the Stock a Bargain?",
     "src": "yahoo",
-    "age_h": 20.3
+    "age_h": 4.3
    },
    {
-    "t": "Strong Sales No Help to NIO and BYD Stocks. Price Competition Is Brutal.",
+    "t": "Intuit Stock Down 58% Year to Date: Is it a Bargain Buy or Value Trap?",
     "src": "yahoo",
-    "age_h": 20.9
+    "age_h": 5.7
    },
    {
-    "t": "NIO Sinks 7% on Weak Fourth-Quarter Outlook Despite Third-Quarter Earnings Beat",
+    "t": "How Fortune 500 software giant Intuit rebuilt jobs around AI agents—and moved past a standoff",
     "src": "yahoo",
-    "age_h": 27.4
+    "age_h": 6.1
    },
    {
-    "t": "Mrwhosetheboss' $64,000 'perfect' SUV comes with costly catch",
+    "t": "Intuit Advances AI + Human Intelligence Leadership for Tax Year 2026 With TurboTax Intelligence and Expansion of Full Service Filing Locations",
     "src": "yahoo",
-    "age_h": 28.4
+    "age_h": 7.8
    },
    {
-    "t": "Li Auto Reports November Deliveries of 45,250 Vehicles as Cumulative Volumes Surpass 1.9 Million Units",
+    "t": "Can Intuit Stock Bounce Again From Here?",
+    "src": "yahoo",
+    "age_h": 9.1
+   }
+  ],
+  "ARM": [
+   {
+    "t": "Hunterbrook and Bear Cave allege SoftBank props up Arm amid AI debt strain",
+    "src": "yahoo",
+    "age_h": 3.3
+   },
+   {
+    "t": "Marvell Rallies 6% as Chip Stocks Rebound During Huang’s Senate Testimony; Arm and Applied Materials Gain 5%",
+    "src": "yahoo",
+    "age_h": 5.4
+   },
+   {
+    "t": "ARM's Annualized Contract Value Hits $1.79B: More Growth Ahead?",
+    "src": "yahoo",
+    "age_h": 5.4
+   },
+   {
+    "t": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+    "src": "yahoo",
+    "age_h": 5.8
+   },
+   {
+    "t": "AWS CEO: Meta’s Muse Runs on “Tens of Millions of Graviton Cores.” Amazon Wins Either Way",
+    "src": "yahoo",
+    "age_h": 8.8
+   },
+   {
+    "t": "Advanced Micro Devices And 2 Other High Growth Stocks To Watch",
+    "src": "yahoo",
+    "age_h": 22.9
+   },
+   {
+    "t": "Top Stock Reports for Shell, Amgen & Wells Fargo",
+    "src": "yahoo",
+    "age_h": 25.8
+   },
+   {
+    "t": "Arm’s Server Market Share Could Top 60%. Here’s What That Means for Investors",
     "src": "yahoo",
     "age_h": 31.2
    }
   ],
-  "TCOM": [
+  "APTV": [
    {
-    "t": "Trip.com Group Q3 Earnings Call Highlights",
-    "src": "yahoo",
-    "age_h": 15.3
+    "t": "A Closer Look at Aptiv PLC (NYSE:APTV) Undervalued Growth Stock: Net Sales, Net Income and Share Repurchases - kalkine.com",
+    "src": "kalkine.com",
+    "age_h": 6.2
    },
    {
-    "t": "Trip.com Group Ltd (TCOM) (Q3 2026) Earnings Call Highlights: Strong Revenue Growth and ...",
+    "t": "APTIV PLC (APTV) Down 14% Since Last Earnings Report: Can It Rebound?",
     "src": "yahoo",
-    "age_h": 18.2
+    "age_h": 6.8
    },
    {
-    "t": "Trip.com (TCOM) Q3 2026 Earnings Call Transcript",
-    "src": "yahoo",
-    "age_h": 19.8
+    "t": "APTIV PLC (APTV) Down 14% Since Last Earnings Report: Can It Rebound? - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 6.8
    },
    {
-    "t": "Trip.com (TCOM) Tops Q3 Earnings and Revenue Estimates",
-    "src": "yahoo",
-    "age_h": 20.2
+    "t": "APTV Dec 2026 37.500 call (APTV261218C00037500) stock price, news, quote and history - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 14.8
    },
    {
-    "t": "Trip.com: Q3 Earnings Snapshot",
+    "t": "APTV: China and adjacent-market growth, cost discipline and 2027 repurchases anchor the outlook - TradingView",
+    "src": "TradingView",
+    "age_h": 31.6
+   },
+   {
+    "t": "APTV Dec 2026 32.500 put (APTV261218P00032500) interactive stock chart - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 37.5
+   },
+   {
+    "t": "Aptiv PLC (APTV) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "src": "Yahoo! Finance Canada",
+    "age_h": 39.4
+   },
+   {
+    "t": "APTV Jan 2029 30.000 call (APTV290119C00030000) stock price, news, quote and history - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 39.9
+   }
+  ],
+  "PODD": [
+   {
+    "t": "Reasons to Add Globus Medical Stock to Your Portfolio Now",
+    "src": "yahoo",
+    "age_h": 5.1
+   },
+   {
+    "t": "Labcorp Stock Gains 39.9% Over the Past Year: What's Driving the Rise?",
+    "src": "yahoo",
+    "age_h": 32.1
+   },
+   {
+    "t": "Is This the Right Time to Add Bio-Rad Stock to Your Portfolio?",
+    "src": "yahoo",
+    "age_h": 32.3
+   },
+   {
+    "t": "Haemonetics Gains 50.8% Year to Date: What's Driving the Rally?",
+    "src": "yahoo",
+    "age_h": 33.8
+   }
+  ],
+  "ORCL": [
+   {
+    "t": "A Stark Warning: The “AI Debt Crisis Is Getting Worse.” Here’s Who Falls First.",
+    "src": "yahoo",
+    "age_h": 0.8
+   },
+   {
+    "t": "Tractian Connects Multimodal Asset Health Monitoring to the CMMS and EAM Systems Teams Already Use",
+    "src": "yahoo",
+    "age_h": 1.3
+   },
+   {
+    "t": "Anthropic Eyes New High After Joint Statement",
+    "src": "yahoo",
+    "age_h": 1.5
+   },
+   {
+    "t": "Snowflake Admits It: “AI Margins Are Lower.” The Microsoft Contract Is Great News, But It Can’t Save Snowflake From a Less-Profitable Future",
+    "src": "yahoo",
+    "age_h": 1.7
+   },
+   {
+    "t": "Infotech Names Four ERP Solutions as Champions in 2026 Emotional Footprint Report",
+    "src": "yahoo",
+    "age_h": 1.8
+   },
+   {
+    "t": "01 Quantum Ahead of the Curve as AI Reshapes the Global Cybersecurity Landscape",
+    "src": "yahoo",
+    "age_h": 1.8
+   },
+   {
+    "t": "Cloudflare CEO’s Ominous Cryptography Tweet Nukes Bitcoin",
+    "src": "yahoo",
+    "age_h": 2.7
+   },
+   {
+    "t": "Quantum warning sends Bitcoin to $52K",
+    "src": "yahoo",
+    "age_h": 3.7
+   }
+  ],
+  "WDC": [
+   {
+    "t": "SanDisk Rallies 9% With $100 in Sight: Is SNDK the Best Value in Tech Today?",
+    "src": "yahoo",
+    "age_h": 6.3
+   },
+   {
+    "t": "Micron Could Be Sitting on One of the Biggest Opportunities in the AI Revolution",
+    "src": "yahoo",
+    "age_h": 7.2
+   },
+   {
+    "t": "The Zacks Analyst Blog Highlights Micron, Sandisk, Seagate and Western Digital",
+    "src": "yahoo",
+    "age_h": 8.6
+   },
+   {
+    "t": "Is the Memory Chip Boom Over? NAND Prices Just Cracked",
+    "src": "yahoo",
+    "age_h": 9.1
+   },
+   {
+    "t": "Nvidia stock trims losses as Jensen Huang appears before Congress, rest of chip sector rallies",
+    "src": "yahoo",
+    "age_h": 9.3
+   },
+   {
+    "t": "Jay Woods Eyes 25% Bounce in SanDisk Stock After Nearly 70% Drop",
     "src": "yahoo",
     "age_h": 20.3
    },
    {
-    "t": "Trip.com Group Limited Reports Unaudited Third Quarter of 2026 Financial Results",
+    "t": "Micron Just Gained 16% in a Week. Will MU Stock Hit $500 or $1,000 First?",
     "src": "yahoo",
-    "age_h": 20.5
+    "age_h": 26.4
+   },
+   {
+    "t": "Is Seagate Stock At Risk After A Record Margin?",
+    "src": "yahoo",
+    "age_h": 28.0
+   }
+  ],
+  "BSX": [
+   {
+    "t": "Boston Scientific (BSX) Recalls AMS 700 Extenders Over Wrong Size Packaging Risk",
+    "src": "yahoo",
+    "age_h": 8.0
+   },
+   {
+    "t": "Boston Scientific (BSX) Wins FDA Approval, Is The Stock A Bargain?",
+    "src": "yahoo",
+    "age_h": 9.1
+   },
+   {
+    "t": "Is Medtronic Worth Buying as Growth Improves but Margin Risks Linger?",
+    "src": "yahoo",
+    "age_h": 9.2
+   },
+   {
+    "t": "The Single Most Important Metric For Boston Scientific Stock",
+    "src": "yahoo",
+    "age_h": 9.8
+   },
+   {
+    "t": "Boston Scientific receives FDA approval for the SEISMIQ™ 4CE Coronary Intravascular Lithotripsy Catheter",
+    "src": "yahoo",
+    "age_h": 23.1
+   },
+   {
+    "t": "Why You Need To Pay Attention To Boston Scientific Stock?",
+    "src": "yahoo",
+    "age_h": 29.4
+   },
+   {
+    "t": "Is Boston Scientific Stock Underperforming the S&P 500?",
+    "src": "yahoo",
+    "age_h": 34.1
+   },
+   {
+    "t": "Abbott wins FDA approval for next-generation LAA occluder",
+    "src": "yahoo",
+    "age_h": 38.4
+   }
+  ],
+  "INTC": [
+   {
+    "t": "Intel (INTC) Stock May Trade At A Discount After Foundry Backup Talks",
+    "src": "yahoo",
+    "age_h": 2.1
+   },
+   {
+    "t": "George Soros and 4 Other Big Funds Sold Digital Realty Trust Last Quarter, While 6 Bought. Who’s Right?",
+    "src": "yahoo",
+    "age_h": 3.5
+   },
+   {
+    "t": "AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing",
+    "src": "yahoo",
+    "age_h": 6.2
+   },
+   {
+    "t": "Own Intel? Its Shortage Isn't Reaching The Cash Yet",
+    "src": "yahoo",
+    "age_h": 6.7
+   },
+   {
+    "t": "BC-Most Active Stocks",
+    "src": "yahoo",
+    "age_h": 6.8
+   },
+   {
+    "t": "Can AMAT's EPIC Center Collaborations Strengthen Its Technology Edge?",
+    "src": "yahoo",
+    "age_h": 7.4
+   },
+   {
+    "t": "Where Did Intel Fall Behind Texas Instruments?",
+    "src": "yahoo",
+    "age_h": 7.5
+   },
+   {
+    "t": "The Gap Between Nvidia and Its Competitors Is Getting Harder to Ignore",
+    "src": "yahoo",
+    "age_h": 8.5
+   }
+  ],
+  "ALAB": [
+   {
+    "t": "Marvell Rises 5% as Chip Stocks Rebound, but Investors Still Doubt the Lumentum Math",
+    "src": "yahoo",
+    "age_h": 1.1
+   },
+   {
+    "t": "This Little-Known Semiconductor Company Could Be Sitting on a Gold Mine",
+    "src": "yahoo",
+    "age_h": 4.8
+   },
+   {
+    "t": "Marvell’s CEO Says There’s “No Longer a Market for Dedicated UAL Switches.” That’s a Warning for Astera Labs",
+    "src": "yahoo",
+    "age_h": 5.8
+   },
+   {
+    "t": "Astera Labs’ 2027 Setup: Why a $1B Profit Projection Could Send This $208 Stock Past $325",
+    "src": "yahoo",
+    "age_h": 6.5
+   },
+   {
+    "t": "Astera Labs Crashed by 35% Since June: This Wall Street Pro Says 93% Returns to Follow Even After Sharp AI Valuation Compression",
+    "src": "yahoo",
+    "age_h": 6.5
+   },
+   {
+    "t": "Why Is Astera Labs, Inc. (ALAB) Down 7.1% Since Last Earnings Report?",
+    "src": "yahoo",
+    "age_h": 6.8
+   },
+   {
+    "t": "CRDO Optical Ramp Adds Revenue Engines but Tests Near-Term Margins",
+    "src": "yahoo",
+    "age_h": 7.0
+   },
+   {
+    "t": "CRDO Falls 17.2% in a Month. Is the Pullback a Buying Opportunity?",
+    "src": "yahoo",
+    "age_h": 7.1
+   }
+  ],
+  "GLW": [
+   {
+    "t": "Corning (GLW) Shares Pulled Back in Q3 Following a Strong Run",
+    "src": "yahoo",
+    "age_h": 5.3
+   },
+   {
+    "t": "Top Stock Reports for Shell, Amgen & Wells Fargo",
+    "src": "yahoo",
+    "age_h": 25.8
+   },
+   {
+    "t": "Corning Appoints Daniel Eggers to Its Board of Directors",
+    "src": "yahoo",
+    "age_h": 29.3
+   },
+   {
+    "t": "Corning Stock Slides 41.1% in Six Months: Buy, Hold or Sell?",
+    "src": "yahoo",
+    "age_h": 31.0
+   }
+  ],
+  "CIEN": [
+   {
+    "t": "CIEN Dec 2026 205.000 call (CIEN261204C00205000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "src": "Yahoo! Finance Canada",
+    "age_h": 4.0
+   },
+   {
+    "t": "CIEN Jun 2028 550.000 call (CIEN280616C00550000) interactive stock chart - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 4.9
+   },
+   {
+    "t": "CIEN Dec 2026 305.000 call (CIEN261231C00305000) stock price, news, quote and history - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 5.0
+   },
+   {
+    "t": "Ciena (NYSE:CIEN) Stock: Insider Gary Smith Sells 2,952 Shares - MarketBeat",
+    "src": "MarketBeat",
+    "age_h": 6.1
+   },
+   {
+    "t": "Ciena (CIEN) CEO Smith sold 2,952 shares for $860K at $291.31 under a 10b5-1 plan - Quantisnow",
+    "src": "Quantisnow",
+    "age_h": 6.2
+   },
+   {
+    "t": "Ciena Demand Supports Over $10 Billion Backlog; Supply Limits Upside, Morgan Stanley Says",
+    "src": "yahoo",
+    "age_h": 6.3
+   },
+   {
+    "t": "CIEN Dec 2026 165.000 call (CIEN261211C00165000) interactive stock chart - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 6.4
+   },
+   {
+    "t": "CIEN Dec 2026 262.500 call (CIEN261204C00262500) interactive stock chart - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 6.4
+   }
+  ],
+  "AMAT": [
+   {
+    "t": "Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials",
+    "src": "yahoo",
+    "age_h": 2.6
+   },
+   {
+    "t": "Lam Research Soars 6% on Bullish Goldman Outlook: Analyst Calls Chip Equipment “the Key Segment”",
+    "src": "yahoo",
+    "age_h": 4.2
+   },
+   {
+    "t": "Marvell Rallies 6% as Chip Stocks Rebound During Huang’s Senate Testimony; Arm and Applied Materials Gain 5%",
+    "src": "yahoo",
+    "age_h": 5.4
+   },
+   {
+    "t": "Can AMAT's EPIC Center Collaborations Strengthen Its Technology Edge?",
+    "src": "yahoo",
+    "age_h": 7.4
+   },
+   {
+    "t": "Follow the Smart Money: Billionaire Investor Ray Dalio Piled Into These 5 AI Stocks Last Quarter",
+    "src": "yahoo",
+    "age_h": 7.6
+   },
+   {
+    "t": "Chip Index Holds a 36% Gain for 2026 as December Begins",
+    "src": "yahoo",
+    "age_h": 7.6
+   },
+   {
+    "t": "Semiconductor Surface Heat Treatment Equipment Market - Global Forecast 2026-2032: Growth from $1.32 Billion (2026) to $2.31 Billion by 2032, Profiling Applied ",
+    "src": "yahoo",
+    "age_h": 8.1
+   },
+   {
+    "t": "Semiconductor Morphology Measurement Equipment Market - Global Forecast 2026-2032: Growth from $829.44 Million (2026) to $1.42 Billion by 2032, Profiling KLA, A",
+    "src": "yahoo",
+    "age_h": 8.1
+   }
+  ],
+  "BABA": [
+   {
+    "t": "Pentagon Official: “More Than 60% of Tokens” in America Run on Chinese Open Models. That’s Amazon’s Opening",
+    "src": "yahoo",
+    "age_h": 1.7
+   },
+   {
+    "t": "Why Is Alibaba Stock Falling Despite Its Booming AI Business?",
+    "src": "yahoo",
+    "age_h": 3.7
+   },
+   {
+    "t": "Alibaba Stocks Edge Lower as It Shifts Nvidia Budget to T-Head Chips",
+    "src": "yahoo",
+    "age_h": 6.9
+   },
+   {
+    "t": "Microsoft Stock Faces A Quantum Security Test Alongside Cloud And AI Infrastructure",
+    "src": "yahoo",
+    "age_h": 7.1
+   },
+   {
+    "t": "E-Commerce Today - Regal Logistics Introduces Comprehensive Port To Sale Fulfillment Service",
+    "src": "yahoo",
+    "age_h": 9.7
+   },
+   {
+    "t": "Alibaba (BABA) Stock May Be A Bargain On AI Chip Export Scrutiny",
+    "src": "yahoo",
+    "age_h": 10.1
+   },
+   {
+    "t": "Why Jeff Bezos gave his AI away for free",
+    "src": "yahoo",
+    "age_h": 10.3
+   },
+   {
+    "t": "China’s Tech Giants Are Shifting Nvidia Budgets to Local Chips. SK Hynix Has a Problem",
+    "src": "yahoo",
+    "age_h": 10.5
+   }
+  ],
+  "PDD": [
+   {
+    "t": "PDD Holdings (PDD) Stock Looks Cheap On Its 39% Five Year Run",
+    "src": "yahoo",
+    "age_h": 1.1
+   },
+   {
+    "t": "PDD Holdings (PDD) Stock Looks Cheap On Its 39% Five Year Run - Yahoo Finance Singapore",
+    "src": "Yahoo Finance Singapore",
+    "age_h": 1.1
+   },
+   {
+    "t": "Will PDD Holdings stock avoid deeper losses amid overbought Stoch RSI conditions? - Traders Union",
+    "src": "Traders Union",
+    "age_h": 2.0
+   },
+   {
+    "t": "PDD 261204 130.00P (PDD261204P130000) Stock Options Chain | Quotes & News - Moomoo",
+    "src": "Moomoo",
+    "age_h": 7.8
+   },
+   {
+    "t": "PDD Jan 2027 130.000 put (PDD270115P00130000) Seasonal returns chart - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 8.7
+   },
+   {
+    "t": "PDD Dec 2026 89.000 put (PDD261224P00089000) interactive stock chart - Yahoo Finance Australia",
+    "src": "Yahoo Finance Australia",
+    "age_h": 11.9
+   },
+   {
+    "t": "PDD Dec 2026 80.000 put (PDD261224P00080000) interactive stock chart - Yahoo Finance Australia",
+    "src": "Yahoo Finance Australia",
+    "age_h": 12.6
+   },
+   {
+    "t": "Billionaire Zhang Lei's HHLR Cut PDD Holdings to 500,000 Shares, Then Bought 4.45 Million - CEOWORLD magazine",
+    "src": "CEOWORLD magazine",
+    "age_h": 13.1
+   }
+  ],
+  "BIDU": [
+   {
+    "t": "Baidu (BIDU) Faces Token Exchange Questions As Undervalued Narrative Holds - Simply Wall St",
+    "src": "Simply Wall St",
+    "age_h": 1.1
+   },
+   {
+    "t": "BIDU Dec 2026 58.000 put (BIDU261204P00058000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "src": "Yahoo! Finance Canada",
+    "age_h": 5.2
+   },
+   {
+    "t": "BIDU Jan 2027 64.000 call (BIDU270108C00064000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "src": "Yahoo! Finance Canada",
+    "age_h": 5.4
+   },
+   {
+    "t": "Baidu, Inc. (BIDU) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "src": "Yahoo! Finance Canada",
+    "age_h": 6.4
+   },
+   {
+    "t": "BIDU Dec 2026 51.000 call (BIDU261204C00051000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "src": "Yahoo! Finance Canada",
+    "age_h": 6.9
+   },
+   {
+    "t": "Uber & Motional Launch Las Vegas Autonomous Rides: A New Milestone",
+    "src": "yahoo",
+    "age_h": 7.2
+   },
+   {
+    "t": "AI Spending Has Yet to Deliver Big Profit Gains for Most Companies, Baidu CEO Says. He Warns It Could Become a Bubble",
+    "src": "yahoo",
+    "age_h": 7.4
+   },
+   {
+    "t": "BIDU Dec 2026 77.000 call (BIDU261224C00077000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "src": "Yahoo! Finance Canada",
+    "age_h": 8.1
+   }
+  ],
+  "TME": [
+   {
+    "t": "(TME) Movement as an Input in Quant Signal Sets - Stock Traders Daily",
+    "src": "Stock Traders Daily",
+    "age_h": 5.7
+   },
+   {
+    "t": "One NYSE-Listed Media & Entertainment Company Near Resistance Level: TME - Kalkine",
+    "src": "Kalkine",
+    "age_h": 15.2
+   },
+   {
+    "t": "Barcola’s Stoppage -Tme Winner Gives Liverpool 2-1 Victory Over Sunderland - Head Topics",
+    "src": "Head Topics",
+    "age_h": 15.9
+   },
+   {
+    "t": "Barcola’s Stoppage -Tme Winner Gives Liverpool 2-1 Victory Over Sunderland - LEADERSHIP Newspapers",
+    "src": "LEADERSHIP Newspapers",
+    "age_h": 16.0
+   },
+   {
+    "t": "TME Apr 2027 5.000 call (TME270416C00005000) interactive stock chart - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 26.2
+   },
+   {
+    "t": "TME Apr 2027 14.000 call (TME270416C00014000) stock historical prices and data - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 35.2
+   },
+   {
+    "t": "TME Pharma NV (0N6A.SG) Seasonal returns chart - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 35.5
+   },
+   {
+    "t": "TME Jan 2029 12.000 call (TME290119C00012000) stock price, news, quote and history - Yahoo Finance UK",
+    "src": "Yahoo Finance UK",
+    "age_h": 38.3
+   }
+  ],
+  "BILI": [
+   {
+    "t": "Bili the western lowland gorilla flies DHL to new life in Congo - Air Cargo Week",
+    "src": "Air Cargo Week",
+    "age_h": 1.7
+   },
+   {
+    "t": "Bilibili Inc. (BILI) Options Chain - Yahoo Finance",
+    "src": "Yahoo Finance",
+    "age_h": 5.6
+   },
+   {
+    "t": "Bilibili Inc. (BILI) Stock Forecasts - Yahoo Finance",
+    "src": "Yahoo Finance",
+    "age_h": 8.8
+   },
+   {
+    "t": "December 2026s Top Value Stocks To Watch",
+    "src": "yahoo",
+    "age_h": 13.1
+   },
+   {
+    "t": "BILI261218P00010000 Interactive Stock Chart | BILI Dec 2026 10.000 put Stock - Yahoo Finance",
+    "src": "Yahoo Finance",
+    "age_h": 13.2
+   },
+   {
+    "t": "BILI290119C00005000 Interactive Stock Chart | BILI Jan 2029 5.000 call Stock - Yahoo Finance",
+    "src": "Yahoo Finance",
+    "age_h": 13.8
+   },
+   {
+    "t": "Bilibili Inc (Derivatives) to EUR (BILI/EUR) Today | 1 BILI to EUR Live Rate & Calculator - Binance",
+    "src": "Binance",
+    "age_h": 14.2
+   },
+   {
+    "t": "Bilibili Inc (Derivatives) Price Today | Live BILI Price, Chart & Market Data - Binance",
+    "src": "Binance",
+    "age_h": 14.2
+   }
+  ],
+  "IQ": [
+   {
+    "t": "Morning Report - Westpac IQ",
+    "src": "Westpac IQ",
+    "age_h": 1.3
+   },
+   {
+    "t": "What Your Words Say About Your IQ - Skeptic",
+    "src": "Skeptic",
+    "age_h": 1.5
+   },
+   {
+    "t": "iQIYI (NASDAQ:IQ) Focuses on Listing Compliance After Market Setback - Kalkine Media",
+    "src": "Kalkine Media",
+    "age_h": 2.6
+   },
+   {
+    "t": "The right to gather: The defiance of live music in Ukraine - IQ Magazine",
+    "src": "IQ Magazine",
+    "age_h": 3.9
+   },
+   {
+    "t": "Eldercare IQ offers easier research into care facilities for loved ones - isanti-chisagocountystar.com",
+    "src": "isanti-chisagocountystar.com",
+    "age_h": 4.5
+   },
+   {
+    "t": "Smaller Vehicles Gain Ground Ahead of 2027 - Wisevoter",
+    "src": "Wisevoter",
+    "age_h": 4.9
+   },
+   {
+    "t": "Marxist IQ for December - Communist Party USA",
+    "src": "Communist Party USA",
+    "age_h": 5.5
+   },
+   {
+    "t": "Movers and shakers: Co-op Live names new programming manager - IQ Magazine",
+    "src": "IQ Magazine",
+    "age_h": 5.9
+   }
+  ],
+  "NIO": [
+   {
+    "t": "NIO’s Q3 Confirms Its Turnaround Is Losing Steam at the Worst Possible Time",
+    "src": "yahoo",
+    "age_h": 1.0
+   },
+   {
+    "t": "Global Battery Swapping Robots Market Report 2026: Size and Forecast to 2030 | Capitalize on 20.8% CAGR and AI Automation with CATL, NIO, KUKA, Yaskawa, and SUN",
+    "src": "yahoo",
+    "age_h": 7.6
+   },
+   {
+    "t": "NIO's November Sales Provide a Test of Its Q4 Delivery Outlook",
+    "src": "yahoo",
+    "age_h": 9.4
+   },
+   {
+    "t": "NIO (NIO) Stock May Look Reasonable As Weak Q4 Outlook Lands",
+    "src": "yahoo",
+    "age_h": 11.2
+   },
+   {
+    "t": "NIO Is Down 51% in 2026. Citi Still Sees 75% Upside From Here",
+    "src": "yahoo",
+    "age_h": 15.7
+   },
+   {
+    "t": "Is HSBC Wrong to Give Up on NIO? Wall Street Still Sees $6",
+    "src": "yahoo",
+    "age_h": 17.2
+   },
+   {
+    "t": "NIO Stock Extends Selloff After ‘Weak’ Q3 Results: Analysts Flag Margin Pressure, Underwhelming Outlook",
+    "src": "yahoo",
+    "age_h": 28.2
+   },
+   {
+    "t": "Nio Sinks 6% on HSBC Downgrade as Price Target Is Slashed to $3 From $6.40",
+    "src": "yahoo",
+    "age_h": 29.6
+   }
+  ],
+  "XPEV": [
+   {
+    "t": "NIO's November Sales Provide a Test of Its Q4 Delivery Outlook",
+    "src": "yahoo",
+    "age_h": 9.4
+   },
+   {
+    "t": "NIO Is Down 51% in 2026. Citi Still Sees 75% Upside From Here",
+    "src": "yahoo",
+    "age_h": 15.7
+   },
+   {
+    "t": "Is HSBC Wrong to Give Up on NIO? Wall Street Still Sees $6",
+    "src": "yahoo",
+    "age_h": 17.2
+   },
+   {
+    "t": "XPeng (XPEV) Could Be 43% Undervalued As Deliveries Top 60,000",
+    "src": "yahoo",
+    "age_h": 19.0
+   },
+   {
+    "t": "XPeng (XPEV) Stock Looks Fully Valued With Cash Flow In Focus",
+    "src": "yahoo",
+    "age_h": 20.0
+   },
+   {
+    "t": "What Is XPeng (XPEV) Signaling With Record Deliveries And A Robotics Push?",
+    "src": "yahoo",
+    "age_h": 21.0
+   },
+   {
+    "t": "Nio Sinks 6% on HSBC Downgrade as Price Target Is Slashed to $3 From $6.40",
+    "src": "yahoo",
+    "age_h": 29.6
+   },
+   {
+    "t": "Nio Slides 5% as Citi Cuts Price Target to $4.40 From $7.10 After Q3 Margin Miss; XPeng Drops 6%, Tesla Holds Steady",
+    "src": "yahoo",
+    "age_h": 30.4
+   }
+  ],
+  "LI": [
+   {
+    "t": "NIO's November Sales Provide a Test of Its Q4 Delivery Outlook",
+    "src": "yahoo",
+    "age_h": 9.4
+   },
+   {
+    "t": "NIO Is Down 51% in 2026. Citi Still Sees 75% Upside From Here",
+    "src": "yahoo",
+    "age_h": 15.7
+   },
+   {
+    "t": "Is HSBC Wrong to Give Up on NIO? Wall Street Still Sees $6",
+    "src": "yahoo",
+    "age_h": 17.2
+   },
+   {
+    "t": "APi Group And 2 Other Insider Backed Growth Stocks",
+    "src": "yahoo",
+    "age_h": 25.1
+   },
+   {
+    "t": "Nio Sinks 6% on HSBC Downgrade as Price Target Is Slashed to $3 From $6.40",
+    "src": "yahoo",
+    "age_h": 29.6
+   },
+   {
+    "t": "Nio Slides 5% as Citi Cuts Price Target to $4.40 From $7.10 After Q3 Margin Miss; XPeng Drops 6%, Tesla Holds Steady",
+    "src": "yahoo",
+    "age_h": 30.4
+   },
+   {
+    "t": "NIO Q3 Earnings Beat, Q4 View Muted: Is the Stock a Buy Below $3?",
+    "src": "yahoo",
+    "age_h": 34.8
+   }
+  ],
+  "TCOM": [
+   {
+    "t": "TCOM Downgraded by JP Morgan to Neutral, Price Target Cut to $45 - GuruFocus",
+    "src": "GuruFocus",
+    "age_h": 2.0
+   },
+   {
+    "t": "TCOM INVESTOR NOTICE: RGRD Law Announces that Trip.com - GlobeNewswire",
+    "src": "GlobeNewswire",
+    "age_h": 4.8
+   },
+   {
+    "t": "Trip.com Group (NASDAQ:TCOM) Stock Rating Lowered by JPMorgan Chase & Co. - MarketBeat",
+    "src": "MarketBeat",
+    "age_h": 6.1
+   },
+   {
+    "t": "Trip.com Group downgraded by Analyst with a new price target - Quantisnow",
+    "src": "Quantisnow",
+    "age_h": 6.8
+   },
+   {
+    "t": "TCOM slides nearly 4% as technical signals remain bearish after earnings - Traders Union",
+    "src": "Traders Union",
+    "age_h": 7.2
+   },
+   {
+    "t": "How Trip.com Group Limited (TCOM) Affects Rotational Strategy Timing - Stock Traders Daily",
+    "src": "Stock Traders Daily",
+    "age_h": 7.5
+   },
+   {
+    "t": "Trip.com Group Limited (NASDAQ: TCOM) Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline January 25, 2027 - Contact Bronstein, Gewirtz & Grossman -",
+    "src": "PR Newswire",
+    "age_h": 10.6
+   },
+   {
+    "t": "Trip.com Group Limited (TCOM) Stock Forecasts - Yahoo Finance",
+    "src": "Yahoo Finance",
+    "age_h": 10.9
    }
   ],
   "GDS": [
    {
-    "t": "GDS Mar 2027 19.000 call (GDS270319C00019000) Interactive Stock Chart - Yahoo Finance",
-    "src": "Yahoo Finance",
-    "age_h": 2.2
+    "t": "38 GDs filed over mobile phone, wallet thefts at PM’s Kushtia rally - United News of Bangladesh",
+    "src": "United News of Bangladesh",
+    "age_h": 3.6
    },
    {
-    "t": "GDS Mar 2027 39.000 put (GDS270319P00039000) Interactive Stock Chart - Yahoo Finance",
-    "src": "Yahoo Finance",
-    "age_h": 2.7
-   },
-   {
-    "t": "GdS: Milan ‘best in Europe’ for fast starts as Amorim’s system pays off - SempreMilan",
+    "t": "GdS: Milan ready to offer iconic shirt number to prise away Real Madrid talent - SempreMilan",
     "src": "SempreMilan",
-    "age_h": 3.0
+    "age_h": 7.8
    },
    {
-    "t": "GdS: What Krösche’s role at Milan will entail as Cardinale makes three demands - SempreMilan",
-    "src": "SempreMilan",
-    "age_h": 5.0
+    "t": "IBKorea GDS (IBKOR-USD.LU) Seasonal returns chart - Yahoo Finance Australia",
+    "src": "Yahoo Finance Australia",
+    "age_h": 9.7
    },
    {
-    "t": "GdS: From Rafa to Alpha – Cisse matches last season’s Leao before December - LiveScore",
+    "t": "GDS Holdings Clarifies Liu Chee Ming’s Vice-Chairman Designation - TipRanks",
+    "src": "TipRanks",
+    "age_h": 10.8
+   },
+   {
+    "t": "GDS Holdings Limited Announces Clarification on Board Composition - Nasdaq",
+    "src": "Nasdaq",
+    "age_h": 11.0
+   },
+   {
+    "t": "GDS270319C00038000 Interactive Stock Chart | GDS Mar 2027 38.000 call Stock - Yahoo Finance",
+    "src": "Yahoo Finance",
+    "age_h": 11.2
+   },
+   {
+    "t": "Effective Nov. 30, 2026, Liu Chee Ming became vice-chairman of the board at GDS Holdings (GDS). - Stock Titan",
+    "src": "Stock Titan",
+    "age_h": 11.2
+   },
+   {
+    "t": "GdS: The maestro returns – Amorim welcomes back midfield orchestrator Modric - LiveScore",
     "src": "LiveScore",
-    "age_h": 5.8
-   },
-   {
-    "t": "GDS Dec 2026 33.000 call (GDS261218C00033000) Interactive Stock Chart - Yahoo Finance",
-    "src": "Yahoo Finance",
-    "age_h": 6.2
-   },
-   {
-    "t": "GDS270115P00019000 Interactive Stock Chart | GDS Jan 2027 19.000 put Stock - Yahoo Finance",
-    "src": "Yahoo Finance",
-    "age_h": 6.5
-   },
-   {
-    "t": "GdS: One goal every 343 minutes – Ramos in a rut as Amorim asks for ‘simple things’ - LiveScore",
-    "src": "LiveScore",
-    "age_h": 7.2
-   }
-  ],
-  "VNET": [
-   {
-    "t": "Virgin Mobile Saudi Arabia Launches Vnet, Offering Portable Unlimited 5G Home Internet - menafn",
-    "src": "menafn",
-    "age_h": 5.0
-   },
-   {
-    "t": "VNET Group Inc (217A.SG) Seasonal returns chart - Yahoo Finance UK",
-    "src": "Yahoo Finance UK",
-    "age_h": 6.1
-   },
-   {
-    "t": "VNET Group (NASDAQ:VNET) Stock Jumps 10.5% - Still a Buy? - MarketBeat",
-    "src": "MarketBeat",
-    "age_h": 23.1
-   },
-   {
-    "t": "Vianet Group Interim Earnings Results and Report - MarketBeat",
-    "src": "MarketBeat",
-    "age_h": 25.4
-   },
-   {
-    "t": "Vianet Group PLC (LSE:VNET) (Q2 2027) Earnings Call Highlights: Profit Doubles, Dividend Raised as Net Cash Reached - GuruFocus",
-    "src": "GuruFocus",
-    "age_h": 28.8
-   },
-   {
-    "t": "REG - Vianet Group PLC - Interim Results - TradingView",
-    "src": "TradingView",
-    "age_h": 35.5
-   },
-   {
-    "t": "Alarm.com grows sales and cash flow through its installer network and commercial expansion strategy. - Pluang",
-    "src": "Pluang",
-    "age_h": 40.3
-   },
-   {
-    "t": "VNET Group, CATL enter strategic partnership for compute-energy integration - scanx.trade",
-    "src": "scanx.trade",
-    "age_h": 43.5
-   }
-  ],
-  "WB": [
-   {
-    "t": "\"Previous govt had no interest in cracking down on corruption:\" WB CM Suvendu Adhikari slams TMC over corruption in state - Big News Network.com",
-    "src": "Big News Network.com",
-    "age_h": 0.5
-   },
-   {
-    "t": "MRD, World Bank team up to upgrade rural road links - Khmer Times",
-    "src": "Khmer Times",
-    "age_h": 1.2
-   },
-   {
-    "t": "Daisy Hazell WB | The Hawk Eye - Burlington, Iowa - Daily Gate City",
-    "src": "Daily Gate City",
-    "age_h": 1.3
-   },
-   {
-    "t": "WB pledges $200m to protect Bangladesh’s coastal belt - Daily Times Of Bangladesh",
-    "src": "Daily Times Of Bangladesh",
-    "age_h": 1.4
-   },
-   {
-    "t": "\"Serious crash\" closes WB I-94 at I-494 interchange, MnDOT says - CBS News",
-    "src": "CBS News",
-    "age_h": 1.6
-   },
-   {
-    "t": "PM POSHAN Scheme: WB govt directs schools to continue serving mid-day meals during cook-cum-helper absence - Careers360",
-    "src": "Careers360",
-    "age_h": 2.1
-   },
-   {
-    "t": "War On Corruption! CM Suvendu Adhikari Announces Plans To Strengthen WB Anti-Corruption Branch - Free Press Journal",
-    "src": "Free Press Journal",
-    "age_h": 2.2
-   },
-   {
-    "t": "India Has 331 Million Water-Dependent Jobs: WB - Deccan Chronicle",
-    "src": "Deccan Chronicle",
-    "age_h": 4.2
-   }
-  ],
-  "HO_F": [
-   {
-    "t": "Diesel Price SHOCK: Futures Soar 16 Cents Amid Market Chaos - Yahoo Finance",
-    "src": "Yahoo Finance",
-    "age_h": 23.5
+    "age_h": 11.5
    }
   ]
  },
  "feeds": {
   "crypto": [
    {
-    "t": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+    "t": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
     "src": "coindesk",
-    "age_h": 1.6
+    "age_h": 0.6
    },
    {
-    "t": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+    "t": "CFTC proposes new protections for retail investors as it embraces prediction markets",
     "src": "coindesk",
-    "age_h": 2.5
+    "age_h": 3.8
    },
    {
-    "t": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
+    "t": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
     "src": "coindesk",
-    "age_h": 2.6
+    "age_h": 5.2
+   },
+   {
+    "t": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
+    "src": "coindesk",
+    "age_h": 6.3
+   },
+   {
+    "t": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
+    "src": "coindesk",
+    "age_h": 6.9
+   },
+   {
+    "t": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
+    "src": "coindesk",
+    "age_h": 7.8
+   },
+   {
+    "t": "Sequoia backs new crypto trading tech platform Twilight",
+    "src": "coindesk",
+    "age_h": 8.3
+   },
+   {
+    "t": "Polygon brings payments to rival Base, even though its POL token gets no fees",
+    "src": "coindesk",
+    "age_h": 8.5
+   },
+   {
+    "t": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
+    "src": "coindesk",
+    "age_h": 9.7
+   },
+   {
+    "t": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
+    "src": "coindesk",
+    "age_h": 10.1
+   },
+   {
+    "t": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
+    "src": "coindesk",
+    "age_h": 10.5
+   },
+   {
+    "t": "South Korea delays crypto income tax for fourth time",
+    "src": "coindesk",
+    "age_h": 11.0
+   },
+   {
+    "t": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
+    "src": "coindesk",
+    "age_h": 11.8
+   },
+   {
+    "t": "Live updates: Bitcoin pulls off worst levels as Bitcoin Core developers promise imminent quantum fix",
+    "src": "coindesk",
+    "age_h": 12.3
+   },
+   {
+    "t": "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert",
+    "src": "coindesk",
+    "age_h": 13.4
+   },
+   {
+    "t": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
+    "src": "coindesk",
+    "age_h": 14.8
+   },
+   {
+    "t": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+    "src": "coindesk",
+    "age_h": 15.5
+   },
+   {
+    "t": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
+    "src": "coindesk",
+    "age_h": 16.5
+   },
+   {
+    "t": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
+    "src": "coindesk",
+    "age_h": 17.1
+   },
+   {
+    "t": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
+    "src": "coindesk",
+    "age_h": 17.8
+   },
+   {
+    "t": "Cash is getting tight again and the Dollar Index is rallying",
+    "src": "coindesk",
+    "age_h": 18.8
+   },
+   {
+    "t": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
+    "src": "coindesk",
+    "age_h": 26.5
+   },
+   {
+    "t": "California calls out Kalshi as illegal gambling operation in latest state lawsuit",
+    "src": "coindesk",
+    "age_h": 26.6
    },
    {
     "t": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
     "src": "coindesk",
-    "age_h": 2.9
+    "age_h": 28.3
    },
    {
-    "t": "Why crypto companies are rushing to get national bank status",
+    "t": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
     "src": "coindesk",
-    "age_h": 4.5
+    "age_h": 29.4
    },
    {
-    "t": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs",
-    "src": "coindesk",
-    "age_h": 4.5
-   },
-   {
-    "t": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
-    "src": "coindesk",
-    "age_h": 4.7
-   },
-   {
-    "t": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
-    "src": "coindesk",
-    "age_h": 5.3
-   },
-   {
-    "t": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
-    "src": "coindesk",
-    "age_h": 5.9
-   },
-   {
-    "t": "Russia's top stock exchange logs only 50 crypto trades on first day",
-    "src": "coindesk",
-    "age_h": 6.3
-   },
-   {
-    "t": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
-    "src": "coindesk",
-    "age_h": 6.7
-   },
-   {
-    "t": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
-    "src": "coindesk",
-    "age_h": 7.1
-   },
-   {
-    "t": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
-    "src": "coindesk",
-    "age_h": 10.2
-   },
-   {
-    "t": "Kalshi to stop taking sports bets from New Yorkers under 21",
-    "src": "coindesk",
-    "age_h": 11.2
-   },
-   {
-    "t": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-    "src": "coindesk",
-    "age_h": 11.4
-   },
-   {
-    "t": "Hedge funds have dumped their bitcoin shorts and it's not necessarily bullish",
-    "src": "coindesk",
-    "age_h": 13.2
-   },
-   {
-    "t": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
-    "src": "coindesk",
-    "age_h": 13.7
-   },
-   {
-    "t": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
-    "src": "coindesk",
-    "age_h": 13.8
-   },
-   {
-    "t": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
-    "src": "coindesk",
-    "age_h": 20.1
-   },
-   {
-    "t": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
-    "src": "coindesk",
-    "age_h": 25.6
-   },
-   {
-    "t": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
-    "src": "coindesk",
-    "age_h": 26.2
-   },
-   {
-    "t": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
-    "src": "coindesk",
-    "age_h": 26.8
-   },
-   {
-    "t": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
-    "src": "coindesk",
-    "age_h": 27.4
-   },
-   {
-    "t": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
-    "src": "coindesk",
-    "age_h": 28.4
-   },
-   {
-    "t": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
-    "src": "coindesk",
-    "age_h": 29.5
-   },
-   {
-    "t": "Frozen USD1 from Binance hack returned to exchange",
+    "t": "Upbit parent co-founder tenders resignation over regulatory hurdles",
     "src": "cointelegraph",
-    "age_h": 0.8
+    "age_h": 0.1
    },
    {
-    "t": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
+    "t": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
     "src": "cointelegraph",
-    "age_h": 1.3
+    "age_h": 0.3
    },
    {
-    "t": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
+    "t": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
+    "src": "cointelegraph",
+    "age_h": 1.1
+   },
+   {
+    "t": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
+    "src": "cointelegraph",
+    "age_h": 2.0
+   },
+   {
+    "t": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
     "src": "cointelegraph",
     "age_h": 3.5
    },
    {
+    "t": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
+    "src": "cointelegraph",
+    "age_h": 4.2
+   },
+   {
+    "t": "Who gets paid when stablecoins reach Jamaica?",
+    "src": "cointelegraph",
+    "age_h": 4.9
+   },
+   {
+    "t": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
+    "src": "cointelegraph",
+    "age_h": 5.4
+   },
+   {
+    "t": "Sky co-founder resigns as foundation director after liquidity crunch",
+    "src": "cointelegraph",
+    "age_h": 8.0
+   },
+   {
+    "t": "Crypto teams set timelines for quantum defenses after NSA warning",
+    "src": "cointelegraph",
+    "age_h": 8.5
+   },
+   {
     "t": "Here’s what happened in crypto today",
     "src": "cointelegraph",
-    "age_h": 4.6
+    "age_h": 9.0
    },
    {
-    "t": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
+    "t": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
     "src": "cointelegraph",
-    "age_h": 5.0
+    "age_h": 10.3
    },
    {
-    "t": "At least a fifth of French adults have dabbled in crypto assets, AMF finds",
+    "t": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy",
     "src": "cointelegraph",
-    "age_h": 5.8
+    "age_h": 10.9
    },
    {
-    "t": "Dutch cop jailed for stealing crypto using police records",
+    "t": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
     "src": "cointelegraph",
-    "age_h": 6.3
+    "age_h": 13.1
    },
    {
-    "t": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
+    "t": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
     "src": "cointelegraph",
-    "age_h": 7.4
+    "age_h": 13.9
    },
    {
-    "t": "Trump-backed World Liberty faces OCC review over USD1 depeg",
+    "t": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
     "src": "cointelegraph",
-    "age_h": 7.9
+    "age_h": 16.5
    },
    {
-    "t": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
+    "t": "California becomes 14th state to sue Kalshi over sports contracts",
     "src": "cointelegraph",
-    "age_h": 8.6
+    "age_h": 20.6
    },
    {
-    "t": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
-    "src": "cointelegraph",
-    "age_h": 9.9
-   },
-   {
-    "t": "New York judge bars Kalshi from offering sports contracts to under-21s",
-    "src": "cointelegraph",
-    "age_h": 13.5
-   },
-   {
-    "t": "Amazon enters open-weight AI race with first frontier model, Ergo",
-    "src": "cointelegraph",
-    "age_h": 16.8
-   },
-   {
-    "t": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
-    "src": "cointelegraph",
-    "age_h": 19.1
-   },
-   {
-    "t": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
-    "src": "cointelegraph",
-    "age_h": 20.1
-   },
-   {
-    "t": "Binance admits delay in firing executive over suspicious transfers",
-    "src": "cointelegraph",
-    "age_h": 20.3
-   },
-   {
-    "t": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
-    "src": "cointelegraph",
-    "age_h": 22.1
-   },
-   {
-    "t": "Cypherpunk brings Zcash mining home with $8M data center deal",
+    "t": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
     "src": "cointelegraph",
     "age_h": 23.0
    },
    {
-    "t": "Nvidia CEO faces closed-door congressional panel over China security concerns",
+    "t": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
     "src": "cointelegraph",
-    "age_h": 25.2
+    "age_h": 24.2
    },
    {
-    "t": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
+    "t": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
     "src": "cointelegraph",
-    "age_h": 25.3
+    "age_h": 24.5
    },
    {
-    "t": "ECB digital euro initiative draws interest from 130 institutions",
+    "t": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
+    "src": "cointelegraph",
+    "age_h": 24.7
+   },
+   {
+    "t": "Why Coinbase took its stablecoin rewards case to the Fed",
+    "src": "cointelegraph",
+    "age_h": 26.0
+   },
+   {
+    "t": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
+    "src": "cointelegraph",
+    "age_h": 26.4
+   },
+   {
+    "t": "South Korean parliament passes bill delaying crypto tax until 2029",
+    "src": "cointelegraph",
+    "age_h": 27.1
+   },
+   {
+    "t": "Frozen USD1 from Binance hack returned to exchange",
     "src": "cointelegraph",
     "age_h": 28.6
    },
    {
-    "t": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
+    "t": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
     "src": "cointelegraph",
-    "age_h": 29.0
+    "age_h": 29.1
    },
    {
-    "t": "Judge backs six-week deadline to return crypto from Binance hack",
+    "t": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
     "src": "cointelegraph",
-    "age_h": 29.4
+    "age_h": 31.3
    },
    {
-    "t": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
+    "t": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
     "src": "cointelegraph",
-    "age_h": 29.7
+    "age_h": 32.8
    },
    {
-    "t": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
-    "src": "cointelegraph",
-    "age_h": 30.6
-   },
-   {
-    "t": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
-    "src": "cointelegraph",
-    "age_h": 31.8
-   },
-   {
-    "t": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
-    "src": "cointelegraph",
-    "age_h": 32.6
-   },
-   {
-    "t": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+    "t": "At least a fifth of French adults have dabbled in crypto assets, AMF finds",
     "src": "cointelegraph",
     "age_h": 33.7
    },
    {
-    "t": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
+    "t": "Dutch cop jailed for stealing crypto using police records",
     "src": "cointelegraph",
     "age_h": 34.1
    },
    {
-    "t": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
-    "src": "cointelegraph",
-    "age_h": 38.0
+    "t": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
+    "src": "decrypt",
+    "age_h": 0.2
+   },
+   {
+    "t": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
+    "src": "decrypt",
+    "age_h": 1.0
+   },
+   {
+    "t": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
+    "src": "decrypt",
+    "age_h": 1.7
+   },
+   {
+    "t": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
+    "src": "decrypt",
+    "age_h": 2.7
+   },
+   {
+    "t": "What Is Lattice-Based Cryptography? Inside Post-Quantum Security",
+    "src": "decrypt",
+    "age_h": 3.7
+   },
+   {
+    "t": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
+    "src": "decrypt",
+    "age_h": 4.2
+   },
+   {
+    "t": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
+    "src": "decrypt",
+    "age_h": 5.3
+   },
+   {
+    "t": "This Week, Crypto Remembered What Its Name Means",
+    "src": "decrypt",
+    "age_h": 5.8
+   },
+   {
+    "t": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
+    "src": "decrypt",
+    "age_h": 8.3
+   },
+   {
+    "t": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
+    "src": "decrypt",
+    "age_h": 8.4
+   },
+   {
+    "t": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
+    "src": "decrypt",
+    "age_h": 9.0
+   },
+   {
+    "t": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
+    "src": "decrypt",
+    "age_h": 10.8
+   },
+   {
+    "t": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
+    "src": "decrypt",
+    "age_h": 11.1
+   },
+   {
+    "t": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
+    "src": "decrypt",
+    "age_h": 12.1
+   },
+   {
+    "t": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping",
+    "src": "decrypt",
+    "age_h": 13.0
+   },
+   {
+    "t": "OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50",
+    "src": "decrypt",
+    "age_h": 23.5
+   },
+   {
+    "t": "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
+    "src": "decrypt",
+    "age_h": 24.0
+   },
+   {
+    "t": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
+    "src": "decrypt",
+    "age_h": 25.0
+   },
+   {
+    "t": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI",
+    "src": "decrypt",
+    "age_h": 25.7
+   },
+   {
+    "t": "Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence",
+    "src": "decrypt",
+    "age_h": 27.0
+   },
+   {
+    "t": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules",
+    "src": "decrypt",
+    "age_h": 27.7
    },
    {
     "t": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
     "src": "decrypt",
-    "age_h": 0.9
+    "age_h": 28.7
    },
    {
     "t": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
     "src": "decrypt",
-    "age_h": 1.4
+    "age_h": 29.2
    },
    {
     "t": "Why GTA 6's Unofficial PC Ports Only Run Well on High-End Machines",
     "src": "decrypt",
-    "age_h": 1.8
+    "age_h": 29.6
    },
    {
     "t": "Morning Minute: Amazon and Google Release Open-Sourced Frontier AI on the Same Day",
     "src": "decrypt",
-    "age_h": 4.9
+    "age_h": 32.7
    },
    {
     "t": "FBI Warns Fake European VCs Are Luring US Startups Into Crypto Scams",
     "src": "decrypt",
-    "age_h": 6.5
+    "age_h": 34.4
    },
    {
     "t": "OCC to 'Look Into' World Liberty's USD1 Depeg, Comptroller Tells Congress",
     "src": "decrypt",
-    "age_h": 7.6
+    "age_h": 35.4
    },
    {
     "t": "OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans",
-    "src": "decrypt",
-    "age_h": 19.9
-   },
-   {
-    "t": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding",
-    "src": "decrypt",
-    "age_h": 20.7
-   },
-   {
-    "t": "Nvidia’s Jensen Huang Tells Congress He Didn’t Believe Alice Huang Was a Chinese Spy",
-    "src": "decrypt",
-    "age_h": 21.5
-   },
-   {
-    "t": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT",
-    "src": "decrypt",
-    "age_h": 21.9
-   },
-   {
-    "t": "Anthropic Found a Way to Break Cryptography. Here’s Why Nobody’s Panicking",
-    "src": "decrypt",
-    "age_h": 22.2
-   },
-   {
-    "t": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft",
-    "src": "decrypt",
-    "age_h": 22.9
-   },
-   {
-    "t": "Nvidia Takes Aim at the Frontier AI Race With Nemotron 4 Open Models",
-    "src": "decrypt",
-    "age_h": 24.4
-   },
-   {
-    "t": "Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life",
-    "src": "decrypt",
-    "age_h": 25.5
-   },
-   {
-    "t": "Inside The Community Racing to Port GTA 6 to PC",
-    "src": "decrypt",
-    "age_h": 26.1
-   },
-   {
-    "t": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
-    "src": "decrypt",
-    "age_h": 28.5
-   },
-   {
-    "t": "Morning Minute: Anthropic Publishes Its Incident Review and Crypto Is Safe",
-    "src": "decrypt",
-    "age_h": 29.1
-   },
-   {
-    "t": "Jensen Huang to Face Congress Amid Reports Megaspeed Booked $13B for Nvidia Hardware",
-    "src": "decrypt",
-    "age_h": 29.2
-   },
-   {
-    "t": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K",
-    "src": "decrypt",
-    "age_h": 30.6
-   },
-   {
-    "t": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
-    "src": "decrypt",
-    "age_h": 32.0
-   },
-   {
-    "t": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
-    "src": "decrypt",
-    "age_h": 43.0
-   },
-   {
-    "t": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
-    "src": "decrypt",
-    "age_h": 43.7
-   },
-   {
-    "t": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky",
-    "src": "decrypt",
-    "age_h": 44.2
-   },
-   {
-    "t": "Anthropic Delays Its Next AI Model’s Training, Puts Speed Limit on Self-Improving AI",
-    "src": "decrypt",
-    "age_h": 45.0
-   },
-   {
-    "t": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
-    "src": "decrypt",
-    "age_h": 46.0
-   },
-   {
-    "t": "This AI System Automatically Finds Ways to Beat Nation-State Internet Censorship",
-    "src": "decrypt",
-    "age_h": 46.9
-   },
-   {
-    "t": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
     "src": "decrypt",
     "age_h": 47.7
    }
   ],
   "macro": [
    {
-    "t": "Enchanted Tools Seeks Buyer for Mirokaï Robot Business in Liquidation - Unite.AI",
-    "src": "Unite.AI",
-    "age_h": 0.3
+    "t": "Economists Expect Two More Fed Rate Hikes, and Markets See a Third - Globest",
+    "src": "Globest",
+    "age_h": 0.1
    },
    {
-    "t": "Gold risks falling into the low $3,000s as hawkish Fed fuels U.S. dollar rally - Analysts - Kitco",
-    "src": "Kitco",
+    "t": "'Never been anything like it': Trump says Fed's Warsh called to gush about economy - Politico",
+    "src": "Politico",
+    "age_h": 0.2
+   },
+   {
+    "t": "Warren and Wyden Press Banks, New York Fed Over $12.26 Billion Venezuela Fund - Latin Times",
+    "src": "Latin Times",
+    "age_h": 0.2
+   },
+   {
+    "t": "Trump Says Fed Chair Warsh Called Him, Talked About Jobs Data - Moomoo",
+    "src": "Moomoo",
+    "age_h": 0.4
+   },
+   {
+    "t": "Ligonier Township Municipal Authority water rate decision still to come - The Latrobe Bulletin",
+    "src": "The Latrobe Bulletin",
     "age_h": 0.5
    },
    {
-    "t": "Australian Dollar holds gains despite diverging Fed and RBA rate expectations - FXStreet",
-    "src": "FXStreet",
+    "t": "Trump says Fed chair Warsh called him ahead of rate decision - Investing.com",
+    "src": "Investing.com",
     "age_h": 0.6
    },
    {
-    "t": "Will the Fed ‘shock people’ at its December 2026 meeting? Fed’s Waller thinks a half-point hike may be needed - Chase Bank",
-    "src": "Chase Bank",
-    "age_h": 0.8
-   },
-   {
-    "t": "Enchanted Tools enters liquidation, seeks buyer - The Robot Report",
-    "src": "The Robot Report",
-    "age_h": 0.8
-   },
-   {
-    "t": "Fed Opens Door to Cross-Border Instant Payments - CUTimes",
-    "src": "CUTimes",
-    "age_h": 0.8
-   },
-   {
-    "t": "Citi Adds January Fed Hike to Forecast, Flags Risk to AI Buildout Financing - BigGo Finance",
-    "src": "BigGo Finance",
+    "t": "Trump says he spoke with Fed Chair Warsh about strong US economy - Reuters",
+    "src": "Reuters",
     "age_h": 0.9
    },
    {
-    "t": "U.S. Dollar Tests New Highs As Traders Bet On Hawkish Fed: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
-    "src": "FXEmpire",
+    "t": "Fed chair praises US economy, but may push for higher interest rates — Trump - TRT World",
+    "src": "TRT World",
+    "age_h": 0.9
+   },
+   {
+    "t": "Trump Said Fed Chairman Called Him to Laud Strong Economy - The New York Times",
+    "src": "The New York Times",
+    "age_h": 1.1
+   },
+   {
+    "t": "Survey finds Americans are fed up with ‘main character’ behavior - Scripps News",
+    "src": "Scripps News",
+    "age_h": 1.1
+   },
+   {
+    "t": "Trump says Fed should lower interest rates, had call with Warsh - Yahoo",
+    "src": "Yahoo",
+    "age_h": 1.1
+   },
+   {
+    "t": "Strong November Jobs Report Could Nudge Fed Toward Back-to-Back Rate Increases - Barron's",
+    "src": "Barron's",
     "age_h": 1.2
    },
    {
-    "t": "Banks Ask the Fed to Let Them Share a Stablecoin Issuer - PYMNTS.com",
-    "src": "PYMNTS.com",
-    "age_h": 1.4
-   },
-   {
-    "t": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms - Yahoo Finance",
-    "src": "Yahoo Finance",
-    "age_h": 1.4
-   },
-   {
-    "t": "The Fed's $99 Billion Warning: Something Is Breaking (SPX) - Seeking Alpha",
-    "src": "Seeking Alpha",
-    "age_h": 1.4
-   },
-   {
-    "t": "Citi Expects Back-To-Back Fed Rate Hikes, Warns Higher Borrowing Costs Could Slow AI Spending - TradingView",
+    "t": "Trump says he spoke with Fed Chair Warsh about strong US economy - TradingView",
     "src": "TradingView",
+    "age_h": 1.2
+   },
+   {
+    "t": "Trump Says Warsh Called Him to Praise Strong US Economy - Bloomberg.com",
+    "src": "Bloomberg.com",
+    "age_h": 1.2
+   },
+   {
+    "t": "Trump says Fed chair praises US economy but may push for higher interest rates - A News",
+    "src": "A News",
+    "age_h": 1.4
+   },
+   {
+    "t": "US dollar climbs to highest level since March 2025 as Fed hike bets build - TradingView",
+    "src": "TradingView",
+    "age_h": 1.4
+   },
+   {
+    "t": "Trump reveals morning phone call with Fed chair, pushes for lower interest rates - Fox Business",
+    "src": "Fox Business",
     "age_h": 1.5
    },
    {
-    "t": "Key Advisors CEO Eddie Ghabour Sets the Scene for Likely Fed Rate Hike in Dec. - Yahoo Finance",
+    "t": "Trump says he spoke with Fed Chair Warsh, renews criticism over inflation “yips” - investingLive",
+    "src": "investingLive",
+    "age_h": 1.5
+   },
+   {
+    "t": "Trump calls out Fed's ‘inflation yips,’ says strong economy demands lower rates - Fox Business",
+    "src": "Fox Business",
+    "age_h": 1.5
+   },
+   {
+    "t": "The Fed Meets Dec. 8-9. Here's the 1 Thing Long-Term Investors Should Ignore. - Yahoo Finance",
     "src": "Yahoo Finance",
-    "age_h": 1.5
-   },
-   {
-    "t": "Fed up with insurance run-arounds - Fred Hutchinson Cancer Center",
-    "src": "Fred Hutchinson Cancer Center",
-    "age_h": 1.6
-   },
-   {
-    "t": "Why market pros are growing worried that the Fed is about to make a big mistake - Business Insider",
-    "src": "Business Insider",
     "age_h": 1.7
-   },
-   {
-    "t": "Gold Holds Drop as Strong US Jobs Data Keeps Rate-Hike Bets High - Bloomberg.com",
-    "src": "Bloomberg.com",
-    "age_h": 1.9
-   },
-   {
-    "t": "CPI | California Sues Berkshire’s Pilot Over Alleged Gas Price Hikes - PYMNTS.com",
-    "src": "PYMNTS.com",
-    "age_h": 2.0
-   },
-   {
-    "t": "Fed Rule Permitting Use of Intermediaries for Transfers Through FedNow Welcomed by DCUC - Credit Union Daily",
-    "src": "Credit Union Daily",
-    "age_h": 2.0
-   },
-   {
-    "t": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR - Bloomberg.com",
-    "src": "Bloomberg.com",
-    "age_h": 2.1
-   },
-   {
-    "t": "Italy Clears Intesa’s Monte dei Paschi Takeover With Strict Conditions - PYMNTS.com",
-    "src": "PYMNTS.com",
-    "age_h": 2.1
    }
   ],
   "market": [
    {
-    "t": "Here's why apartment rents heated up during the slowest month of the year",
+    "t": "Stocks making the biggest moves after hours: SentinelOne, Guidewire, Veeva Systems, PagerDuty & more",
     "src": "cnbc",
     "age_h": 0.0
    },
    {
-    "t": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
-    "src": "cnbc",
+    "t": "Upbit parent co-founder tenders resignation over regulatory hurdles",
+    "src": "cointelegraph",
     "age_h": 0.1
    },
    {
-    "t": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
-    "src": "cnbc",
-    "age_h": 0.1
+    "t": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
+    "src": "decrypt",
+    "age_h": 0.2
    },
    {
-    "t": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
-    "src": "cnbc",
-    "age_h": 0.1
-   },
-   {
-    "t": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
+    "t": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
     "src": "cnbc",
     "age_h": 0.2
    },
    {
-    "t": "Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump",
-    "src": "cnbc",
-    "age_h": 0.2
+    "t": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
+    "src": "cointelegraph",
+    "age_h": 0.3
    },
    {
-    "t": "Dow jumps 300 points, but Nasdaq falls as Nvidia struggles: Live updates",
+    "t": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
     "src": "cnbc",
-    "age_h": 0.4
+    "age_h": 0.5
    },
    {
-    "t": "Stocks making the biggest moves Wednesday: Macy's, Newell Brands, Rocket Companies, Gitlab & more",
+    "t": "Bitcoin drops 12% as quantum security worries grow",
+    "src": "cnbc",
+    "age_h": 0.5
+   },
+   {
+    "t": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+    "src": "cnbc",
+    "age_h": 0.5
+   },
+   {
+    "t": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+    "src": "coindesk",
+    "age_h": 0.6
+   },
+   {
+    "t": "Anthropic rises 8%, closing above $111.50 debut price",
     "src": "cnbc",
     "age_h": 0.6
    },
    {
-    "t": "Picky shoppers mean only some retail stocks will benefit from higher holiday spending",
-    "src": "cnbc",
-    "age_h": 0.6
-   },
-   {
-    "t": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+    "t": "Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares",
     "src": "cnbc",
     "age_h": 0.7
    },
    {
-    "t": "Frozen USD1 from Binance hack returned to exchange",
-    "src": "cointelegraph",
-    "age_h": 0.8
+    "t": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+    "src": "cnbc",
+    "age_h": 0.7
    },
    {
-    "t": "Macy's stock drops 15% as guidance underwhelms Wall Street",
+    "t": "The big November jobs report will be released Friday. Here's what to expect",
     "src": "cnbc",
     "age_h": 0.8
    },
    {
-    "t": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
+    "t": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
+    "src": "cnbc",
+    "age_h": 0.9
+   },
+   {
+    "t": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
     "src": "decrypt",
-    "age_h": 0.9
+    "age_h": 1.0
    },
    {
-    "t": "Sandisk has fallen hard. Here's why I'm betting on a bounce",
-    "src": "cnbc",
-    "age_h": 0.9
+    "t": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
+    "src": "cointelegraph",
+    "age_h": 1.1
    },
    {
-    "t": "Ford recalls 800,000 U.S. SUVs for carbon monoxide leaks following two deaths",
+    "t": "Trump says he received phone call from Warsh ahead of Fed meeting",
     "src": "cnbc",
     "age_h": 1.1
    },
    {
-    "t": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
-    "src": "cointelegraph",
-    "age_h": 1.3
-   },
-   {
-    "t": "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
+    "t": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
     "src": "cnbc",
     "age_h": 1.3
    },
    {
-    "t": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
-    "src": "decrypt",
-    "age_h": 1.4
-   },
-   {
-    "t": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+    "t": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
     "src": "cnbc",
     "age_h": 1.4
    },
    {
-    "t": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
-    "src": "coindesk",
-    "age_h": 1.6
+    "t": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+    "src": "cnbc",
+    "age_h": 1.5
    },
    {
-    "t": "Why GTA 6's Unofficial PC Ports Only Run Well on High-End Machines",
+    "t": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
     "src": "decrypt",
+    "age_h": 1.7
+   },
+   {
+    "t": "Top tech investor Dan Ives talks questions Nvidia CEO Jensen Huang still needs to answer",
+    "src": "cnbc",
     "age_h": 1.8
    },
    {
-    "t": "Jim Cramer: This is the ultimate takeaway from Warren Buffett's investing legacy",
+    "t": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
     "src": "cnbc",
+    "age_h": 1.8
+   },
+   {
+    "t": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
+    "src": "cointelegraph",
     "age_h": 2.0
    },
    {
-    "t": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
-    "src": "coindesk",
-    "age_h": 2.5
-   },
-   {
-    "t": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
-    "src": "coindesk",
-    "age_h": 2.6
-   },
-   {
-    "t": "Warren Buffett’s wisdom will long outlive him: ‘You’ll always get back more than you give away’",
+    "t": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
     "src": "cnbc",
-    "age_h": 2.8
+    "age_h": 2.1
    },
    {
-    "t": "JPMorgan's chief climate advisor: Investors are worried about 'events they've never seen before'",
+    "t": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
     "src": "cnbc",
-    "age_h": 2.8
+    "age_h": 2.4
    },
    {
-    "t": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
-    "src": "coindesk",
-    "age_h": 2.9
+    "t": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
+    "src": "decrypt",
+    "age_h": 2.7
    },
    {
-    "t": "Private companies added 76,000 jobs in November, close to expectations",
+    "t": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
     "src": "cnbc",
-    "age_h": 3.1
+    "age_h": 3.2
    },
    {
-    "t": "BlackRock unveils hybrid ETFs to expand access to private markets",
-    "src": "cnbc",
-    "age_h": 3.4
-   },
-   {
-    "t": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
+    "t": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
     "src": "cointelegraph",
     "age_h": 3.5
    },
    {
-    "t": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
-    "src": "cnbc",
+    "t": "What Is Lattice-Based Cryptography? Inside Post-Quantum Security",
+    "src": "decrypt",
     "age_h": 3.7
    },
    {
-    "t": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
+    "t": "CFTC proposes new protections for retail investors as it embraces prediction markets",
+    "src": "coindesk",
+    "age_h": 3.8
+   },
+   {
+    "t": "Billionaire family offices bet on robotics startups outside the U.S.",
     "src": "cnbc",
     "age_h": 3.8
    },
    {
-    "t": "Want to earn up to 90,000 points toward a Southwest Companion Pass? The deadline is less than two weeks away",
-    "src": "cnbc",
-    "age_h": 4.1
-   },
-   {
-    "t": "Why crypto companies are rushing to get national bank status",
-    "src": "coindesk",
-    "age_h": 4.5
-   },
-   {
-    "t": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs",
-    "src": "coindesk",
-    "age_h": 4.5
-   },
-   {
-    "t": "Here’s what happened in crypto today",
+    "t": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
     "src": "cointelegraph",
-    "age_h": 4.6
+    "age_h": 4.2
    },
    {
-    "t": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
-    "src": "coindesk",
-    "age_h": 4.7
-   },
-   {
-    "t": "Morning Minute: Amazon and Google Release Open-Sourced Frontier AI on the Same Day",
+    "t": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
     "src": "decrypt",
+    "age_h": 4.2
+   },
+   {
+    "t": "IBM shares are up on the encryption fears. Why Big Blue could be a winner here",
+    "src": "cnbc",
+    "age_h": 4.2
+   },
+   {
+    "t": "Who gets paid when stablecoins reach Jamaica?",
+    "src": "cointelegraph",
     "age_h": 4.9
    },
    {
-    "t": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
-    "src": "cointelegraph",
-    "age_h": 5.0
+    "t": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
+    "src": "cnbc",
+    "age_h": 5.1
    },
    {
-    "t": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
+    "t": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
     "src": "coindesk",
+    "age_h": 5.2
+   },
+   {
+    "t": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
+    "src": "decrypt",
     "age_h": 5.3
+   },
+   {
+    "t": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
+    "src": "cointelegraph",
+    "age_h": 5.4
    }
   ]
  }

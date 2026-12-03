@@ -1580,5 +1580,41 @@
   "tier_time": "B",
   "status": "open",
   "snapshot_ref": "S-CATCH:SLV:2026-12-03"
+ },
+ {
+  "kind": "live",
+  "signal": "S-CATCH",
+  "symbol": "BILI",
+  "date": "2026-12-04",
+  "entry": 11.859999656677246,
+  "stop": 11.6,
+  "score": 55,
+  "tier_time": "B",
+  "status": "open",
+  "snapshot_ref": "S-CATCH:BILI:2026-12-04"
+ },
+ {
+  "kind": "live",
+  "signal": "S-CATCH",
+  "symbol": "0241.HK",
+  "date": "2026-12-04",
+  "entry": 2.630000114440918,
+  "stop": 2.585,
+  "score": 54,
+  "tier_time": "B",
+  "status": "open",
+  "snapshot_ref": "S-CATCH:0241_HK:2026-12-04"
+ },
+ {
+  "kind": "live",
+  "signal": "S-CATCH",
+  "symbol": "BZ",
+  "date": "2026-12-04",
+  "entry": 14.239999771118164,
+  "stop": 13.94,
+  "score": 39,
+  "tier_time": "-",
+  "status": "open",
+  "snapshot_ref": "S-CATCH:BZ:2026-12-04"
  }
 ]

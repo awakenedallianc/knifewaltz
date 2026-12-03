@@ -2,7 +2,7 @@
  "settlement": "2026-11-13",
  "staleness_note": "双月·滞后约9工作日",
  "source": "finra",
- "fetched_at": "2026-12-03T20:50:19+07:00",
+ "fetched_at": "2026-12-04T05:17:53+07:00",
  "rows": {
   "ALAB": {
    "short": 8909969,
@@ -49,6 +49,11 @@
    "days_to_cover": 1.72,
    "chg_pct": -11.6
   },
+  "CIEN": {
+   "short": 4616877,
+   "days_to_cover": 1.28,
+   "chg_pct": 18.22
+  },
   "COIN": {
    "short": 24531708,
    "days_to_cover": 2.98,
@@ -63,6 +68,11 @@
    "short": 44998532,
    "days_to_cover": 1.74,
    "chg_pct": -11.73
+  },
+  "DXCM": {
+   "short": 17160997,
+   "days_to_cover": 4.4,
+   "chg_pct": 7.71
   },
   "FICO": {
    "short": 2395603,
@@ -88,21 +98,6 @@
    "short": 8356364,
    "days_to_cover": 3.07,
    "chg_pct": -5.81
-  },
-  "LRCX": {
-   "short": 29390451,
-   "days_to_cover": 2.08,
-   "chg_pct": 6.87
-  },
-  "M": {
-   "short": 33602556,
-   "days_to_cover": 6.37,
-   "chg_pct": -4.34
-  },
-  "MDB": {
-   "short": 2682915,
-   "days_to_cover": 2.29,
-   "chg_pct": -3.52
   },
   "MSTR": {
    "short": 27408676,
@@ -148,6 +143,11 @@
    "short": 33382777,
    "days_to_cover": 1.96,
    "chg_pct": 3.67
+  },
+  "VSXY": {
+   "short": 9396096,
+   "days_to_cover": 6.46,
+   "chg_pct": -3.79
   },
   "WDC": {
    "short": 18272084,
