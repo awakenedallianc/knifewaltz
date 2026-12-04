@@ -2392,131 +2392,104 @@
   "2026-12-04": [
    {
     "date": "2026-12-04",
-    "sym": "STRKUSDT",
-    "last": 0.03655,
-    "pct24": 42.885,
-    "quote_vol": 50878057.0,
-    "funding": null,
-    "source": "okx"
-   },
-   {
-    "date": "2026-12-04",
     "sym": "ZECUSDT",
-    "last": 954.82,
-    "pct24": 21.861,
-    "quote_vol": 154310876.0,
-    "funding": null,
-    "source": "okx"
-   },
-   {
-    "date": "2026-12-04",
-    "sym": "NEARUSDT",
-    "last": 3.498,
-    "pct24": 7.565,
-    "quote_vol": 61715681.0,
-    "funding": null,
-    "source": "okx"
-   },
-   {
-    "date": "2026-12-04",
-    "sym": "RLUSDUSDT",
-    "last": 1.0014,
-    "pct24": 0.02,
-    "quote_vol": 26087910.0,
+    "last": 916.62,
+    "pct24": 30.082,
+    "quote_vol": 177015668.0,
     "funding": null,
     "source": "okx"
    },
    {
     "date": "2026-12-04",
     "sym": "HYPEUSDT",
-    "last": 65.959,
-    "pct24": -0.017,
-    "quote_vol": 92890478.0,
+    "last": 62.777,
+    "pct24": 5.226,
+    "quote_vol": 87402465.0,
     "funding": null,
     "source": "okx"
    },
    {
     "date": "2026-12-04",
-    "sym": "ETHUSDT",
-    "last": 1645.59,
-    "pct24": -1.112,
-    "quote_vol": 617992271.0,
-    "funding": 6.9126002425e-05,
-    "source": "okx"
-   },
-   {
-    "date": "2026-12-04",
-    "sym": "PEPEUSDT",
-    "last": 3.3486e-06,
-    "pct24": -1.575,
-    "quote_vol": 26375433.0,
+    "sym": "NEARUSDT",
+    "last": 3.268,
+    "pct24": 4.744,
+    "quote_vol": 51831862.0,
     "funding": null,
     "source": "okx"
    },
    {
     "date": "2026-12-04",
-    "sym": "DOGEUSDT",
-    "last": 0.05727,
-    "pct24": -1.935,
-    "quote_vol": 49396176.0,
+    "sym": "STRKUSDT",
+    "last": 0.03357,
+    "pct24": 4.514,
+    "quote_vol": 49961342.0,
     "funding": null,
     "source": "okx"
    },
    {
     "date": "2026-12-04",
     "sym": "SOLUSDT",
-    "last": 70.32,
-    "pct24": -1.966,
-    "quote_vol": 216493555.0,
-    "funding": 7.67731919362e-05,
-    "source": "okx"
-   },
-   {
-    "date": "2026-12-04",
-    "sym": "OKBUSDT",
-    "last": 83.9,
-    "pct24": -3.596,
-    "quote_vol": 28231424.0,
-    "funding": 5e-05,
-    "source": "okx"
-   },
-   {
-    "date": "2026-12-04",
-    "sym": "UNIUSDT",
-    "last": 4.585,
-    "pct24": -4.994,
-    "quote_vol": 22582806.0,
-    "funding": -0.0002041288907413,
-    "source": "okx"
-   },
-   {
-    "date": "2026-12-04",
-    "sym": "XRPUSDT",
-    "last": 0.872,
-    "pct24": -6.808,
-    "quote_vol": 107213284.0,
-    "funding": 2.41006122529e-05,
-    "source": "okx"
-   },
-   {
-    "date": "2026-12-04",
-    "sym": "BTCUSDT",
-    "last": 53970.4,
-    "pct24": -9.165,
-    "quote_vol": 2652010378.0,
+    "last": 67.22,
+    "pct24": 4.266,
+    "quote_vol": 191230812.0,
     "funding": 0.0001,
     "source": "okx"
    },
    {
     "date": "2026-12-04",
-    "sym": "WLFIUSDT",
-    "last": 0.01175,
-    "pct24": -10.237,
-    "quote_vol": 49321129.0,
-    "funding": -0.0014443717481145,
+    "sym": "ETHUSDT",
+    "last": 1569.55,
+    "pct24": 2.756,
+    "quote_vol": 502840475.0,
+    "funding": 1.90297013792e-05,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-04",
+    "sym": "DOGEUSDT",
+    "last": 0.05528,
+    "pct24": 2.162,
+    "quote_vol": 47588736.0,
+    "funding": null,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-04",
+    "sym": "OKBUSDT",
+    "last": 80.02,
+    "pct24": -1.1,
+    "quote_vol": 21352059.0,
+    "funding": null,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-04",
+    "sym": "BTCUSDT",
+    "last": 51167.2,
+    "pct24": -3.276,
+    "quote_vol": 2248878324.0,
+    "funding": 5.9364380506e-05,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-04",
+    "sym": "UNIUSDT",
+    "last": 4.24,
+    "pct24": -3.505,
+    "quote_vol": 20450454.0,
+    "funding": -9.08863240367e-05,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-04",
+    "sym": "XRPUSDT",
+    "last": 0.8191,
+    "pct24": -6.185,
+    "quote_vol": 100482901.0,
+    "funding": 9.24481273169e-05,
     "source": "okx"
    }
   ]
  },
- "updated": "2026-12-04T05:18:46+07:00"
+ "updated": "2026-12-04T18:42:11+07:00"
 }
