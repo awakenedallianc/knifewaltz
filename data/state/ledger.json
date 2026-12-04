@@ -1616,5 +1616,17 @@
   "tier_time": "-",
   "status": "open",
   "snapshot_ref": "S-CATCH:BZ:2026-12-04"
+ },
+ {
+  "kind": "live",
+  "signal": "S-CATCH",
+  "symbol": "UNG",
+  "date": "2026-12-05",
+  "entry": 9.999899864196777,
+  "stop": 9.97,
+  "score": 42,
+  "tier_time": "-",
+  "status": "open",
+  "snapshot_ref": "S-CATCH:UNG:2026-12-05"
  }
 ]
