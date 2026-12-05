@@ -445,14 +445,28 @@
   "cooldown_until": "2026-11-16"
  },
  "BTC-USD": {
-  "state": "NORMAL",
-  "since": "2026-09-21",
-  "events": []
+  "state": "KNIFE_FALLING",
+  "since": "2026-12-06",
+  "events": [
+   {
+    "d": "2026-12-06",
+    "from": "NORMAL",
+    "to": "KNIFE_FALLING",
+    "note": "刀落：dd52 -50.15% / 10日 -28.5%"
+   }
+  ]
  },
  "ETH-USD": {
-  "state": "NORMAL",
-  "since": "2026-09-21",
-  "events": []
+  "state": "KNIFE_FALLING",
+  "since": "2026-12-06",
+  "events": [
+   {
+    "d": "2026-12-06",
+    "from": "NORMAL",
+    "to": "KNIFE_FALLING",
+    "note": "刀落：dd52 -52.7% / 10日 -22.32%"
+   }
+  ]
  },
  "CSGP": {
   "state": "NORMAL",

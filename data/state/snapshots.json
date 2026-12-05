@@ -19073,5 +19073,137 @@
     "grade": "线索"
    }
   }
+ },
+ {
+  "id": "S-FALL:BTC-USD:2026-12-06",
+  "kind": "S-FALL",
+  "symbol": "BTC-USD",
+  "date": "2026-12-06",
+  "trigger_px": 43171.80078125,
+  "stop_price": 41185.4102,
+  "features": {
+   "dd52w": -50.15,
+   "dd250": -50.15,
+   "ret10": -28.5,
+   "rsi14": 11.7,
+   "vol_ratio": 2.67,
+   "close_pos": 0.47,
+   "falling": true,
+   "capitulation": false,
+   "hammer": false,
+   "checklist": {
+    "reversal_day": false,
+    "no_new_low_3d": false,
+    "vol_compress": false,
+    "gate_ok": true,
+    "rsi_divergence": false
+   },
+   "checklist_n": 1,
+   "tier_time": "-",
+   "days_from_peak": 425,
+   "stop_price": 41185.4102,
+   "last_date": "2026-12-05",
+   "cls": "crypto",
+   "tier": "T1",
+   "state": "KNIFE_FALLING",
+   "score_parts": {
+    "fall_40": 29.5,
+    "capitulation_20": 0.0,
+    "checklist_20": 4.0,
+    "gate_20": 20.0
+   }
+  },
+  "score": 54,
+  "market": {
+   "blade_index": 26,
+   "gate_state": "GREEN",
+   "vix": 21.670000076293945,
+   "vix_ratio": 0.9614019164198847
+  },
+  "jev": {
+   "family": "unclear",
+   "p_terminal": 0.0,
+   "conf": 0.48,
+   "veto": false,
+   "warn": false,
+   "news_heat": 0.153,
+   "catch_prior": null,
+   "outcome_defs": {
+    "p_terminal": "180 日内 X-EVENT 或较 veto 日再跌 90%",
+    "heat": "|5 日前向收益|>=2×ATR14%",
+    "catch_prior": "该笔 CATCH 按 A 档退出规则胜负"
+   }
+  },
+  "params_version": "v1.2-preregistered",
+  "engine_sha": "69e75ef468979668",
+  "features_sha": "73c795fb0c3abd33",
+  "realized": {},
+  "settled": false
+ },
+ {
+  "id": "S-FALL:ETH-USD:2026-12-06",
+  "kind": "S-FALL",
+  "symbol": "ETH-USD",
+  "date": "2026-12-06",
+  "trigger_px": 1313.3299560546875,
+  "stop_price": 1262.8961,
+  "features": {
+   "dd52w": -52.7,
+   "dd250": -52.7,
+   "ret10": -22.32,
+   "rsi14": 13.6,
+   "vol_ratio": 3.24,
+   "close_pos": 0.32,
+   "falling": true,
+   "capitulation": true,
+   "hammer": false,
+   "checklist": {
+    "reversal_day": false,
+    "no_new_low_3d": false,
+    "vol_compress": false,
+    "gate_ok": true,
+    "rsi_divergence": false
+   },
+   "checklist_n": 1,
+   "tier_time": "-",
+   "days_from_peak": 470,
+   "stop_price": 1262.8961,
+   "last_date": "2026-12-05",
+   "cls": "crypto",
+   "tier": "T1",
+   "state": "KNIFE_FALLING",
+   "score_parts": {
+    "fall_40": 26.8,
+    "capitulation_20": 12.0,
+    "checklist_20": 4.0,
+    "gate_20": 20.0
+   }
+  },
+  "score": 63,
+  "market": {
+   "blade_index": 26,
+   "gate_state": "GREEN",
+   "vix": 21.670000076293945,
+   "vix_ratio": 0.9614019164198847
+  },
+  "jev": {
+   "family": "A_liquidity_panic",
+   "p_terminal": 0.0,
+   "conf": 0.6,
+   "veto": false,
+   "warn": false,
+   "news_heat": 0.467,
+   "catch_prior": null,
+   "outcome_defs": {
+    "p_terminal": "180 日内 X-EVENT 或较 veto 日再跌 90%",
+    "heat": "|5 日前向收益|>=2×ATR14%",
+    "catch_prior": "该笔 CATCH 按 A 档退出规则胜负"
+   }
+  },
+  "params_version": "v1.2-preregistered",
+  "engine_sha": "69e75ef468979668",
+  "features_sha": "a1dba0db0304aafb",
+  "realized": {},
+  "settled": false
  }
 ]
