@@ -2,7 +2,7 @@
  "settlement": "2026-11-13",
  "staleness_note": "双月·滞后约9工作日",
  "source": "finra",
- "fetched_at": "2026-12-05T02:55:37+07:00",
+ "fetched_at": "2026-12-05T11:42:35+07:00",
  "rows": {
   "ALAB": {
    "short": 8909969,
@@ -43,11 +43,6 @@
    "short": 57820222,
    "days_to_cover": 1.84,
    "chg_pct": 11.31
-  },
-  "BSX": {
-   "short": 31041636,
-   "days_to_cover": 1.72,
-   "chg_pct": -11.6
   },
   "CBRS": {
    "short": 24584168,
@@ -103,6 +98,11 @@
    "short": 8356364,
    "days_to_cover": 3.07,
    "chg_pct": -5.81
+  },
+  "LRCX": {
+   "short": 29390451,
+   "days_to_cover": 2.08,
+   "chg_pct": 6.87
   },
   "MSTR": {
    "short": 27408676,

@@ -162,7 +162,7 @@
  },
  "URA": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-12-05",
   "clear_streak": 0,
   "top_headline": "Novaković Đurović, president of the Podgorica board of URE: \"We will be the most pleasant surprise in the next elections\" - vijesti.me"
@@ -372,7 +372,7 @@
  },
  "GDS": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-12-05",
   "clear_streak": 0,
   "top_headline": "GDS Jan 2027 14.000 put (GDS270115P00014000) Interactive Stock Chart - Yahoo Finance"
@@ -484,7 +484,7 @@
  },
  "COPX": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.0,
   "date": "2026-12-05",
   "clear_streak": 0,
   "top_headline": "COPX Dec 2026 58.000 put (COPX261204P00058000) Stock Price, News, Quote & History - Yahoo! Finance Canada"
@@ -590,9 +590,9 @@
  "LRCX": {
   "veto": false,
   "p": 0.0,
-  "date": "2026-12-03",
+  "date": "2026-12-05",
   "clear_streak": 0,
-  "top_headline": "Semiconductor Specific Process Local Scrubber Market - Global Forecast 2026-2032: Wet, Dry and Hybrid Abatement Assessed Across CVD, Etch and CMP, Profiling Eba"
+  "top_headline": "3 Semiconductor Stocks Riding TSMC Arizona Spending Including Lam Research Stock"
  },
  "AMAT": {
   "veto": false,
@@ -722,7 +722,7 @@
  },
  "CRWV": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-12-05",
   "clear_streak": 0,
   "top_headline": "Nebius Stocks Tumble 11.89% as Neocloud Selloff Deepens on OpenAI Report"
