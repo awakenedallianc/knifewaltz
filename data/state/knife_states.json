@@ -445,7 +445,7 @@
   "cooldown_until": "2026-11-16"
  },
  "BTC-USD": {
-  "state": "KNIFE_FALLING",
+  "state": "STABILIZING",
   "since": "2026-12-06",
   "events": [
    {
@@ -453,11 +453,17 @@
     "from": "NORMAL",
     "to": "KNIFE_FALLING",
     "note": "刀落：dd52 -50.15% / 10日 -28.5%"
+   },
+   {
+    "d": "2026-12-06",
+    "from": "KNIFE_FALLING",
+    "to": "STABILIZING",
+    "note": "checklist 1/5"
    }
   ]
  },
  "ETH-USD": {
-  "state": "KNIFE_FALLING",
+  "state": "STABILIZING",
   "since": "2026-12-06",
   "events": [
    {
@@ -465,6 +471,12 @@
     "from": "NORMAL",
     "to": "KNIFE_FALLING",
     "note": "刀落：dd52 -52.7% / 10日 -22.32%"
+   },
+   {
+    "d": "2026-12-06",
+    "from": "KNIFE_FALLING",
+    "to": "STABILIZING",
+    "note": "checklist 1/5"
    }
   ]
  },
