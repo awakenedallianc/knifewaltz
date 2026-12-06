@@ -218,7 +218,7 @@
  },
  "BILI": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-12-06",
   "clear_streak": 0,
   "top_headline": "BILI Jul 2027 10.000 call (BILI270716C00010000) Seasonal returns chart - Yahoo Finance UK"
@@ -345,9 +345,9 @@
  "KWEB": {
   "veto": false,
   "p": 0.0,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "clear_streak": 0,
-  "top_headline": "KWEB261224P00027500 Gráfico interactivo de acciones | KWEB Dec 2026 27.500 put Acciones - Yahoo"
+  "top_headline": "KWEB Dec 2026 20.000 call (KWEB261204C00020000) interactive stock chart - Yahoo Finance UK"
  },
  "1024_HK": {
   "veto": false,
@@ -372,7 +372,7 @@
  },
  "GDS": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-12-06",
   "clear_streak": 0,
   "top_headline": "GLP’s Beijing Logistics Fund Signals China Industrial Divergence: Outright LONG GDS Holdings - Smartkarma"
@@ -666,7 +666,7 @@
  },
  "XME": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-12-06",
   "clear_streak": 0,
   "top_headline": "XME Jan 2028 100.000 put (XME280121P00100000) Seasonal returns chart - Yahoo Finance UK"
@@ -743,7 +743,7 @@
  },
  "BTC-USD": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-12-06",
   "clear_streak": 0,
   "top_headline": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe"
