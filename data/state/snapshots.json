@@ -17056,7 +17056,8 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "7dc506c6d10c4910",
   "realized": {
-   "ledger_ref": "0881.HK@2026-11-30"
+   "ledger_ref": "0881.HK@2026-11-30",
+   "fwd5_pct": -15.27
   },
   "settled": false,
   "stier": {
