@@ -17367,7 +17367,8 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "2211d292a06fded7",
   "realized": {
-   "ledger_ref": "0960.HK@2026-12-01"
+   "ledger_ref": "0960.HK@2026-12-01",
+   "fwd5_pct": -0.53
   },
   "settled": false,
   "stier": {
@@ -19303,5 +19304,219 @@
   "features_sha": "a1dba0db0304aafb",
   "realized": {},
   "settled": false
+ },
+ {
+  "id": "S-CATCH:BTC-USD:2026-12-08",
+  "kind": "S-CATCH",
+  "symbol": "BTC-USD",
+  "date": "2026-12-08",
+  "trigger_px": 47400.828125,
+  "stop_price": 46555.207,
+  "features": {
+   "dd52w": -45.27,
+   "dd250": -45.27,
+   "ret10": -20.09,
+   "rsi14": 24.3,
+   "vol_ratio": 0.84,
+   "close_pos": 0.79,
+   "falling": false,
+   "capitulation": false,
+   "hammer": false,
+   "checklist": {
+    "reversal_day": false,
+    "no_new_low_3d": true,
+    "vol_compress": true,
+    "gate_ok": true,
+    "rsi_divergence": false
+   },
+   "checklist_n": 3,
+   "tier_time": "-",
+   "days_from_peak": 428,
+   "stop_price": 46555.207,
+   "last_date": "2026-12-08",
+   "cls": "crypto",
+   "tier": "T1",
+   "state": "CATCH",
+   "score_parts": {
+    "fall_40": 21.8,
+    "capitulation_20": 0.0,
+    "checklist_20": 12.0,
+    "gate_20": 20.0
+   }
+  },
+  "score": 54,
+  "market": {
+   "blade_index": 30,
+   "gate_state": "GREEN",
+   "vix": 23.260000228881836,
+   "vix_ratio": 0.9773109653155853
+  },
+  "jev": {
+   "family": "unclear",
+   "p_terminal": 0.0,
+   "conf": 0.23,
+   "veto": false,
+   "warn": false,
+   "news_heat": 0.22,
+   "catch_prior": 0.3,
+   "outcome_defs": {
+    "p_terminal": "180 日内 X-EVENT 或较 veto 日再跌 90%",
+    "heat": "|5 日前向收益|>=2×ATR14%",
+    "catch_prior": "该笔 CATCH 按 A 档退出规则胜负"
+   }
+  },
+  "params_version": "v1.2-preregistered",
+  "engine_sha": "69e75ef468979668",
+  "features_sha": "3f1f6f8b21d1a7ae",
+  "realized": {
+   "ledger_ref": "BTC-USD@2026-12-08"
+  },
+  "settled": false,
+  "stier": {
+   "rules_version": "s1",
+   "admitted": false,
+   "status": null,
+   "soft_score": 0.466,
+   "hard_pass": {
+    "H1": true,
+    "H2": false,
+    "H3": false,
+    "H4": true,
+    "H5": true,
+    "H6": true,
+    "H7": true,
+    "H8": false
+   },
+   "shadow": {
+    "H9": {
+     "would_block": true,
+     "lr": 1.0,
+     "grade": "线索"
+    },
+    "H10": {
+     "would_block": false,
+     "flip_back_age_days": null
+    },
+    "H11": {
+     "would_block": false,
+     "close_pos": 0.79
+    }
+   },
+   "slice": {
+    "key": "unclear|GREEN|-|none|crypto",
+    "lr": 1.0,
+    "n": 0,
+    "wins": 0,
+    "wilson95": null,
+    "grade": "线索"
+   }
+  }
+ },
+ {
+  "id": "S-CATCH:ETH-USD:2026-12-08",
+  "kind": "S-CATCH",
+  "symbol": "ETH-USD",
+  "date": "2026-12-08",
+  "trigger_px": 1436.43994140625,
+  "stop_price": 1424.389,
+  "features": {
+   "dd52w": -48.26,
+   "dd250": -48.26,
+   "ret10": -12.73,
+   "rsi14": 27.2,
+   "vol_ratio": 0.82,
+   "close_pos": 0.4,
+   "falling": false,
+   "capitulation": false,
+   "hammer": false,
+   "checklist": {
+    "reversal_day": false,
+    "no_new_low_3d": true,
+    "vol_compress": true,
+    "gate_ok": true,
+    "rsi_divergence": false
+   },
+   "checklist_n": 3,
+   "tier_time": "-",
+   "days_from_peak": 473,
+   "stop_price": 1424.389,
+   "last_date": "2026-12-08",
+   "cls": "crypto",
+   "tier": "T1",
+   "state": "CATCH",
+   "score_parts": {
+    "fall_40": 18.5,
+    "capitulation_20": 0.0,
+    "checklist_20": 12.0,
+    "gate_20": 20.0
+   }
+  },
+  "score": 51,
+  "market": {
+   "blade_index": 30,
+   "gate_state": "GREEN",
+   "vix": 23.260000228881836,
+   "vix_ratio": 0.9773109653155853
+  },
+  "jev": {
+   "family": "unclear",
+   "p_terminal": 0.0,
+   "conf": 0.28,
+   "veto": false,
+   "warn": false,
+   "news_heat": 0.23,
+   "catch_prior": null,
+   "outcome_defs": {
+    "p_terminal": "180 日内 X-EVENT 或较 veto 日再跌 90%",
+    "heat": "|5 日前向收益|>=2×ATR14%",
+    "catch_prior": "该笔 CATCH 按 A 档退出规则胜负"
+   }
+  },
+  "params_version": "v1.2-preregistered",
+  "engine_sha": "69e75ef468979668",
+  "features_sha": "f4ae2f5aa05414c7",
+  "realized": {
+   "ledger_ref": "ETH-USD@2026-12-08"
+  },
+  "settled": false,
+  "stier": {
+   "rules_version": "s1",
+   "admitted": false,
+   "status": null,
+   "soft_score": 0.504,
+   "hard_pass": {
+    "H1": true,
+    "H2": false,
+    "H3": false,
+    "H4": true,
+    "H5": true,
+    "H6": true,
+    "H7": true,
+    "H8": false
+   },
+   "shadow": {
+    "H9": {
+     "would_block": true,
+     "lr": 1.0,
+     "grade": "线索"
+    },
+    "H10": {
+     "would_block": false,
+     "flip_back_age_days": null
+    },
+    "H11": {
+     "would_block": false,
+     "close_pos": 0.4
+    }
+   },
+   "slice": {
+    "key": "unclear|GREEN|-|none|crypto",
+    "lr": 1.0,
+    "n": 0,
+    "wins": 0,
+    "wilson95": null,
+    "grade": "线索"
+   }
+  }
  }
 ]

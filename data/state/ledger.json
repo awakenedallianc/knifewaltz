@@ -1628,5 +1628,29 @@
   "tier_time": "-",
   "status": "open",
   "snapshot_ref": "S-CATCH:UNG:2026-12-05"
+ },
+ {
+  "kind": "live",
+  "signal": "S-CATCH",
+  "symbol": "BTC-USD",
+  "date": "2026-12-08",
+  "entry": 47400.828125,
+  "stop": 46555.207,
+  "score": 54,
+  "tier_time": "-",
+  "status": "open",
+  "snapshot_ref": "S-CATCH:BTC-USD:2026-12-08"
+ },
+ {
+  "kind": "live",
+  "signal": "S-CATCH",
+  "symbol": "ETH-USD",
+  "date": "2026-12-08",
+  "entry": 1436.43994140625,
+  "stop": 1424.389,
+  "score": 51,
+  "tier_time": "-",
+  "status": "open",
+  "snapshot_ref": "S-CATCH:ETH-USD:2026-12-08"
  }
 ]
