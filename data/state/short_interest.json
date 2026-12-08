@@ -2,7 +2,7 @@
  "settlement": "2026-11-13",
  "staleness_note": "双月·滞后约9工作日",
  "source": "finra",
- "fetched_at": "2026-12-08T15:32:15+07:00",
+ "fetched_at": "2026-12-09T05:39:47+07:00",
  "rows": {
   "ALAB": {
    "short": 8909969,
@@ -44,15 +44,15 @@
    "days_to_cover": 1.84,
    "chg_pct": 11.31
   },
-  "BHF": {
-   "short": 7326609,
-   "days_to_cover": 8.5,
-   "chg_pct": 8.62
-  },
   "CIEN": {
    "short": 4616877,
    "days_to_cover": 1.28,
    "chg_pct": 18.22
+  },
+  "COGT": {
+   "short": 17432474,
+   "days_to_cover": 8,
+   "chg_pct": 0.09
   },
   "COIN": {
    "short": 24531708,
@@ -103,6 +103,11 @@
    "short": 29390451,
    "days_to_cover": 2.08,
    "chg_pct": 6.87
+  },
+  "MBX": {
+   "short": 4019183,
+   "days_to_cover": 7.47,
+   "chg_pct": -6.21
   },
   "MSTR": {
    "short": 27408676,

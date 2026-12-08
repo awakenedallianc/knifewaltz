@@ -1652,5 +1652,17 @@
   "tier_time": "-",
   "status": "open",
   "snapshot_ref": "S-CATCH:ETH-USD:2026-12-08"
+ },
+ {
+  "kind": "live",
+  "signal": "S-CATCH",
+  "symbol": "WB",
+  "date": "2026-12-09",
+  "entry": 5.070000171661377,
+  "stop": 4.91,
+  "score": 49,
+  "tier_time": "-",
+  "status": "open",
+  "snapshot_ref": "S-CATCH:WB:2026-12-09"
  }
 ]
