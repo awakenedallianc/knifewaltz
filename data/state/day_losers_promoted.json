@@ -1,36 +1,21 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "source": "yahoo-screener",
  "promoted": [
   {
-   "symbol": "FRHC",
-   "key": "FRHC",
-   "name": "Freedom Holding Corp.",
+   "symbol": "BHF",
+   "key": "BHF",
+   "name": "Brighthouse Financial, Inc.",
    "cls": "equity",
-   "pct_day": -25.4,
-   "mcap": 8312790528,
-   "dd52w": -30.05,
-   "ret10": -15.1,
-   "vol_ratio": 9.22,
-   "days_from_peak": 23,
-   "px": 131.00999450683594,
-   "asof": "2026-12-04",
+   "pct_day": -18.32,
+   "mcap": 3819738624,
+   "dd52w": -46.31,
+   "ret10": -12.44,
+   "vol_ratio": 9.33,
+   "days_from_peak": 103,
+   "px": 35.7599983215332,
+   "asof": "2026-12-07",
    "bars": 251
-  },
-  {
-   "symbol": "CBRS",
-   "key": "CBRS",
-   "name": "Cerebras Systems Inc.",
-   "cls": "equity",
-   "pct_day": -17.71,
-   "mcap": 8312790528,
-   "dd52w": -66.13,
-   "ret10": 21.16,
-   "vol_ratio": 1.02,
-   "days_from_peak": 141,
-   "px": 105.36000061035156,
-   "asof": "2026-12-04",
-   "bars": 142
   }
  ],
  "degraded_reason": null
