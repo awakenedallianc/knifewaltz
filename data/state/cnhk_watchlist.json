@@ -12,9 +12,18 @@
    "key": "1378_HK",
    "name": "China Hongqiao Group Ltd",
    "pool": "CN_HK",
-   "dd250": -56.9,
-   "px": 17.31999969482422,
-   "asof": "2026-12-08"
+   "dd250": -57.3,
+   "px": 17.18000030517578,
+   "asof": "2026-12-09"
+  },
+  {
+   "symbol": "0968.HK",
+   "key": "0968_HK",
+   "name": "Xinyi Solar Holdings Ltd",
+   "pool": "CN_HK",
+   "dd250": -54.9,
+   "px": 1.6699999570846558,
+   "asof": "2026-12-09"
   },
   {
    "symbol": "WB",
@@ -26,31 +35,31 @@
    "asof": "2026-12-08"
   },
   {
-   "symbol": "0968.HK",
-   "key": "0968_HK",
-   "name": "Xinyi Solar Holdings Ltd",
+   "symbol": "1211.HK",
+   "key": "1211_HK",
+   "name": "BYD Co Ltd",
    "pool": "CN_HK",
-   "dd250": -54.7,
-   "px": 1.6749999523162842,
-   "asof": "2026-12-08"
-  },
-  {
-   "symbol": "1928.HK",
-   "key": "1928_HK",
-   "name": "Sands China Ltd",
-   "pool": "CN_HK",
-   "dd250": -53.4,
-   "px": 10.15999984741211,
-   "asof": "2026-12-08"
+   "dd250": -52.8,
+   "px": 53.45000076293945,
+   "asof": "2026-12-09"
   },
   {
    "symbol": "0285.HK",
    "key": "0285_HK",
    "name": "BYD Electronic International Co Ltd",
    "pool": "CN_HK",
-   "dd250": -51.6,
-   "px": 17.459999084472656,
-   "asof": "2026-12-08"
+   "dd250": -52.8,
+   "px": 17.040000915527344,
+   "asof": "2026-12-09"
+  },
+  {
+   "symbol": "1928.HK",
+   "key": "1928_HK",
+   "name": "Sands China Ltd",
+   "pool": "CN_HK",
+   "dd250": -52.5,
+   "px": 10.1899995803833,
+   "asof": "2026-12-09"
   },
   {
    "symbol": "FUTU",
@@ -62,13 +71,13 @@
    "asof": "2026-12-08"
   },
   {
-   "symbol": "1211.HK",
-   "key": "1211_HK",
-   "name": "BYD Co Ltd",
+   "symbol": "0175.HK",
+   "key": "0175_HK",
+   "name": "Geely Automobile Holdings Ltd",
    "pool": "CN_HK",
    "dd250": -51.4,
-   "px": 55.0,
-   "asof": "2026-12-08"
+   "px": 12.140000343322754,
+   "asof": "2026-12-09"
   },
   {
    "symbol": "BABA",
@@ -80,31 +89,31 @@
    "asof": "2026-12-08"
   },
   {
-   "symbol": "0175.HK",
-   "key": "0175_HK",
-   "name": "Geely Automobile Holdings Ltd",
+   "symbol": "6618.HK",
+   "key": "6618_HK",
+   "name": "JD Health International Inc",
    "pool": "CN_HK",
-   "dd250": -50.8,
-   "px": 12.300000190734863,
-   "asof": "2026-12-08"
-  },
-  {
-   "symbol": "9988.HK",
-   "key": "9988_HK",
-   "name": "Alibaba Group Holding Ltd",
-   "pool": "CN_HK",
-   "dd250": -50.5,
-   "px": 85.80000305175781,
-   "asof": "2026-12-08"
+   "dd250": -50.9,
+   "px": 34.20000076293945,
+   "asof": "2026-12-09"
   },
   {
    "symbol": "9992.HK",
    "key": "9992_HK",
    "name": "Pop Mart International Group Ltd",
    "pool": "CN_HK",
-   "dd250": -50.2,
-   "px": 134.3000030517578,
-   "asof": "2026-12-08"
+   "dd250": -50.9,
+   "px": 132.5,
+   "asof": "2026-12-09"
+  },
+  {
+   "symbol": "9988.HK",
+   "key": "9988_HK",
+   "name": "Alibaba Group Holding Ltd",
+   "pool": "CN_HK",
+   "dd250": -50.6,
+   "px": 85.75,
+   "asof": "2026-12-09"
   }
  ]
 }

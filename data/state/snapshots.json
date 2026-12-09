@@ -7800,7 +7800,14 @@
   "features_sha": "4b5d0e6677e564b0",
   "realized": {
    "ledger_ref": "PL=F@2026-11-10",
-   "fwd5_pct": -4.41
+   "fwd5_pct": -4.41,
+   "fwd20_pct": -12.68,
+   "mae20_pct": -19.33,
+   "atier": {
+    "pnl_pct": -1.35,
+    "exit": "X-STOP@2日",
+    "exit_bar": 2
+   }
   },
   "settled": false,
   "stier": {
@@ -8138,7 +8145,14 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "9b602dbd4695af2b",
   "realized": {
-   "fwd5_pct": -4.62
+   "fwd5_pct": -4.62,
+   "fwd20_pct": -3.98,
+   "mae20_pct": -8.74,
+   "atier": {
+    "pnl_pct": -2.72,
+    "exit": "X-STOP@4日",
+    "exit_bar": 4
+   }
   },
   "settled": false
  },
@@ -17801,7 +17815,8 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "2029e557d4017daa",
   "realized": {
-   "ledger_ref": "1024.HK@2026-12-02"
+   "ledger_ref": "1024.HK@2026-12-02",
+   "fwd5_pct": -0.87
   },
   "settled": false,
   "stier": {
@@ -17908,7 +17923,8 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "a486109d4b18ae1e",
   "realized": {
-   "ledger_ref": "GC=F@2026-12-02"
+   "ledger_ref": "GC=F@2026-12-02",
+   "fwd5_pct": 2.98
   },
   "settled": false,
   "stier": {
@@ -18224,7 +18240,8 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "1e5f98be5604b138",
   "realized": {
-   "ledger_ref": "PL=F@2026-12-02"
+   "ledger_ref": "PL=F@2026-12-02",
+   "fwd5_pct": 1.61
   },
   "settled": false,
   "stier": {
