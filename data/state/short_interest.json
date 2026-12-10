@@ -1,158 +1,148 @@
 {
- "settlement": "2026-11-13",
+ "settlement": "2026-11-30",
  "staleness_note": "双月·滞后约9工作日",
  "source": "finra",
- "fetched_at": "2026-12-09T14:55:05+07:00",
+ "fetched_at": "2026-12-10T08:45:42+07:00",
  "rows": {
   "ALAB": {
-   "short": 8909969,
-   "days_to_cover": 1.5,
-   "chg_pct": 12.03
+   "short": 9318514,
+   "days_to_cover": 1.69,
+   "chg_pct": 4.59
   },
   "ALB": {
-   "short": 12410997,
-   "days_to_cover": 4.86,
-   "chg_pct": 0.07
+   "short": 12686022,
+   "days_to_cover": 5.43,
+   "chg_pct": 2.22
   },
   "ALNY": {
-   "short": 5585660,
-   "days_to_cover": 1.65,
-   "chg_pct": 2.19
+   "short": 5739418,
+   "days_to_cover": 2.49,
+   "chg_pct": 2.75
   },
   "AMAT": {
-   "short": 16762244,
-   "days_to_cover": 1.83,
-   "chg_pct": 15.98
+   "short": 21932224,
+   "days_to_cover": 2.55,
+   "chg_pct": 30.84
   },
   "APTV": {
-   "short": 11519465,
-   "days_to_cover": 2.88,
-   "chg_pct": 3.9
+   "short": 11454132,
+   "days_to_cover": 3.01,
+   "chg_pct": -0.57
   },
   "ARM": {
-   "short": 16865282,
-   "days_to_cover": 2.58,
-   "chg_pct": 6.95
+   "short": 19308873,
+   "days_to_cover": 3.29,
+   "chg_pct": 14.49
   },
   "ASML": {
-   "short": 1528745,
-   "days_to_cover": 1,
-   "chg_pct": 33.72
+   "short": 2122507,
+   "days_to_cover": 1.14,
+   "chg_pct": 38.84
   },
   "AVGO": {
-   "short": 57820222,
-   "days_to_cover": 1.84,
-   "chg_pct": 11.31
+   "short": 60409816,
+   "days_to_cover": 1.9,
+   "chg_pct": 4.48
   },
   "CIEN": {
-   "short": 4616877,
-   "days_to_cover": 1.28,
-   "chg_pct": 18.22
-  },
-  "COGT": {
-   "short": 17432474,
-   "days_to_cover": 8,
-   "chg_pct": 0.09
+   "short": 4605056,
+   "days_to_cover": 1.61,
+   "chg_pct": -0.26
   },
   "COIN": {
-   "short": 24531708,
-   "days_to_cover": 2.98,
-   "chg_pct": 7.43
+   "short": 27980900,
+   "days_to_cover": 3,
+   "chg_pct": 14.06
   },
   "CRWV": {
-   "short": 87470233,
-   "days_to_cover": 1.15,
-   "chg_pct": 17.87
+   "short": 97564087,
+   "days_to_cover": 1.49,
+   "chg_pct": 11.54
   },
   "CTVA": {
-   "short": 44998532,
-   "days_to_cover": 1.74,
-   "chg_pct": -11.73
+   "short": 54622996,
+   "days_to_cover": 2.02,
+   "chg_pct": 21.39
   },
   "FICO": {
-   "short": 2395603,
-   "days_to_cover": 3.24,
-   "chg_pct": -5.37
+   "short": 2478117,
+   "days_to_cover": 4.85,
+   "chg_pct": 3.44
   },
   "FIS": {
-   "short": 21306029,
-   "days_to_cover": 1.51,
-   "chg_pct": 1.3
+   "short": 24136105,
+   "days_to_cover": 3.01,
+   "chg_pct": 13.28
   },
   "FLEX": {
-   "short": 10879631,
-   "days_to_cover": 1.87,
-   "chg_pct": 13.78
+   "short": 11481968,
+   "days_to_cover": 2,
+   "chg_pct": 5.54
   },
   "GLW": {
-   "short": 20492283,
-   "days_to_cover": 1.9,
-   "chg_pct": 23.79
+   "short": 19440554,
+   "days_to_cover": 2.04,
+   "chg_pct": -5.13
   },
   "INTC": {
-   "short": 169995067,
-   "days_to_cover": 1.09,
-   "chg_pct": 11.21
+   "short": 179277408,
+   "days_to_cover": 1.44,
+   "chg_pct": 5.46
   },
   "INTU": {
-   "short": 8356364,
-   "days_to_cover": 3.07,
-   "chg_pct": -5.81
+   "short": 7955487,
+   "days_to_cover": 2.01,
+   "chg_pct": -4.8
   },
   "LRCX": {
-   "short": 29390451,
-   "days_to_cover": 2.08,
-   "chg_pct": 6.87
-  },
-  "MBX": {
-   "short": 4019183,
-   "days_to_cover": 7.47,
-   "chg_pct": -6.21
+   "short": 32195567,
+   "days_to_cover": 2.24,
+   "chg_pct": 9.54
   },
   "MSTR": {
-   "short": 27408676,
-   "days_to_cover": 1.69,
-   "chg_pct": 2.2
+   "short": 30383777,
+   "days_to_cover": 1.12,
+   "chg_pct": 10.85
   },
   "NBIS": {
-   "short": 54721089,
-   "days_to_cover": 1.72,
-   "chg_pct": 7.43
+   "short": 55640420,
+   "days_to_cover": 1.67,
+   "chg_pct": 1.68
   },
   "NVDA": {
-   "short": 305326286,
+   "short": 333748482,
    "days_to_cover": 1,
-   "chg_pct": 9.21
+   "chg_pct": 9.31
   },
   "ORCL": {
-   "short": 52367533,
-   "days_to_cover": 1.06,
-   "chg_pct": 12.85
+   "short": 51259257,
+   "days_to_cover": 1.78,
+   "chg_pct": -2.12
   },
   "RDDT": {
-   "short": 21512798,
-   "days_to_cover": 3.16,
-   "chg_pct": -2.82
+   "short": 22564374,
+   "days_to_cover": 5.02,
+   "chg_pct": 4.89
   },
   "RKLB": {
-   "short": 45460649,
-   "days_to_cover": 2.09,
-   "chg_pct": -2.05
+   "short": 48753521,
+   "days_to_cover": 3.09,
+   "chg_pct": 7.24
   },
   "SNDK": {
-   "short": 5326599,
+   "short": 58099017,
    "days_to_cover": 1,
-   "chg_pct": 8.46
+   "chg_pct": 990.73
   },
   "TSM": {
-   "short": 33382777,
-   "days_to_cover": 1.96,
-   "chg_pct": 3.67
+   "short": 32411038,
+   "days_to_cover": 1.54,
+   "chg_pct": -2.91
   },
   "WDC": {
-   "short": 18272084,
-   "days_to_cover": 2.25,
-   "chg_pct": -5.69
+   "short": 12105870,
+   "days_to_cover": 1.56,
+   "chg_pct": -33.75
   }
  }
 }

@@ -1,52 +1,6 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "source": "yahoo-screener",
- "promoted": [
-  {
-   "symbol": "AGXI",
-   "key": "AGXI",
-   "name": "Ace Green Holdings, Inc. Common Stock",
-   "cls": "equity",
-   "pct_day": -42.31,
-   "mcap": 9703456768,
-   "dd52w": -42.31,
-   "ret10": 689.47,
-   "vol_ratio": 3.98,
-   "days_from_peak": 1,
-   "px": 75.0,
-   "asof": "2026-12-08",
-   "bars": 251
-  },
-  {
-   "symbol": "COGT",
-   "key": "COGT",
-   "name": "Cogent Biosciences, Inc.",
-   "cls": "equity",
-   "pct_day": -31.89,
-   "mcap": 9703456768,
-   "dd52w": -38.84,
-   "ret10": -6.79,
-   "vol_ratio": 7.05,
-   "days_from_peak": 88,
-   "px": 26.200000762939453,
-   "asof": "2026-12-08",
-   "bars": 251
-  },
-  {
-   "symbol": "MBX",
-   "key": "MBX",
-   "name": "MBX Biosciences, Inc.",
-   "cls": "equity",
-   "pct_day": -15.64,
-   "mcap": 9703456768,
-   "dd52w": -30.71,
-   "ret10": -10.24,
-   "vol_ratio": 1.26,
-   "days_from_peak": 88,
-   "px": 48.9900016784668,
-   "asof": "2026-12-08",
-   "bars": 251
-  }
- ],
+ "promoted": [],
  "degraded_reason": null
 }

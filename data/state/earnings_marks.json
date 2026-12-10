@@ -1,25 +1,18 @@
 {
- "asof": "2026-12-09T14:55:04+07:00",
+ "asof": "2026-12-10T08:45:41+07:00",
  "source": "yahoo-calendar",
  "caliber": "未来 5 个交易日窗（远期日历大票缺席是实测事实，不做远期）",
  "days": [
-  "2026-12-09",
   "2026-12-10",
   "2026-12-11",
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ],
  "days_failed": [],
  "truncated_days": [],
- "watchlist_n": 31,
+ "watchlist_n": 28,
  "marks": [
-  {
-   "ticker": "AVGO",
-   "date": "2026-12-09",
-   "when": "AMC",
-   "eps_est": 3.83,
-   "date_confirmed": true
-  },
   {
    "ticker": "CIEN",
    "date": "2026-12-10",

@@ -7525,7 +7525,14 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "fae099e53fd712ba",
   "realized": {
-   "fwd5_pct": -2.95
+   "fwd5_pct": -2.95,
+   "fwd20_pct": -3.5,
+   "mae20_pct": -8.49,
+   "atier": {
+    "pnl_pct": -1.39,
+    "exit": "X-STOP@4日",
+    "exit_bar": 4
+   }
   },
   "settled": false
  },
@@ -7589,7 +7596,14 @@
   "features_sha": "543a007b8cceba21",
   "realized": {
    "ledger_ref": "HE=F@2026-11-10",
-   "fwd5_pct": 4.48
+   "fwd5_pct": 4.48,
+   "fwd20_pct": 7.57,
+   "mae20_pct": -10.71,
+   "atier": {
+    "pnl_pct": -1.16,
+    "exit": "X-STOP@2日",
+    "exit_bar": 2
+   }
   },
   "settled": false,
   "stier": {
@@ -7692,7 +7706,14 @@
   "features_sha": "495f57df63d59612",
   "realized": {
    "ledger_ref": "OJ=F@2026-11-10",
-   "fwd5_pct": -8.86
+   "fwd5_pct": -8.86,
+   "fwd20_pct": -9.13,
+   "mae20_pct": -18.5,
+   "atier": {
+    "pnl_pct": -3.95,
+    "exit": "X-STOP@2日",
+    "exit_bar": 2
+   }
   },
   "settled": false,
   "stier": {
