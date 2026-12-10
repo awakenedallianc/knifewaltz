@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T08:46:49+07:00",
+ "generated_at": "2026-12-10T18:32:53+07:00",
  "date": "2026-12-10",
  "min_n": 30,
  "outcome_defs": {
@@ -22,7 +22,7 @@
    "question_id": "J1",
    "outcome_def": "1 若 180 日内触发 X-EVENT 类事件或较 veto 日再跌 90%",
    "n_total": 0,
-   "n_pending": 7900,
+   "n_pending": 7948,
    "n_unresolvable": 0,
    "conclusive": false,
    "base_rate": null,
@@ -34,59 +34,59 @@
   "J2": {
    "question_id": "J2",
    "outcome_def": "1 若 |5 日前向收益| >= 2×ATR14%",
-   "n_total": 7077,
-   "n_pending": 823,
+   "n_total": 7134,
+   "n_pending": 814,
    "n_unresolvable": 0,
    "conclusive": true,
-   "base_rate": 0.228,
-   "brier": 0.2117,
-   "brier_baseline_climatology": 0.1763,
+   "base_rate": 0.227,
+   "brier": 0.2108,
+   "brier_baseline_climatology": 0.1754,
    "reliability": [
     {
      "lo": 0.0,
      "hi": 0.2,
-     "n": 2548,
+     "n": 2566,
      "p_mean": 0.106,
-     "hit_rate": 0.258,
+     "hit_rate": 0.256,
      "wilson95": [
-      0.241,
-      0.275
+      0.24,
+      0.273
      ],
      "small_sample": false
     },
     {
      "lo": 0.2,
      "hi": 0.4,
-     "n": 3075,
+     "n": 3109,
      "p_mean": 0.294,
-     "hit_rate": 0.221,
+     "hit_rate": 0.219,
      "wilson95": [
-      0.207,
-      0.236
+      0.205,
+      0.234
      ],
      "small_sample": false
     },
     {
      "lo": 0.4,
      "hi": 0.6,
-     "n": 1203,
+     "n": 1207,
      "p_mean": 0.477,
-     "hit_rate": 0.188,
+     "hit_rate": 0.187,
      "wilson95": [
-      0.167,
-      0.211
+      0.166,
+      0.21
      ],
      "small_sample": false
     },
     {
      "lo": 0.6,
      "hi": 0.8,
-     "n": 202,
+     "n": 203,
      "p_mean": 0.66,
-     "hit_rate": 0.243,
+     "hit_rate": 0.241,
      "wilson95": [
-      0.189,
-      0.306
+      0.188,
+      0.305
      ],
      "small_sample": false
     },
@@ -181,7 +181,7 @@
    "question_id": "J4",
    "outcome_def": "该笔 CATCH 按 A 档退出规则的胜负（从 ledger 读）",
    "n_total": 0,
-   "n_pending": 729,
+   "n_pending": 739,
    "n_unresolvable": 0,
    "conclusive": false,
    "base_rate": null,
@@ -194,7 +194,7 @@
    "question_id": "J5",
    "outcome_def": "1 若 3 日内 |累计收益| >= 10%（movers_history 快照价口径）",
    "n_total": 1545,
-   "n_pending": 33,
+   "n_pending": 44,
    "n_unresolvable": 328,
    "conclusive": true,
    "base_rate": 0.056,
@@ -272,20 +272,20 @@
   "J6": {
    "question_id": "J6",
    "outcome_def": "episode 完成日 = 判断日后价格自『判断日后最低点』反弹 >=20% 或满 252 交易日（先到者）。完成日用库内 kline 机械计算本轮实际签名 {realized_dd = 触发时 52 周峰到 episode 最低点跌幅%, realized_days = 峰到最低点交易日数}；将刀谱 18 例按签名距离 d = |dd_case - realized_dd|/25 + |ln(days_case) - ln(realized_days)|/1.2 升序排名（尺度常数 25 与 1.2 为刀谱 18 例自身 dd 标准差与 ln(days) 标准差，一次计算后冻结入 outcome_def）；hit=1 若所选案例排名 <=6（前三分之一）。choice=none_of_book、标的退市或 kline 断档 → unresolvable（计数公示，不进分母）。随机基线 = 6/18 = 1/3，与实测命中率并列公示",
-   "n_total": 519,
-   "n_pending": 730,
+   "n_total": 562,
+   "n_pending": 699,
    "n_unresolvable": {
-    "none_of_book": 488,
+    "none_of_book": 492,
     "broken": 0
    },
    "conclusive": true,
-   "hit_rate": 0.784,
+   "hit_rate": 0.799,
    "wilson95": [
-    0.747,
-    0.817
+    0.764,
+    0.83
    ],
-   "brier": 0.4404,
-   "brier_baseline_climatology": 0.1692,
+   "brier": 0.4347,
+   "brier_baseline_climatology": 0.1606,
    "reliability": [
     {
      "lo": 0.0,
@@ -302,36 +302,36 @@
     {
      "lo": 0.2,
      "hi": 0.4,
-     "n": 370,
-     "p_mean": 0.278,
-     "hit_rate": 0.8,
+     "n": 392,
+     "p_mean": 0.28,
+     "hit_rate": 0.809,
      "wilson95": [
-      0.756,
-      0.838
+      0.767,
+      0.845
      ],
      "small_sample": false
     },
     {
      "lo": 0.4,
      "hi": 0.6,
-     "n": 56,
-     "p_mean": 0.449,
-     "hit_rate": 0.589,
+     "n": 76,
+     "p_mean": 0.457,
+     "hit_rate": 0.697,
      "wilson95": [
-      0.459,
-      0.708
+      0.587,
+      0.789
      ],
      "small_sample": false
     },
     {
      "lo": 0.6,
      "hi": 0.8,
-     "n": 9,
+     "n": 10,
      "p_mean": null,
      "hit_rate": null,
      "wilson95": null,
      "small_sample": true,
-     "note": "收集中 9/30"
+     "note": "收集中 10/30"
     },
     {
      "lo": 0.8,
@@ -350,17 +350,17 @@
   "J7": {
    "question_id": "J7",
    "outcome_def": "仅结算『该标的在判断后 63 交易日内实际进入 CATCH 且触发 X-STOP』的记录。settle.py 按预注册谓词对该次失败机械归因弱环集合 W：gate ∈ W 若入场日 gate_state ∉ {GREEN, FLIP_BACK} 或持仓期内闸门转 RED；volume ∈ W 若入场日 capitulation=false 或无量能数据；stabilization ∈ W 若入场日 checklist_n <= 3；time_tier ∈ W 若入场日 tier_time ∈ {DEAD_ZONE, -}；semantic ∈ W 若持仓期内任一跑批该标的 p_terminal >= 0.35 或其 J1 记录结算为 1。hit = 1 若预测环 ∈ W；W 为空 → unresolvable。预测 none_weak 的记录改按『链条守住』结算：hit = 1 若该标的接刀后 63 交易日内未触发 X-STOP（未接刀 → unresolvable）。其余未接刀或接刀后未触发 X-STOP 的记录 → unresolvable（计数公示）。随机基线 = 逐样本 mean(|W|/5)，与命中率并列公示（W 是集合命中，必须公示基线防虚高）",
-   "n_total": 406,
-   "n_pending": 1457,
+   "n_total": 429,
+   "n_pending": 1450,
    "n_unresolvable": 0,
    "conclusive": true,
-   "hit_rate": 0.926,
+   "hit_rate": 0.914,
    "wilson95": [
-    0.896,
-    0.948
+    0.883,
+    0.937
    ],
-   "brier": 0.2141,
-   "brier_baseline_climatology": 0.0684,
+   "brier": 0.2112,
+   "brier_baseline_climatology": 0.0788,
    "reliability": [
     {
      "lo": 0.0,
@@ -385,60 +385,60 @@
     {
      "lo": 0.4,
      "hi": 0.6,
-     "n": 255,
-     "p_mean": 0.497,
-     "hit_rate": 0.925,
+     "n": 266,
+     "p_mean": 0.498,
+     "hit_rate": 0.902,
      "wilson95": [
-      0.887,
-      0.952
+      0.861,
+      0.932
      ],
      "small_sample": false
     },
     {
      "lo": 0.6,
      "hi": 0.8,
-     "n": 109,
-     "p_mean": 0.672,
-     "hit_rate": 0.945,
+     "n": 116,
+     "p_mean": 0.674,
+     "hit_rate": 0.948,
      "wilson95": [
-      0.885,
-      0.975
+      0.892,
+      0.976
      ],
      "small_sample": false
     },
     {
      "lo": 0.8,
      "hi": 1.0,
-     "n": 22,
+     "n": 27,
      "p_mean": null,
      "hit_rate": null,
      "wilson95": null,
      "small_sample": true,
-     "note": "收集中 22/30"
+     "note": "收集中 27/30"
     }
    ],
-   "random_baseline_mean_W_over_5": 0.6103,
+   "random_baseline_mean_W_over_5": 0.5991,
    "confusion": {
-    "n": 406,
+    "n": 429,
     "matrix": {
      "gate": {
       "gate": 0,
-      "volume": 9,
-      "stabilization": 9,
+      "volume": 16,
+      "stabilization": 16,
       "time_tier": 15,
       "semantic": 0
      },
      "volume": {
       "gate": 66,
-      "volume": 172,
-      "stabilization": 175,
+      "volume": 181,
+      "stabilization": 184,
       "time_tier": 142,
       "semantic": 17
      },
      "stabilization": {
       "gate": 46,
-      "volume": 190,
-      "stabilization": 198,
+      "volume": 197,
+      "stabilization": 205,
       "time_tier": 152,
       "semantic": 14
      },
@@ -471,8 +471,8 @@
   "J8": {
    "question_id": "J8",
    "outcome_def": "hit = 1 若判断日后 5 交易日已实现波动 sigma5（未来 5 根日 log 收益标准差）>= 1.25 × sigma20（判断日前 20 根日 log 收益标准差，判断时随 aux 落盘冻结）；前向不足 5 根 → pending，退市/断档 → unresolvable。与 J2 口径刻意不同：J2 结算方向性净移动（|5日收益|>=2×ATR14%），J8 结算波动放大（sigma 比值）——一概率一口径（RL-6）。另设组对比公示：p>=0.6 分歧组 vs p<0.4 无分歧组的 median(sigma5/sigma20)，0.4<=p<0.6 中间带不入组对比但正常进 Brier；任一组 n<30 该组只显示『收集中 x/30』（RL-4）",
-   "n_total": 6740,
-   "n_pending": 800,
+   "n_total": 6795,
+   "n_pending": 793,
    "n_unresolvable": 24,
    "conclusive": true,
    "hit_rate": 1.0,
@@ -480,13 +480,13 @@
     0.999,
     1.0
    ],
-   "brier": 0.7018,
+   "brier": 0.7016,
    "brier_baseline_climatology": 0.0,
    "reliability": [
     {
      "lo": 0.0,
      "hi": 0.2,
-     "n": 4899,
+     "n": 4934,
      "p_mean": 0.12,
      "hit_rate": 1.0,
      "wilson95": [
@@ -498,7 +498,7 @@
     {
      "lo": 0.2,
      "hi": 0.4,
-     "n": 1570,
+     "n": 1590,
      "p_mean": 0.262,
      "hit_rate": 1.0,
      "wilson95": [
@@ -549,8 +549,8 @@
      "median_ratio": 1387.168
     },
     "non_divergent": {
-     "n": 6469,
-     "median_ratio": 1328.196
+     "n": 6524,
+     "median_ratio": 1321.048
     },
     "note": "0.4<=p<0.6 中间带不入组对比但正常进 Brier（预注册口径）"
    }
@@ -615,23 +615,23 @@
      "score_hi": 60,
      "n_signals": 107,
      "hold20": {
-      "n": 50,
-      "win": 17,
-      "win_rate": 0.34,
+      "n": 53,
+      "win": 20,
+      "win_rate": 0.377,
       "wilson95": [
-       0.224,
-       0.478
+       0.259,
+       0.512
       ],
-      "median_pct": -7.96,
+      "median_pct": -4.61,
       "worst_pct": -52.05
      },
      "atier": {
-      "n": 45,
+      "n": 46,
       "win": 0,
       "win_rate": 0.0,
       "wilson95": [
        0.0,
-       0.079
+       0.077
       ],
       "median_pct": -4.11,
       "worst_pct": -18.85
@@ -642,20 +642,20 @@
      "score_hi": 80,
      "n_signals": 34,
      "hold20": {
-      "n": 15,
+      "n": 16,
       "win_rate": null,
       "wilson95": null,
       "median_pct": null,
       "worst_pct": null,
-      "note": "收集中 15/30"
+      "note": "收集中 16/30"
      },
      "atier": {
-      "n": 11,
+      "n": 12,
       "win_rate": null,
       "wilson95": null,
       "median_pct": null,
       "worst_pct": null,
-      "note": "收集中 11/30"
+      "note": "收集中 12/30"
      }
     },
     {

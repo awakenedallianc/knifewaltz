@@ -2,7 +2,7 @@
  "settlement": "2026-11-30",
  "staleness_note": "双月·滞后约9工作日",
  "source": "finra",
- "fetched_at": "2026-12-10T08:45:42+07:00",
+ "fetched_at": "2026-12-10T18:32:17+07:00",
  "rows": {
   "ALAB": {
    "short": 9318514,
@@ -18,11 +18,6 @@
    "short": 5739418,
    "days_to_cover": 2.49,
    "chg_pct": 2.75
-  },
-  "AMAT": {
-   "short": 21932224,
-   "days_to_cover": 2.55,
-   "chg_pct": 30.84
   },
   "APTV": {
    "short": 11454132,
@@ -43,6 +38,11 @@
    "short": 60409816,
    "days_to_cover": 1.9,
    "chg_pct": 4.48
+  },
+  "BSX": {
+   "short": 31172737,
+   "days_to_cover": 2.14,
+   "chg_pct": 0.42
   },
   "CIEN": {
    "short": 4605056,
