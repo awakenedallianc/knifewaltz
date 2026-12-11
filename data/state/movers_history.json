@@ -1,79 +1,5 @@
 {
  "days": {
-  "2026-11-11": [
-   {
-    "date": "2026-11-11",
-    "sym": "PEPEUSDT",
-    "last": 5.4167e-06,
-    "pct24": 5.529,
-    "quote_vol": 41834043.0,
-    "funding": null,
-    "source": "okx"
-   },
-   {
-    "date": "2026-11-11",
-    "sym": "BTCUSDT",
-    "last": 73646.3,
-    "pct24": -1.628,
-    "quote_vol": 742116771.0,
-    "funding": 0.0001,
-    "source": "okx"
-   },
-   {
-    "date": "2026-11-11",
-    "sym": "DOGEUSDT",
-    "last": 0.06834,
-    "pct24": -2.106,
-    "quote_vol": 23852279.0,
-    "funding": 1.85488354109e-05,
-    "source": "okx"
-   },
-   {
-    "date": "2026-11-11",
-    "sym": "ETHUSDT",
-    "last": 2058.72,
-    "pct24": -3.031,
-    "quote_vol": 379370862.0,
-    "funding": -2.32954513607e-05,
-    "source": "okx"
-   },
-   {
-    "date": "2026-11-11",
-    "sym": "HYPEUSDT",
-    "last": 71.874,
-    "pct24": -3.161,
-    "quote_vol": 64706819.0,
-    "funding": 0.0001,
-    "source": "okx"
-   },
-   {
-    "date": "2026-11-11",
-    "sym": "SOLUSDT",
-    "last": 83.24,
-    "pct24": -3.411,
-    "quote_vol": 93263254.0,
-    "funding": 1.03082311207e-05,
-    "source": "okx"
-   },
-   {
-    "date": "2026-11-11",
-    "sym": "XRPUSDT",
-    "last": 1.0567,
-    "pct24": -3.445,
-    "quote_vol": 78828906.0,
-    "funding": 7.13429458649e-05,
-    "source": "okx"
-   },
-   {
-    "date": "2026-11-11",
-    "sym": "ZECUSDT",
-    "last": 1021.13,
-    "pct24": -11.918,
-    "quote_vol": 89475130.0,
-    "funding": 0.0001,
-    "source": "okx"
-   }
-  ],
   "2026-11-12": [
    {
     "date": "2026-11-12",
@@ -2597,7 +2523,72 @@
     "funding": 0.0001,
     "source": "okx"
    }
+  ],
+  "2026-12-11": [
+   {
+    "date": "2026-12-11",
+    "sym": "ETHUSDT",
+    "last": 1454.61,
+    "pct24": -2.013,
+    "quote_vol": 145800240.0,
+    "funding": 2.4722552427e-06,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-11",
+    "sym": "XRPUSDT",
+    "last": 0.7839,
+    "pct24": -3.981,
+    "quote_vol": 20996595.0,
+    "funding": null,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-11",
+    "sym": "BTCUSDT",
+    "last": 46800.5,
+    "pct24": -4.413,
+    "quote_vol": 596384510.0,
+    "funding": 6.62739415692e-05,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-11",
+    "sym": "SOLUSDT",
+    "last": 57.98,
+    "pct24": -5.168,
+    "quote_vol": 50717717.0,
+    "funding": 4.78898027272e-05,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-11",
+    "sym": "HYPEUSDT",
+    "last": 59.527,
+    "pct24": -5.87,
+    "quote_vol": 27474753.0,
+    "funding": -1.56565175253e-05,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-11",
+    "sym": "ZECUSDT",
+    "last": 744.11,
+    "pct24": -6.94,
+    "quote_vol": 41955877.0,
+    "funding": -0.0001698193772374,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-11",
+    "sym": "STRNUSDT",
+    "last": 0.08998,
+    "pct24": -28.858,
+    "quote_vol": 85069194.0,
+    "funding": -0.0034481230720231,
+    "source": "okx"
+   }
   ]
  },
- "updated": "2026-12-10T18:32:33+07:00"
+ "updated": "2026-12-11T11:45:10+07:00"
 }

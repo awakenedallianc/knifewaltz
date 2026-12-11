@@ -8258,7 +8258,14 @@
   "features_sha": "7a78baa3a4365876",
   "realized": {
    "ledger_ref": "INTC@2026-11-11",
-   "fwd5_pct": -13.02
+   "fwd5_pct": -13.02,
+   "fwd20_pct": -14.75,
+   "mae20_pct": -21.34,
+   "atier": {
+    "pnl_pct": -4.54,
+    "exit": "X-STOP@2日",
+    "exit_bar": 2
+   }
   },
   "settled": false,
   "stier": {
@@ -8366,7 +8373,14 @@
   "features_sha": "71bf6ec8b52c7396",
   "realized": {
    "ledger_ref": "MRVL@2026-11-11",
-   "fwd5_pct": -14.9
+   "fwd5_pct": -14.9,
+   "fwd20_pct": -14.0,
+   "mae20_pct": -30.21,
+   "atier": {
+    "pnl_pct": -7.13,
+    "exit": "X-STOP@2日",
+    "exit_bar": 2
+   }
   },
   "settled": false,
   "stier": {
@@ -18384,7 +18398,8 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "45800f9749a15413",
   "realized": {
-   "ledger_ref": "QFIN@2026-12-03"
+   "ledger_ref": "QFIN@2026-12-03",
+   "fwd5_pct": 5.8
   },
   "settled": false,
   "stier": {
@@ -18599,7 +18614,8 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "2eb2898c6319b6c0",
   "realized": {
-   "ledger_ref": "SLV@2026-12-03"
+   "ledger_ref": "SLV@2026-12-03",
+   "fwd5_pct": -5.44
   },
   "settled": false,
   "stier": {
@@ -18706,7 +18722,8 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "03b5f117f2cbb51a",
   "realized": {
-   "ledger_ref": "VNET@2026-12-03"
+   "ledger_ref": "VNET@2026-12-03",
+   "fwd5_pct": -15.22
   },
   "settled": false,
   "stier": {
@@ -18799,7 +18816,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "575a118701976919",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": -2.22
+  },
   "settled": false
  },
  {
@@ -18891,7 +18910,8 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "80d62d4ab4daad83",
   "realized": {
-   "ledger_ref": "0241.HK@2026-12-04"
+   "ledger_ref": "0241.HK@2026-12-04",
+   "fwd5_pct": 2.63
   },
   "settled": false,
   "stier": {
@@ -19758,6 +19778,72 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "7f74beba2e81e417",
+  "realized": {},
+  "settled": false
+ },
+ {
+  "id": "S-FALL:FIS:2026-12-11",
+  "kind": "S-FALL",
+  "symbol": "FIS",
+  "date": "2026-12-11",
+  "trigger_px": 23.31999969482422,
+  "stop_price": 23.31,
+  "features": {
+   "dd52w": -65.47,
+   "dd250": -65.47,
+   "ret10": -15.63,
+   "rsi14": 34.2,
+   "vol_ratio": 1.7,
+   "close_pos": 0.01,
+   "falling": true,
+   "capitulation": false,
+   "hammer": false,
+   "checklist": {
+    "reversal_day": false,
+    "no_new_low_3d": false,
+    "vol_compress": false,
+    "gate_ok": false,
+    "rsi_divergence": false
+   },
+   "checklist_n": 0,
+   "tier_time": "B",
+   "days_from_peak": 537,
+   "stop_price": 23.31,
+   "last_date": "2026-12-10",
+   "cls": "equity_single",
+   "tier": "T2",
+   "state": "KNIFE_FALLING",
+   "score_parts": {
+    "fall_40": 28.6,
+    "capitulation_20": 0.0,
+    "checklist_20": 0.0,
+    "gate_20": 0.0
+   }
+  },
+  "score": 29,
+  "market": {
+   "blade_index": 42,
+   "gate_state": "RED",
+   "vix": 26.229999542236328,
+   "vix_ratio": 1.0154858544216705
+  },
+  "jev": {
+   "family": "B_fundamental_repricing",
+   "p_terminal": 0.0,
+   "conf": 0.93,
+   "veto": false,
+   "warn": false,
+   "news_heat": 0.447,
+   "catch_prior": null,
+   "outcome_defs": {
+    "p_terminal": "180 日内 X-EVENT 或较 veto 日再跌 90%",
+    "heat": "|5 日前向收益|>=2×ATR14%",
+    "catch_prior": "该笔 CATCH 按 A 档退出规则胜负"
+   }
+  },
+  "params_version": "v1.2-preregistered",
+  "engine_sha": "69e75ef468979668",
+  "features_sha": "bee6d6033f2cee95",
   "realized": {},
   "settled": false
  }
