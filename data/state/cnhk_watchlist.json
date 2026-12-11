@@ -12,8 +12,8 @@
    "key": "1378_HK",
    "name": "China Hongqiao Group Ltd",
    "pool": "CN_HK",
-   "dd250": -58.8,
-   "px": 16.579999923706055,
+   "dd250": -58.2,
+   "px": 16.809999465942383,
    "asof": "2026-12-11"
   },
   {
@@ -26,21 +26,21 @@
    "asof": "2026-12-10"
   },
   {
-   "symbol": "0968.HK",
-   "key": "0968_HK",
-   "name": "Xinyi Solar Holdings Ltd",
-   "pool": "CN_HK",
-   "dd250": -55.1,
-   "px": 1.659999966621399,
-   "asof": "2026-12-11"
-  },
-  {
    "symbol": "0992.HK",
    "key": "0992_HK",
    "name": "Lenovo Group Ltd",
    "pool": "CN_HK",
-   "dd250": -54.6,
-   "px": 17.06999969482422,
+   "dd250": -55.1,
+   "px": 16.8700008392334,
+   "asof": "2026-12-11"
+  },
+  {
+   "symbol": "0968.HK",
+   "key": "0968_HK",
+   "name": "Xinyi Solar Holdings Ltd",
+   "pool": "CN_HK",
+   "dd250": -54.7,
+   "px": 1.6749999523162842,
    "asof": "2026-12-11"
   },
   {
@@ -51,15 +51,6 @@
    "dd250": -53.1,
    "px": 88.12999725341797,
    "asof": "2026-12-10"
-  },
-  {
-   "symbol": "0285.HK",
-   "key": "0285_HK",
-   "name": "BYD Electronic International Co Ltd",
-   "pool": "CN_HK",
-   "dd250": -52.2,
-   "px": 17.260000228881836,
-   "asof": "2026-12-11"
   },
   {
    "symbol": "BABA",
@@ -76,7 +67,16 @@
    "name": "Sands China Ltd",
    "pool": "CN_HK",
    "dd250": -51.9,
-   "px": 10.140000343322754,
+   "px": 10.130000114440918,
+   "asof": "2026-12-11"
+  },
+  {
+   "symbol": "0285.HK",
+   "key": "0285_HK",
+   "name": "BYD Electronic International Co Ltd",
+   "pool": "CN_HK",
+   "dd250": -51.6,
+   "px": 17.459999084472656,
    "asof": "2026-12-11"
   },
   {
@@ -84,17 +84,8 @@
    "key": "9988_HK",
    "name": "Alibaba Group Holding Ltd",
    "pool": "CN_HK",
-   "dd250": -51.9,
-   "px": 83.5,
-   "asof": "2026-12-11"
-  },
-  {
-   "symbol": "9992.HK",
-   "key": "9992_HK",
-   "name": "Pop Mart International Group Ltd",
-   "pool": "CN_HK",
-   "dd250": -51.2,
-   "px": 131.60000610351562,
+   "dd250": -51.4,
+   "px": 84.4000015258789,
    "asof": "2026-12-11"
   },
   {
@@ -102,8 +93,17 @@
    "key": "1211_HK",
    "name": "BYD Co Ltd",
    "pool": "CN_HK",
-   "dd250": -50.6,
-   "px": 55.95000076293945,
+   "dd250": -50.4,
+   "px": 56.150001525878906,
+   "asof": "2026-12-11"
+  },
+  {
+   "symbol": "9992.HK",
+   "key": "9992_HK",
+   "name": "Pop Mart International Group Ltd",
+   "pool": "CN_HK",
+   "dd250": -50.1,
+   "px": 134.5,
    "asof": "2026-12-11"
   }
  ]

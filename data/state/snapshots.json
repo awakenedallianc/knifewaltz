@@ -19325,7 +19325,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "73c795fb0c3abd33",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": 1.01
+  },
   "settled": false
  },
  {
@@ -19391,7 +19393,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "a1dba0db0304aafb",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": 1.76
+  },
   "settled": false
  },
  {
@@ -19778,6 +19782,36 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "7f74beba2e81e417",
+  "realized": {},
+  "settled": false
+ },
+ {
+  "id": "G-FLIP-BACK:_GSPC:2026-12-11",
+  "kind": "G-FLIP-BACK",
+  "symbol": "_GSPC",
+  "date": "2026-12-11",
+  "trigger_px": 7046.56982421875,
+  "stop_price": 7038.6699,
+  "features": {
+   "gate_id": "G-FLIP-BACK",
+   "value": 0.9698025284959585,
+   "threshold": 1.0,
+   "blade_index": 40,
+   "gate_state": "FLIP_BACK",
+   "vix": 25.049999237060547,
+   "vix_ratio": 0.9698025284959585
+  },
+  "score": null,
+  "market": {
+   "blade_index": 40,
+   "gate_state": "FLIP_BACK",
+   "vix": 25.049999237060547,
+   "vix_ratio": 0.9698025284959585
+  },
+  "jev": null,
+  "params_version": "v1.2-preregistered",
+  "engine_sha": "69e75ef468979668",
+  "features_sha": "a6a1d87a49f1c5b2",
   "realized": {},
   "settled": false
  },

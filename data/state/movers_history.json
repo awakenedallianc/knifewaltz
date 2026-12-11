@@ -2528,67 +2528,67 @@
    {
     "date": "2026-12-11",
     "sym": "ETHUSDT",
-    "last": 1454.61,
-    "pct24": -2.013,
-    "quote_vol": 145800240.0,
-    "funding": 2.4722552427e-06,
-    "source": "okx"
-   },
-   {
-    "date": "2026-12-11",
-    "sym": "XRPUSDT",
-    "last": 0.7839,
-    "pct24": -3.981,
-    "quote_vol": 20996595.0,
-    "funding": null,
+    "last": 1457.3,
+    "pct24": -0.994,
+    "quote_vol": 134121295.0,
+    "funding": 2.0541048764e-06,
     "source": "okx"
    },
    {
     "date": "2026-12-11",
     "sym": "BTCUSDT",
-    "last": 46800.5,
-    "pct24": -4.413,
-    "quote_vol": 596384510.0,
-    "funding": 6.62739415692e-05,
+    "last": 46900.1,
+    "pct24": -2.732,
+    "quote_vol": 519216228.0,
+    "funding": -3.69613631174e-05,
     "source": "okx"
    },
    {
     "date": "2026-12-11",
     "sym": "SOLUSDT",
-    "last": 57.98,
-    "pct24": -5.168,
-    "quote_vol": 50717717.0,
-    "funding": 4.78898027272e-05,
+    "last": 57.5,
+    "pct24": -3.878,
+    "quote_vol": 48712666.0,
+    "funding": 1.38877253459e-05,
     "source": "okx"
    },
    {
     "date": "2026-12-11",
     "sym": "HYPEUSDT",
-    "last": 59.527,
-    "pct24": -5.87,
-    "quote_vol": 27474753.0,
-    "funding": -1.56565175253e-05,
+    "last": 59.184,
+    "pct24": -7.108,
+    "quote_vol": 26829814.0,
+    "funding": -1.85440236354e-05,
     "source": "okx"
    },
    {
     "date": "2026-12-11",
     "sym": "ZECUSDT",
-    "last": 744.11,
-    "pct24": -6.94,
-    "quote_vol": 41955877.0,
-    "funding": -0.0001698193772374,
+    "last": 722.26,
+    "pct24": -8.564,
+    "quote_vol": 37038203.0,
+    "funding": -7.80932700615e-05,
     "source": "okx"
    },
    {
     "date": "2026-12-11",
     "sym": "STRNUSDT",
-    "last": 0.08998,
-    "pct24": -28.858,
-    "quote_vol": 85069194.0,
-    "funding": -0.0034481230720231,
+    "last": 0.08563,
+    "pct24": -29.76,
+    "quote_vol": 69333830.0,
+    "funding": -0.0042871957925714,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-11",
+    "sym": "UMAUSDT",
+    "last": 0.2235,
+    "pct24": -22.071,
+    "quote_vol": 25135297.0,
+    "funding": -0.0011464528205996,
     "source": "okx"
    }
   ]
  },
- "updated": "2026-12-11T11:45:10+07:00"
+ "updated": "2026-12-11T19:17:35+07:00"
 }

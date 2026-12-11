@@ -5,21 +5,9 @@
   "probs": {
    "noise": 0.01,
    "liquidation_cascade": 0.0,
-   "event_driven": 0.1,
-   "systemic": 0.89,
-   "unclear": 0.0
-  },
-  "date": "2026-12-11"
- },
- "XRPUSDT": {
-  "family": "systemic",
-  "flavor": 0.98,
-  "probs": {
-   "noise": 0.02,
-   "liquidation_cascade": 0.0,
-   "event_driven": 0.0,
-   "systemic": 0.93,
-   "unclear": 0.05
+   "event_driven": 0.16,
+   "systemic": 0.82,
+   "unclear": 0.01
   },
   "date": "2026-12-11"
  },
@@ -28,58 +16,70 @@
   "flavor": 1.0,
   "probs": {
    "noise": 0.0,
-   "liquidation_cascade": 0.01,
-   "event_driven": 0.39,
-   "systemic": 0.6,
+   "liquidation_cascade": 0.02,
+   "event_driven": 0.46,
+   "systemic": 0.52,
    "unclear": 0.0
   },
   "date": "2026-12-11"
  },
  "SOLUSDT": {
   "family": "systemic",
-  "flavor": 0.98,
+  "flavor": 0.97,
   "probs": {
-   "noise": 0.02,
-   "liquidation_cascade": 0.0,
-   "event_driven": 0.1,
-   "systemic": 0.88,
-   "unclear": 0.0
+   "noise": 0.03,
+   "liquidation_cascade": 0.01,
+   "event_driven": 0.15,
+   "systemic": 0.8,
+   "unclear": 0.01
   },
   "date": "2026-12-11"
  },
  "HYPEUSDT": {
   "family": "systemic",
-  "flavor": 0.91,
+  "flavor": 0.73,
   "probs": {
-   "noise": 0.09,
-   "liquidation_cascade": 0.05,
+   "noise": 0.27,
+   "liquidation_cascade": 0.04,
    "event_driven": 0.0,
-   "systemic": 0.78,
-   "unclear": 0.08
+   "systemic": 0.51,
+   "unclear": 0.18
   },
   "date": "2026-12-11"
  },
  "ZECUSDT": {
   "family": "systemic",
-  "flavor": 0.95,
+  "flavor": 0.78,
   "probs": {
-   "noise": 0.05,
-   "liquidation_cascade": 0.14,
+   "noise": 0.22,
+   "liquidation_cascade": 0.13,
    "event_driven": 0.0,
-   "systemic": 0.78,
-   "unclear": 0.03
+   "systemic": 0.53,
+   "unclear": 0.12
   },
   "date": "2026-12-11"
  },
  "STRNUSDT": {
   "family": "liquidation_cascade",
-  "flavor": 0.87,
+  "flavor": 0.85,
   "probs": {
-   "noise": 0.13,
-   "liquidation_cascade": 0.7,
+   "noise": 0.15,
+   "liquidation_cascade": 0.72,
    "event_driven": 0.0,
-   "systemic": 0.12,
-   "unclear": 0.05
+   "systemic": 0.05,
+   "unclear": 0.08
+  },
+  "date": "2026-12-11"
+ },
+ "UMAUSDT": {
+  "family": "liquidation_cascade",
+  "flavor": 0.82,
+  "probs": {
+   "noise": 0.18,
+   "liquidation_cascade": 0.47,
+   "event_driven": 0.0,
+   "systemic": 0.21,
+   "unclear": 0.14
   },
   "date": "2026-12-11"
  }
