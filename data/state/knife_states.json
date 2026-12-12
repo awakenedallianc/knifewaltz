@@ -2378,8 +2378,8 @@
   "expires": "2026-12-18"
  },
  "NOAH": {
-  "state": "STABILIZING",
-  "since": "2026-12-04",
+  "state": "CATCH",
+  "since": "2026-12-12",
   "events": [
    {
     "d": "2026-11-26",
@@ -2404,8 +2404,17 @@
     "from": "KNIFE_FALLING",
     "to": "STABILIZING",
     "note": "checklist 1/5"
+   },
+   {
+    "d": "2026-12-12",
+    "from": "STABILIZING",
+    "to": "CATCH",
+    "note": "checklist 3/5"
    }
-  ]
+  ],
+  "catch_ref_price": 4.96999979019165,
+  "catch_day_low": 4.87,
+  "expires": "2026-12-28"
  },
  "RLX": {
   "state": "NORMAL",
@@ -2828,8 +2837,8 @@
   "cooldown_until": "2026-12-25"
  },
  "FIS": {
-  "state": "STABILIZING",
-  "since": "2026-12-11",
+  "state": "CATCH",
+  "since": "2026-12-12",
   "events": [
    {
     "d": "2026-11-05",
@@ -2878,11 +2887,17 @@
     "from": "KNIFE_FALLING",
     "to": "STABILIZING",
     "note": "checklist 1/5"
+   },
+   {
+    "d": "2026-12-12",
+    "from": "STABILIZING",
+    "to": "CATCH",
+    "note": "checklist 3/5"
    }
   ],
-  "catch_ref_price": 30.209999084472656,
-  "catch_day_low": 27.93,
-  "expires": "2026-11-28",
+  "catch_ref_price": 22.90999984741211,
+  "catch_day_low": 22.9,
+  "expires": "2026-12-28",
   "cooldown_until": "2026-12-04"
  },
  "CTVA": {
@@ -3830,5 +3845,10 @@
     "note": "checklist 2/5"
    }
   ]
+ },
+ "SMCI": {
+  "state": "NORMAL",
+  "since": "2026-12-12",
+  "events": []
  }
 }

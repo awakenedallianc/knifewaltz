@@ -1664,5 +1664,29 @@
   "tier_time": "-",
   "status": "open",
   "snapshot_ref": "S-CATCH:WB:2026-12-09"
+ },
+ {
+  "kind": "live",
+  "signal": "S-CATCH",
+  "symbol": "FIS",
+  "date": "2026-12-12",
+  "entry": 22.90999984741211,
+  "stop": 22.9,
+  "score": 63,
+  "tier_time": "B",
+  "status": "open",
+  "snapshot_ref": "S-CATCH:FIS:2026-12-12"
+ },
+ {
+  "kind": "live",
+  "signal": "S-CATCH",
+  "symbol": "NOAH",
+  "date": "2026-12-12",
+  "entry": 4.96999979019165,
+  "stop": 4.87,
+  "score": 52,
+  "tier_time": "-",
+  "status": "open",
+  "snapshot_ref": "S-CATCH:NOAH:2026-12-12"
  }
 ]
