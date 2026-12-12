@@ -1748,6 +1748,48 @@
     "src": "Stock Traders Daily",
     "age_h": 23.3
    }
+  ],
+  "ZW_F": [
+   {
+    "t": "Wheat Prices Fall in Ukraine, 12 Dec 2026: EUR 0.114/kg FOB - CMB News",
+    "src": "CMB News",
+    "age_h": 10.5
+   },
+   {
+    "t": "Wheat Falls on Friday as Ceasefire News Weighed on Futures - Barchart.com",
+    "src": "Barchart.com",
+    "age_h": 13.4
+   },
+   {
+    "t": "Coronado Global Resources Inc. Reports Departure of Interim Chief Operating Officer, Australia - Nasdaq",
+    "src": "Nasdaq",
+    "age_h": 14.3
+   },
+   {
+    "t": "Corn and wheat futures tumble as falling oil prices pressure grain markets - AgroLatam",
+    "src": "AgroLatam",
+    "age_h": 15.0
+   },
+   {
+    "t": "Illinois Grain Bids Dec. 11, 2026: Corn, Soybeans Fall; Wheat Futures Higher - News and Statistics - IndexBox",
+    "src": "IndexBox",
+    "age_h": 15.4
+   },
+   {
+    "t": "Wheat Futures Drop as World Supply Looks Steady -- Daily Grain Highlights - marketscreener.com",
+    "src": "marketscreener.com",
+    "age_h": 15.5
+   },
+   {
+    "t": "Closing Markets for Friday, December 11 - CKNX News Today",
+    "src": "CKNX News Today",
+    "age_h": 16.2
+   },
+   {
+    "t": "After the Bell | Falling crude oil prices weigh on grain complex - Pro Farmer",
+    "src": "Pro Farmer",
+    "age_h": 16.4
+   }
   ]
  },
  "feeds": {
@@ -2193,6 +2235,108 @@
     "t": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
     "src": "decrypt",
     "age_h": 15.9
+   }
+  ],
+  "macro": [
+   {
+    "t": "Hawkish Fed Slams Stocks This Week - Pension Pulse blog",
+    "src": "Pension Pulse blog",
+    "age_h": 0.5
+   },
+   {
+    "t": "Partygoers reject the doomscroll and embrace ’90s nostalgia. Hosts are fed up with screens, too - Fortune",
+    "src": "Fortune",
+    "age_h": 0.6
+   },
+   {
+    "t": "The Fed Is Buying Bonds Again. That Is Not QE 2.0. - Money Morning",
+    "src": "Money Morning",
+    "age_h": 0.8
+   },
+   {
+    "t": "Trump: “The Fed Is Killing the Market.” Eight of America’s Biggest Banks Are Now in a Bear Market. Time to Buy? - TIKR.com",
+    "src": "TIKR.com",
+    "age_h": 0.9
+   },
+   {
+    "t": "The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market - CryptoSlate",
+    "src": "CryptoSlate",
+    "age_h": 1.0
+   },
+   {
+    "t": "Arthur Hayes Altcoin Bets: Risk Doubles on $10B Fed Plan - Bitcoin Foundation",
+    "src": "Bitcoin Foundation",
+    "age_h": 1.1
+   },
+   {
+    "t": "Weekend Drive: Stellantis reverses Brampton sale; House passes Chinese car ban - Automotive News",
+    "src": "Automotive News",
+    "age_h": 1.5
+   },
+   {
+    "t": "Why Is Arthur Hayes Buying Altcoins Days After a Fed Rate Hike? - Yahoo Finance",
+    "src": "Yahoo Finance",
+    "age_h": 2.0
+   },
+   {
+    "t": "Why Is Arthur Hayes Buying Altcoins Days After a Fed Rate Hike? - BeInCrypto",
+    "src": "BeInCrypto",
+    "age_h": 2.1
+   },
+   {
+    "t": "How Far Are We from a Dovish Fed Pivot? - Robin J Brooks | Substack",
+    "src": "Robin J Brooks | Substack",
+    "age_h": 2.5
+   },
+   {
+    "t": "Charting the Global Economy: Fed Signals More Rate Hikes in 2027 - Bloomberg",
+    "src": "Bloomberg",
+    "age_h": 2.5
+   },
+   {
+    "t": "Fed's preferred gauge of inflation climbs ahead of possible rate hike - ABC News - Breaking News, Latest News and Videos",
+    "src": "ABC News - Breaking News, Latest News an",
+    "age_h": 2.7
+   },
+   {
+    "t": "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
+    "src": "ABC News - Breaking News, Latest News an",
+    "age_h": 2.7
+   },
+   {
+    "t": "Flash commentary: Fed lifts US rates - UBS",
+    "src": "UBS",
+    "age_h": 3.2
+   },
+   {
+    "t": "USD Drives for 7th Week of Gains as ECB, BoJ Loom for the Week Ahead - www.stonex.com",
+    "src": "www.stonex.com",
+    "age_h": 3.2
+   },
+   {
+    "t": "Arthur Hayes Loads Up On UNI, HYPE, ENA And ZEC After Fed's $10B Treasury Bill Move - Yahoo Finance",
+    "src": "Yahoo Finance",
+    "age_h": 3.8
+   },
+   {
+    "t": "E-mini S&P 500 futures close at 7,085 after 25 bps Fed hike. - CME Group",
+    "src": "CME Group",
+    "age_h": 4.0
+   },
+   {
+    "t": "Fed Interest Rate Hike, Great Places to Live - AARP",
+    "src": "AARP",
+    "age_h": 4.0
+   },
+   {
+    "t": "July 14, 2027: CPI YoY in June Prediction Market - Robinhood",
+    "src": "Robinhood",
+    "age_h": 6.9
+   },
+   {
+    "t": "News | Fed officials warn inflation could worsen, prompting more rate hikes - CoStar",
+    "src": "CoStar",
+    "age_h": 7.9
    }
   ]
  }

@@ -1,73 +1,61 @@
 {
+ "ZECUSDT": {
+  "family": "noise",
+  "flavor": 0.61,
+  "probs": {
+   "noise": 0.39,
+   "liquidation_cascade": 0.0,
+   "event_driven": 0.0,
+   "systemic": 0.29,
+   "unclear": 0.32
+  },
+  "date": "2026-12-12"
+ },
  "BTCUSDT": {
+  "family": "systemic",
+  "flavor": 1.0,
+  "probs": {
+   "noise": 0.0,
+   "liquidation_cascade": 0.0,
+   "event_driven": 0.22,
+   "systemic": 0.73,
+   "unclear": 0.05
+  },
+  "date": "2026-12-12"
+ },
+ "SOLUSDT": {
+  "family": "systemic",
+  "flavor": 0.92,
+  "probs": {
+   "noise": 0.08,
+   "liquidation_cascade": 0.0,
+   "event_driven": 0.0,
+   "systemic": 0.66,
+   "unclear": 0.26
+  },
+  "date": "2026-12-12"
+ },
+ "ETHUSDT": {
   "family": "systemic",
   "flavor": 0.98,
   "probs": {
    "noise": 0.02,
    "liquidation_cascade": 0.0,
-   "event_driven": 0.17,
-   "systemic": 0.73,
-   "unclear": 0.08
-  },
-  "date": "2026-12-12"
- },
- "ETHUSDT": {
-  "family": "unclear",
-  "flavor": 0.89,
-  "probs": {
-   "noise": 0.11,
-   "liquidation_cascade": 0.0,
-   "event_driven": 0.21,
-   "systemic": 0.27,
-   "unclear": 0.41
-  },
-  "date": "2026-12-12"
- },
- "HYPEUSDT": {
-  "family": "unclear",
-  "flavor": 0.76,
-  "probs": {
-   "noise": 0.24,
-   "liquidation_cascade": 0.0,
-   "event_driven": 0.0,
-   "systemic": 0.04,
-   "unclear": 0.72
-  },
-  "date": "2026-12-12"
- },
- "SOLUSDT": {
-  "family": "unclear",
-  "flavor": 0.91,
-  "probs": {
-   "noise": 0.09,
-   "liquidation_cascade": 0.0,
-   "event_driven": 0.0,
-   "systemic": 0.09,
-   "unclear": 0.82
-  },
-  "date": "2026-12-12"
- },
- "ZECUSDT": {
-  "family": "unclear",
-  "flavor": 0.71,
-  "probs": {
-   "noise": 0.29,
-   "liquidation_cascade": 0.01,
-   "event_driven": 0.0,
-   "systemic": 0.05,
-   "unclear": 0.65
+   "event_driven": 0.29,
+   "systemic": 0.56,
+   "unclear": 0.13
   },
   "date": "2026-12-12"
  },
  "ZETAUSDT": {
   "family": "unclear",
-  "flavor": 0.78,
+  "flavor": 0.88,
   "probs": {
-   "noise": 0.22,
-   "liquidation_cascade": 0.03,
+   "noise": 0.12,
+   "liquidation_cascade": 0.0,
    "event_driven": 0.0,
-   "systemic": 0.02,
-   "unclear": 0.73
+   "systemic": 0.03,
+   "unclear": 0.85
   },
   "date": "2026-12-12"
  }

@@ -22,7 +22,7 @@
  },
  "NG_F": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.0,
   "date": "2026-12-12",
   "clear_streak": 0,
   "top_headline": "Natural Gas Price Forecast: Breakout Rally Targets $4.38 Resistance - FXEmpire"
@@ -232,7 +232,7 @@
  },
  "LI": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.0,
   "date": "2026-12-12",
   "clear_streak": 0,
   "top_headline": "Bai Lu and Zhang Linghe keep their distance; Tian Xiwei and Li Yitong spark rift rumours - 联合早报"
@@ -246,7 +246,7 @@
  },
  "TCOM": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.0,
   "date": "2026-12-12",
   "clear_streak": 0,
   "top_headline": "Trip.com Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit Against Trip.com "
@@ -400,7 +400,7 @@
  },
  "CTVA": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.02,
   "date": "2026-12-12",
   "clear_streak": 0,
   "top_headline": "Representative Kat Cammack introduces H.R. 11333: Registration Review of Glyphosate Act of 2026 - Quiver Quantitative"
@@ -666,7 +666,7 @@
  },
  "XME": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-12-12",
   "clear_streak": 0,
   "top_headline": "XME Jan 2029 150.000 call (XME290119C00150000) interactive stock chart - Yahoo Finance Australia"
@@ -750,7 +750,7 @@
  },
  "SMCI": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.0,
   "date": "2026-12-12",
   "clear_streak": 0,
   "top_headline": "Can Super Micro Computer (SMCI) Turn 99.9% Uptime Into An AI Services Edge?"
@@ -761,5 +761,12 @@
   "date": "2026-12-12",
   "clear_streak": 0,
   "top_headline": "Crude oil futures fall over 6pc - Investify"
+ },
+ "ZW_F": {
+  "veto": false,
+  "p": 0.0,
+  "date": "2026-12-12",
+  "clear_streak": 0,
+  "top_headline": "Wheat Prices Fall in Ukraine, 12 Dec 2026: EUR 0.114/kg FOB - CMB News"
  }
 }
