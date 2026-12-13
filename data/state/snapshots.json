@@ -19488,7 +19488,8 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "3f1f6f8b21d1a7ae",
   "realized": {
-   "ledger_ref": "BTC-USD@2026-12-08"
+   "ledger_ref": "BTC-USD@2026-12-08",
+   "fwd5_pct": 1.48
   },
   "settled": false,
   "stier": {
@@ -19595,7 +19596,8 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "f4ae2f5aa05414c7",
   "realized": {
-   "ledger_ref": "ETH-USD@2026-12-08"
+   "ledger_ref": "ETH-USD@2026-12-08",
+   "fwd5_pct": 3.73
   },
   "settled": false,
   "stier": {
