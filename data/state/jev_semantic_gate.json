@@ -22,7 +22,7 @@
  },
  "NG_F": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-12-14",
   "clear_streak": 0,
   "top_headline": "BP to Sell North Sea Business to Serica Energy for Up to $3.6 Billion - Crude Oil Prices Today | OilPrice.com"
@@ -372,10 +372,10 @@
  },
  "GDS": {
   "veto": false,
-  "p": 0.0,
-  "date": "2026-12-13",
+  "p": 0.05,
+  "date": "2026-12-14",
   "clear_streak": 0,
-  "top_headline": "GdS: Predicted XIs for Napoli vs. Milan – Tomori to balance out Moreira - SempreMilan"
+  "top_headline": "GdS: Five games to decide the winter Scudetto – comparing each team’s schedule - SempreMilan"
  },
  "YUMC": {
   "veto": false,
@@ -547,7 +547,7 @@
  },
  "SNDK": {
   "veto": false,
-  "p": 0.34,
+  "p": 0.24,
   "date": "2026-12-14",
   "clear_streak": 0,
   "top_headline": "A Korean Memory Maker Will “Reduce NAND Equipment Orders”, per FundaAI. Less Supply Helps Sandisk. The Reason Doesn’t"
@@ -589,14 +589,14 @@
  },
  "LRCX": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-12-14",
   "clear_streak": 0,
   "top_headline": "A Korean Memory Maker Will “Reduce NAND Equipment Orders”, per FundaAI. Less Supply Helps Sandisk. The Reason Doesn’t"
  },
  "AMAT": {
   "veto": false,
-  "p": 0.02,
+  "p": 0.01,
   "date": "2026-12-14",
   "clear_streak": 0,
   "top_headline": "Opinion: Chips Will “Beat the S&P 500” Over Any 2 to 5 Years, per Adam Parker. Time to Buy Nvidia?"
@@ -715,14 +715,14 @@
  },
  "NBIS": {
   "veto": false,
-  "p": 0.13,
+  "p": 0.01,
   "date": "2026-12-14",
   "clear_streak": 0,
   "top_headline": "Nebius Group (NBIS) Draws Investigation Over $40 Billion AI Cloud Revenue Claims"
  },
  "CRWV": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.02,
   "date": "2026-12-14",
   "clear_streak": 0,
   "top_headline": "“No AI Company Is Too Big to Fail,” Says Sen. Adam Schiff. CoreWeave and Oracle Shouldn’t Count on Washington"
