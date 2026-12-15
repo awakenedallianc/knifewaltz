@@ -3,19 +3,19 @@
  "source": "yahoo-screener",
  "promoted": [
   {
-   "symbol": "USAR",
-   "key": "USAR",
-   "name": "USA Rare Earth, Inc.",
+   "symbol": "SLS",
+   "key": "SLS",
+   "name": "SELLAS Life Sciences Group, Inc",
    "cls": "equity",
-   "pct_day": -15.2,
-   "mcap": 62827814912,
-   "dd52w": -82.38,
-   "ret10": -19.85,
-   "vol_ratio": 2.82,
-   "days_from_peak": 135,
-   "px": 5.409999847412109,
-   "asof": "2026-12-14",
-   "bars": 251
+   "pct_day": -16.67,
+   "mcap": 69746155520,
+   "dd52w": -38.41,
+   "ret10": -29.16,
+   "vol_ratio": 0.64,
+   "days_from_peak": 19,
+   "px": 11.795000076293945,
+   "asof": "2026-12-15",
+   "bars": 252
   }
  ],
  "degraded_reason": null

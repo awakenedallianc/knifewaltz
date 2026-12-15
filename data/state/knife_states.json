@@ -256,9 +256,16 @@
   "cooldown_until": "2026-12-27"
  },
  "USO": {
-  "state": "NORMAL",
-  "since": "2026-09-21",
-  "events": []
+  "state": "KNIFE_FALLING",
+  "since": "2026-12-16",
+  "events": [
+   {
+    "d": "2026-12-16",
+    "from": "NORMAL",
+    "to": "KNIFE_FALLING",
+    "note": "刀落：dd52 -24.95% / 10日 -11.37%"
+   }
+  ]
  },
  "UNG": {
   "state": "NORMAL",
@@ -786,9 +793,16 @@
   "events": []
  },
  "CL_F": {
-  "state": "NORMAL",
-  "since": "2026-09-21",
-  "events": []
+  "state": "KNIFE_FALLING",
+  "since": "2026-12-16",
+  "events": [
+   {
+    "d": "2026-12-16",
+    "from": "NORMAL",
+    "to": "KNIFE_FALLING",
+    "note": "刀落：dd52 -32.78% / 10日 -12.14%"
+   }
+  ]
  },
  "GC_F": {
   "state": "CATCH",
@@ -3364,8 +3378,8 @@
   "cooldown_until": "2026-12-03"
  },
  "INTC": {
-  "state": "NORMAL",
-  "since": "2026-11-17",
+  "state": "KNIFE_FALLING",
+  "since": "2026-12-16",
   "events": [
    {
     "d": "2026-10-31",
@@ -3390,6 +3404,12 @@
     "from": "CATCH",
     "to": "NORMAL",
     "note": "跌破接刀日低点（X-STOP）"
+   },
+   {
+    "d": "2026-12-16",
+    "from": "NORMAL",
+    "to": "KNIFE_FALLING",
+    "note": "刀落：dd52 -62.88% / 10日 -16.34%"
    }
   ],
   "catch_ref_price": 57.4109992980957,
@@ -3852,19 +3872,32 @@
   "expires": "2026-12-17"
  },
  "NBIS": {
-  "state": "NORMAL",
-  "since": "2026-12-03",
-  "events": []
+  "state": "KNIFE_FALLING",
+  "since": "2026-12-16",
+  "events": [
+   {
+    "d": "2026-12-16",
+    "from": "NORMAL",
+    "to": "KNIFE_FALLING",
+    "note": "刀落：dd52 -69.87% / 10日 -16.65%"
+   }
+  ]
  },
  "CRWV": {
-  "state": "KNIFE_FALLING",
-  "since": "2026-12-15",
+  "state": "STABILIZING",
+  "since": "2026-12-16",
   "events": [
    {
     "d": "2026-12-15",
     "from": "NORMAL",
     "to": "KNIFE_FALLING",
     "note": "刀落：dd52 -71.34% / 10日 -17.54%"
+   },
+   {
+    "d": "2026-12-16",
+    "from": "KNIFE_FALLING",
+    "to": "STABILIZING",
+    "note": "checklist 2/5"
    }
   ]
  },
@@ -3874,8 +3907,8 @@
   "events": []
  },
  "ALAB": {
-  "state": "STABILIZING",
-  "since": "2026-12-09",
+  "state": "CATCH",
+  "since": "2026-12-16",
   "events": [
    {
     "d": "2026-12-09",
@@ -3888,12 +3921,28 @@
     "from": "KNIFE_FALLING",
     "to": "STABILIZING",
     "note": "checklist 2/5"
+   },
+   {
+    "d": "2026-12-16",
+    "from": "STABILIZING",
+    "to": "CATCH",
+    "note": "checklist 3/5"
    }
-  ]
+  ],
+  "catch_ref_price": 192.2050018310547,
+  "catch_day_low": 187.2101,
+  "expires": "2027-01-01"
  },
  "SMCI": {
-  "state": "NORMAL",
-  "since": "2026-12-12",
-  "events": []
+  "state": "KNIFE_FALLING",
+  "since": "2026-12-16",
+  "events": [
+   {
+    "d": "2026-12-16",
+    "from": "NORMAL",
+    "to": "KNIFE_FALLING",
+    "note": "刀落：dd52 -57.59% / 10日 -16.99%"
+   }
+  ]
  }
 }
