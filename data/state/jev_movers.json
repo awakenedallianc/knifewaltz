@@ -1,50 +1,86 @@
 {
- "SOLUSDT": {
-  "family": "event_driven",
-  "flavor": 0.98,
-  "probs": {
-   "noise": 0.02,
-   "liquidation_cascade": 0.0,
-   "event_driven": 0.65,
-   "systemic": 0.32,
-   "unclear": 0.01
-  },
-  "date": "2026-12-14"
- },
- "ETHUSDT": {
+ "HYPEUSDT": {
   "family": "systemic",
-  "flavor": 0.98,
+  "flavor": 0.96,
   "probs": {
-   "noise": 0.02,
+   "noise": 0.04,
    "liquidation_cascade": 0.0,
    "event_driven": 0.0,
-   "systemic": 0.93,
-   "unclear": 0.05
+   "systemic": 0.84,
+   "unclear": 0.12
   },
-  "date": "2026-12-14"
+  "date": "2026-12-15"
  },
- "BTCUSDT": {
+ "SOLUSDT": {
   "family": "systemic",
   "flavor": 0.99,
   "probs": {
    "noise": 0.01,
    "liquidation_cascade": 0.0,
-   "event_driven": 0.27,
-   "systemic": 0.7,
+   "event_driven": 0.0,
+   "systemic": 0.97,
    "unclear": 0.02
   },
-  "date": "2026-12-14"
+  "date": "2026-12-15"
  },
- "INITUSDT": {
-  "family": "liquidation_cascade",
-  "flavor": 0.82,
+ "XRPUSDT": {
+  "family": "systemic",
+  "flavor": 0.99,
   "probs": {
-   "noise": 0.18,
-   "liquidation_cascade": 0.56,
-   "event_driven": 0.01,
-   "systemic": 0.08,
-   "unclear": 0.17
+   "noise": 0.01,
+   "liquidation_cascade": 0.0,
+   "event_driven": 0.0,
+   "systemic": 0.97,
+   "unclear": 0.02
   },
-  "date": "2026-12-14"
+  "date": "2026-12-15"
+ },
+ "BTCUSDT": {
+  "family": "systemic",
+  "flavor": 1.0,
+  "probs": {
+   "noise": 0.0,
+   "liquidation_cascade": 0.0,
+   "event_driven": 0.21,
+   "systemic": 0.79,
+   "unclear": 0.0
+  },
+  "date": "2026-12-15"
+ },
+ "ETHUSDT": {
+  "family": "systemic",
+  "flavor": 0.99,
+  "probs": {
+   "noise": 0.01,
+   "liquidation_cascade": 0.02,
+   "event_driven": 0.04,
+   "systemic": 0.92,
+   "unclear": 0.01
+  },
+  "date": "2026-12-15"
+ },
+ "ZECUSDT": {
+  "family": "systemic",
+  "flavor": 0.88,
+  "probs": {
+   "noise": 0.12,
+   "liquidation_cascade": 0.03,
+   "event_driven": 0.0,
+   "systemic": 0.76,
+   "unclear": 0.09
+  },
+  "date": "2026-12-15"
+ },
+ "EDENUSDT": {
+  "family": "liquidation_cascade",
+  "flavor": 0.93,
+  "probs": {
+   "noise": 0.07,
+   "liquidation_cascade": 0.67,
+   "event_driven": 0.0,
+   "systemic": 0.21,
+   "unclear": 0.05
+  },
+  "date": "2026-12-15"
  }
 }

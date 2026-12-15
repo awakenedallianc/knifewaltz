@@ -1,20 +1,20 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "source": "yahoo-screener",
  "promoted": [
   {
-   "symbol": "GME",
-   "key": "GME",
-   "name": "GameStop Corporation",
+   "symbol": "USAR",
+   "key": "USAR",
+   "name": "USA Rare Earth, Inc.",
    "cls": "equity",
-   "pct_day": -17.56,
-   "mcap": 10390411264,
-   "dd52w": -25.77,
-   "ret10": -21.03,
-   "vol_ratio": 4.97,
-   "days_from_peak": 40,
-   "px": 20.799999237060547,
-   "asof": "2026-12-11",
+   "pct_day": -15.2,
+   "mcap": 62827814912,
+   "dd52w": -82.38,
+   "ret10": -19.85,
+   "vol_ratio": 2.82,
+   "days_from_peak": 135,
+   "px": 5.409999847412109,
+   "asof": "2026-12-14",
    "bars": 251
   }
  ],

@@ -8890,7 +8890,14 @@
   "features_sha": "a925bd8b99d4c09a",
   "realized": {
    "ledger_ref": "CIEN@2026-11-13",
-   "fwd5_pct": -16.13
+   "fwd5_pct": -16.13,
+   "fwd20_pct": -10.9,
+   "mae20_pct": -22.7,
+   "atier": {
+    "pnl_pct": -8.19,
+    "exit": "X-STOP@1日",
+    "exit_bar": 1
+   }
   },
   "settled": false,
   "stier": {
@@ -9113,7 +9120,14 @@
   "features_sha": "aadc5306a3117fc0",
   "realized": {
    "ledger_ref": "STX@2026-11-13",
-   "fwd5_pct": -12.3
+   "fwd5_pct": -12.3,
+   "fwd20_pct": -0.49,
+   "mae20_pct": -18.22,
+   "atier": {
+    "pnl_pct": -5.54,
+    "exit": "X-STOP@1日",
+    "exit_bar": 1
+   }
   },
   "settled": false,
   "stier": {
@@ -9207,7 +9221,9 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "eab0d23a5522f73e",
   "realized": {
-   "fwd5_pct": 0.5
+   "fwd5_pct": 0.5,
+   "fwd20_pct": 18.44,
+   "mae20_pct": -4.01
   },
   "settled": false
  },
@@ -9276,7 +9292,14 @@
   "features_sha": "b5eda961ac89fff1",
   "realized": {
    "ledger_ref": "AXON@2026-11-14",
-   "fwd5_pct": -4.99
+   "fwd5_pct": -4.99,
+   "fwd20_pct": 24.3,
+   "mae20_pct": -8.16,
+   "atier": {
+    "pnl_pct": -5.34,
+    "exit": "X-STOP@2日",
+    "exit_bar": 2
+   }
   },
   "settled": false,
   "stier": {
@@ -9763,7 +9786,14 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "abe58c38fd033c8e",
   "realized": {
-   "fwd5_pct": -9.07
+   "fwd5_pct": -9.07,
+   "fwd20_pct": -17.31,
+   "mae20_pct": -22.8,
+   "atier": {
+    "pnl_pct": -2.47,
+    "exit": "X-STOP@1日",
+    "exit_bar": 1
+   }
   },
   "settled": false
  },
@@ -20138,5 +20168,71 @@
     "grade": "线索"
    }
   }
+ },
+ {
+  "id": "S-FALL:CRWV:2026-12-15",
+  "kind": "S-FALL",
+  "symbol": "CRWV",
+  "date": "2026-12-15",
+  "trigger_px": 39.54999923706055,
+  "stop_price": 39.52,
+  "features": {
+   "dd52w": -71.34,
+   "dd250": -71.34,
+   "ret10": -17.54,
+   "rsi14": 38.1,
+   "vol_ratio": 0.92,
+   "close_pos": 0.01,
+   "falling": true,
+   "capitulation": false,
+   "hammer": false,
+   "checklist": {
+    "reversal_day": false,
+    "no_new_low_3d": false,
+    "vol_compress": true,
+    "gate_ok": true,
+    "rsi_divergence": false
+   },
+   "checklist_n": 2,
+   "tier_time": "B",
+   "days_from_peak": 373,
+   "stop_price": 39.52,
+   "last_date": "2026-12-14",
+   "cls": "equity_single",
+   "tier": "T2",
+   "state": "KNIFE_FALLING",
+   "score_parts": {
+    "fall_40": 32.0,
+    "capitulation_20": 0.0,
+    "checklist_20": 8.0,
+    "gate_20": 20.0
+   }
+  },
+  "score": 60,
+  "market": {
+   "blade_index": 28,
+   "gate_state": "FLIP_BACK",
+   "vix": 23.56999969482422,
+   "vix_ratio": 0.9405427053921873
+  },
+  "jev": {
+   "family": "A_liquidity_panic",
+   "p_terminal": 0.0,
+   "conf": 0.41,
+   "veto": false,
+   "warn": false,
+   "news_heat": 0.367,
+   "catch_prior": null,
+   "outcome_defs": {
+    "p_terminal": "180 日内 X-EVENT 或较 veto 日再跌 90%",
+    "heat": "|5 日前向收益|>=2×ATR14%",
+    "catch_prior": "该笔 CATCH 按 A 档退出规则胜负"
+   }
+  },
+  "params_version": "v1.2-preregistered",
+  "engine_sha": "69e75ef468979668",
+  "features_sha": "d213a2c4ebfb8629",
+  "realized": {},
+  "settled": false
  }
 ]
