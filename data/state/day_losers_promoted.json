@@ -1,22 +1,6 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "source": "yahoo-screener",
- "promoted": [
-  {
-   "symbol": "SLS",
-   "key": "SLS",
-   "name": "SELLAS Life Sciences Group, Inc",
-   "cls": "equity",
-   "pct_day": -19.6,
-   "mcap": 27136915456,
-   "dd52w": -26.06,
-   "ret10": -2.75,
-   "vol_ratio": 0.9,
-   "days_from_peak": 18,
-   "px": 14.15999984741211,
-   "asof": "2026-12-14",
-   "bars": 250
-  }
- ],
+ "promoted": [],
  "degraded_reason": null
 }

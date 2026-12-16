@@ -1,63 +1,39 @@
 {
- "HYPEUSDT": {
+ "ZECUSDT": {
   "family": "noise",
-  "flavor": 0.12,
+  "flavor": 0.32,
   "probs": {
-   "noise": 0.88,
+   "noise": 0.68,
    "liquidation_cascade": 0.0,
    "event_driven": 0.0,
-   "systemic": 0.01,
-   "unclear": 0.11
+   "systemic": 0.06,
+   "unclear": 0.26
   },
-  "date": "2026-12-16"
+  "date": "2026-12-17"
  },
- "SOLUSDT": {
-  "family": "unclear",
-  "flavor": 0.88,
+ "HYPEUSDT": {
+  "family": "systemic",
+  "flavor": 0.96,
   "probs": {
-   "noise": 0.12,
+   "noise": 0.04,
    "liquidation_cascade": 0.0,
    "event_driven": 0.0,
-   "systemic": 0.43,
-   "unclear": 0.45
+   "systemic": 0.87,
+   "unclear": 0.09
   },
-  "date": "2026-12-16"
+  "date": "2026-12-17"
  },
  "XRPUSDT": {
-  "family": "systemic",
-  "flavor": 0.93,
-  "probs": {
-   "noise": 0.07,
-   "liquidation_cascade": 0.0,
-   "event_driven": 0.0,
-   "systemic": 0.7,
-   "unclear": 0.23
-  },
-  "date": "2026-12-16"
- },
- "ETHUSDT": {
   "family": "systemic",
   "flavor": 0.99,
   "probs": {
    "noise": 0.01,
    "liquidation_cascade": 0.0,
-   "event_driven": 0.23,
-   "systemic": 0.74,
-   "unclear": 0.02
-  },
-  "date": "2026-12-16"
- },
- "ZECUSDT": {
-  "family": "systemic",
-  "flavor": 0.9,
-  "probs": {
-   "noise": 0.1,
-   "liquidation_cascade": 0.01,
    "event_driven": 0.0,
-   "systemic": 0.78,
-   "unclear": 0.11
+   "systemic": 0.95,
+   "unclear": 0.04
   },
-  "date": "2026-12-16"
+  "date": "2026-12-17"
  },
  "BTCUSDT": {
   "family": "systemic",
@@ -65,10 +41,34 @@
   "probs": {
    "noise": 0.0,
    "liquidation_cascade": 0.0,
-   "event_driven": 0.25,
-   "systemic": 0.74,
-   "unclear": 0.01
+   "event_driven": 0.3,
+   "systemic": 0.7,
+   "unclear": 0.0
   },
-  "date": "2026-12-16"
+  "date": "2026-12-17"
+ },
+ "SOLUSDT": {
+  "family": "systemic",
+  "flavor": 1.0,
+  "probs": {
+   "noise": 0.0,
+   "liquidation_cascade": 0.0,
+   "event_driven": 0.0,
+   "systemic": 0.98,
+   "unclear": 0.02
+  },
+  "date": "2026-12-17"
+ },
+ "ETHUSDT": {
+  "family": "systemic",
+  "flavor": 1.0,
+  "probs": {
+   "noise": 0.0,
+   "liquidation_cascade": 0.01,
+   "event_driven": 0.07,
+   "systemic": 0.92,
+   "unclear": 0.0
+  },
+  "date": "2026-12-17"
  }
 }
