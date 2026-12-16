@@ -22,7 +22,7 @@
  },
  "NG_F": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-12-16",
   "clear_streak": 0,
   "top_headline": "US Natural Gas Wavers on Cold Outlook, Expected Storage Overhang - Bloomberg.com"
@@ -64,7 +64,7 @@
  },
  "MSTR": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.0,
   "date": "2026-12-16",
   "clear_streak": 0,
   "top_headline": "Bitcoin blinks overnight as dip buyers show up, Strategy stock tests Saylor's patience"
@@ -127,7 +127,7 @@
  },
  "SLV": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.0,
   "date": "2026-12-16",
   "clear_streak": 0,
   "top_headline": "Silver Prices Today: What Investors Need to Know About Silver’s Latest Move"
@@ -162,7 +162,7 @@
  },
  "URA": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-12-16",
   "clear_streak": 0,
   "top_headline": "Montenegro’s URA Vows to Push for Doubled Child Benefits and €120 Pension Increase - The Region"
@@ -197,7 +197,7 @@
  },
  "IQ": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.0,
   "date": "2026-12-16",
   "clear_streak": 0,
   "top_headline": "CTS Eventim to pilot Google Gemini integration in Europe - IQ Magazine"
@@ -246,7 +246,7 @@
  },
  "TCOM": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-12-16",
   "clear_streak": 0,
   "top_headline": "Trip.com Group Limited (TCOM) stock price, news, quote and history - Yahoo Finance UK"
@@ -309,7 +309,7 @@
  },
  "BABA": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.0,
   "date": "2026-12-16",
   "clear_streak": 0,
   "top_headline": "Alibaba Executive's 50% Stake Exposes a Surprising Link to Restricted Nvidia Chips"
@@ -393,7 +393,7 @@
  },
  "FIS": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-12-16",
   "clear_streak": 0,
   "top_headline": "15-Year-Old Chinese Snowboard Prodigy Zhou Yizhou Threatens Choi Ga-on - 조선일보"
@@ -456,7 +456,7 @@
  },
  "ARM": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.0,
   "date": "2026-12-16",
   "clear_streak": 0,
   "top_headline": "Stock Market Today: Dow Slumps On Hot Inflation Data; Cloudflare Soars On AI Deal (Live Coverage)"
@@ -659,7 +659,7 @@
  },
  "ETH-USD": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-12-16",
   "clear_streak": 0,
   "top_headline": "Why Ethereum is plunging despite BitMine's relentless buying spree - Cryptonews.net"
@@ -715,14 +715,14 @@
  },
  "NBIS": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.0,
   "date": "2026-12-16",
   "clear_streak": 0,
   "top_headline": "Stock Market Today: Dow Slumps On Hot Inflation Data; Cloudflare Soars On AI Deal (Live Coverage)"
  },
  "CRWV": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.02,
   "date": "2026-12-16",
   "clear_streak": 0,
   "top_headline": "Stock Market Today: Dow Slumps On Hot Inflation Data; Cloudflare Soars On AI Deal (Live Coverage)"
@@ -750,7 +750,7 @@
  },
  "SMCI": {
   "veto": false,
-  "p": 0.04,
+  "p": 0.02,
   "date": "2026-12-16",
   "clear_streak": 0,
   "top_headline": "What Is The Biggest Threat To Your Super Micro Stock?"
