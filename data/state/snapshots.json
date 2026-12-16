@@ -10068,7 +10068,14 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "cdc79801042c4a95",
   "realized": {
-   "fwd5_pct": -5.6
+   "fwd5_pct": -5.6,
+   "fwd20_pct": 2.66,
+   "mae20_pct": -10.22,
+   "atier": {
+    "pnl_pct": -4.34,
+    "exit": "X-STOP@2日",
+    "exit_bar": 2
+   }
   },
   "settled": false
  },
