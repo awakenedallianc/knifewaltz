@@ -148,7 +148,7 @@
  },
  "PL_F": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-12-17",
   "clear_streak": 0,
   "top_headline": "NYMEX: Precious Metals Prices Up - 15-12-26 - Armenpress"
@@ -197,7 +197,7 @@
  },
  "IQ": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.0,
   "date": "2026-12-17",
   "clear_streak": 0,
   "top_headline": "Weather IQ: Why are snowfall predictions more difficult than rainfall? - NewsBreak: Local News & Alerts"
@@ -365,7 +365,7 @@
  },
  "COIN": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.04,
   "date": "2026-12-17",
   "clear_streak": 0,
   "top_headline": "Strategy Slides 5% a Day After Hitting a 52-Week Low as Its Investor Relations Chief Admits, ‘We Did Over-Issue STRC’"
@@ -659,7 +659,7 @@
  },
  "ETH-USD": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.0,
   "date": "2026-12-17",
   "clear_streak": 0,
   "top_headline": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment"
@@ -709,9 +709,9 @@
  "HO_F": {
   "veto": false,
   "p": 0.0,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "clear_streak": 0,
-  "top_headline": "Nippon Shokubai (TSE:4114) Stock Trades Below Fair Value On Cash Flow - Yahoo Finance"
+  "top_headline": "ABS-CBN News. . In a press conference this Wednesday (December 16), Congressman Zio Adiong called Representative Toby Tiangco's claim of receiving P5 million fo"
  },
  "NBIS": {
   "veto": false,

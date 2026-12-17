@@ -1,73 +1,73 @@
 {
+ "HYPEUSDT": {
+  "family": "noise",
+  "flavor": 0.2,
+  "probs": {
+   "noise": 0.8,
+   "liquidation_cascade": 0.0,
+   "event_driven": 0.0,
+   "systemic": 0.07,
+   "unclear": 0.13
+  },
+  "date": "2026-12-17"
+ },
  "ZECUSDT": {
   "family": "noise",
-  "flavor": 0.32,
+  "flavor": 0.42,
   "probs": {
-   "noise": 0.68,
+   "noise": 0.58,
    "liquidation_cascade": 0.0,
    "event_driven": 0.0,
-   "systemic": 0.06,
-   "unclear": 0.26
-  },
-  "date": "2026-12-17"
- },
- "HYPEUSDT": {
-  "family": "systemic",
-  "flavor": 0.96,
-  "probs": {
-   "noise": 0.04,
-   "liquidation_cascade": 0.0,
-   "event_driven": 0.0,
-   "systemic": 0.87,
-   "unclear": 0.09
-  },
-  "date": "2026-12-17"
- },
- "XRPUSDT": {
-  "family": "systemic",
-  "flavor": 0.99,
-  "probs": {
-   "noise": 0.01,
-   "liquidation_cascade": 0.0,
-   "event_driven": 0.0,
-   "systemic": 0.95,
-   "unclear": 0.04
+   "systemic": 0.13,
+   "unclear": 0.29
   },
   "date": "2026-12-17"
  },
  "BTCUSDT": {
   "family": "systemic",
-  "flavor": 1.0,
+  "flavor": 0.99,
   "probs": {
-   "noise": 0.0,
+   "noise": 0.01,
    "liquidation_cascade": 0.0,
-   "event_driven": 0.3,
-   "systemic": 0.7,
-   "unclear": 0.0
-  },
-  "date": "2026-12-17"
- },
- "SOLUSDT": {
-  "family": "systemic",
-  "flavor": 1.0,
-  "probs": {
-   "noise": 0.0,
-   "liquidation_cascade": 0.0,
-   "event_driven": 0.0,
-   "systemic": 0.98,
-   "unclear": 0.02
+   "event_driven": 0.41,
+   "systemic": 0.55,
+   "unclear": 0.03
   },
   "date": "2026-12-17"
  },
  "ETHUSDT": {
-  "family": "systemic",
-  "flavor": 1.0,
+  "family": "event_driven",
+  "flavor": 0.95,
   "probs": {
-   "noise": 0.0,
+   "noise": 0.05,
    "liquidation_cascade": 0.01,
-   "event_driven": 0.07,
-   "systemic": 0.92,
-   "unclear": 0.0
+   "event_driven": 0.4,
+   "systemic": 0.2,
+   "unclear": 0.34
+  },
+  "date": "2026-12-17"
+ },
+ "XRPUSDT": {
+  "family": "unclear",
+  "flavor": 0.78,
+  "probs": {
+   "noise": 0.22,
+   "liquidation_cascade": 0.0,
+   "event_driven": 0.0,
+   "systemic": 0.17,
+   "unclear": 0.61
+  },
+  "date": "2026-12-17"
+ },
+ "SOLUSDT": {
+  "family": "unclear",
+  "flavor": 0.86,
+  "probs": {
+   "noise": 0.14,
+   "liquidation_cascade": 0.01,
+   "event_driven": 0.0,
+   "systemic": 0.22,
+   "unclear": 0.63
   },
   "date": "2026-12-17"
  }
