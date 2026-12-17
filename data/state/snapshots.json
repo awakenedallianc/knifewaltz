@@ -284,9 +284,11 @@
     "pnl_pct": -2.69,
     "exit": "X-STOP@1日",
     "exit_bar": 1
-   }
+   },
+   "fwd60_pct": -29.89,
+   "settled_at": "2026-12-18"
   },
-  "settled": false
+  "settled": true
  },
  {
   "id": "S-CATCH:URA:2026-09-24",
@@ -10169,7 +10171,9 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "0afdc58ca1bbe68c",
   "realized": {
-   "fwd5_pct": 5.95
+   "fwd5_pct": 5.95,
+   "fwd20_pct": 8.09,
+   "mae20_pct": -0.73
   },
   "settled": false
  },
@@ -10237,7 +10241,14 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "92e18c685559c55a",
   "realized": {
-   "fwd5_pct": -11.78
+   "fwd5_pct": -11.78,
+   "fwd20_pct": -8.88,
+   "mae20_pct": -23.24,
+   "atier": {
+    "pnl_pct": -5.75,
+    "exit": "X-STOP@1日",
+    "exit_bar": 1
+   }
   },
   "settled": false
  },
@@ -10305,7 +10316,14 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "244398df60e1f56e",
   "realized": {
-   "fwd5_pct": -8.5
+   "fwd5_pct": -8.5,
+   "fwd20_pct": 2.76,
+   "mae20_pct": -14.21,
+   "atier": {
+    "pnl_pct": -2.02,
+    "exit": "X-STOP@1日",
+    "exit_bar": 1
+   }
   },
   "settled": false
  },
@@ -10360,7 +10378,14 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "b0191419b366841a",
   "realized": {
-   "fwd5_pct": -2.49
+   "fwd5_pct": -2.49,
+   "fwd20_pct": 15.34,
+   "mae20_pct": -14.87,
+   "atier": {
+    "pnl_pct": -6.57,
+    "exit": "X-STOP@1日",
+    "exit_bar": 1
+   }
   },
   "settled": false
  },
@@ -10415,7 +10440,14 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "84549d6fc89a7381",
   "realized": {
-   "fwd5_pct": -13.84
+   "fwd5_pct": -13.84,
+   "fwd20_pct": 76.16,
+   "mae20_pct": -18.0,
+   "atier": {
+    "pnl_pct": -10.91,
+    "exit": "X-STOP@2日",
+    "exit_bar": 2
+   }
   },
   "settled": false
  },
@@ -20632,5 +20664,214 @@
   "features_sha": "840299ea0247fc1d",
   "realized": {},
   "settled": false
+ },
+ {
+  "id": "S-CATCH:CRWV:2026-12-18",
+  "kind": "S-CATCH",
+  "symbol": "CRWV",
+  "date": "2026-12-18",
+  "trigger_px": 51.15700149536133,
+  "stop_price": 49.945,
+  "features": {
+   "dd52w": -62.92,
+   "dd250": -62.92,
+   "ret10": -6.34,
+   "rsi14": 58.5,
+   "vol_ratio": 0.57,
+   "close_pos": 0.47,
+   "falling": false,
+   "capitulation": false,
+   "hammer": false,
+   "checklist": {
+    "reversal_day": false,
+    "no_new_low_3d": true,
+    "vol_compress": true,
+    "gate_ok": true,
+    "rsi_divergence": false
+   },
+   "checklist_n": 3,
+   "tier_time": "B",
+   "days_from_peak": 376,
+   "stop_price": 49.945,
+   "last_date": "2026-12-17",
+   "cls": "equity_single",
+   "tier": "T2",
+   "state": "CATCH",
+   "score_parts": {
+    "fall_40": 21.5,
+    "capitulation_20": 0.0,
+    "checklist_20": 12.0,
+    "gate_20": 20.0
+   }
+  },
+  "score": 53,
+  "market": {
+   "blade_index": 12,
+   "gate_state": "GREEN",
+   "vix": 20.84000015258789,
+   "vix_ratio": 0.9266340757971364
+  },
+  "jev": {
+   "family": "A_liquidity_panic",
+   "p_terminal": 0.01,
+   "conf": 0.21,
+   "veto": false,
+   "warn": false,
+   "news_heat": 0.43,
+   "catch_prior": 0.357,
+   "outcome_defs": {
+    "p_terminal": "180 日内 X-EVENT 或较 veto 日再跌 90%",
+    "heat": "|5 日前向收益|>=2×ATR14%",
+    "catch_prior": "该笔 CATCH 按 A 档退出规则胜负"
+   }
+  },
+  "params_version": "v1.2-preregistered",
+  "engine_sha": "69e75ef468979668",
+  "features_sha": "34cf839c1a18198b",
+  "realized": {
+   "ledger_ref": "CRWV@2026-12-18"
+  },
+  "settled": false,
+  "stier": {
+   "rules_version": "s1",
+   "admitted": false,
+   "status": null,
+   "soft_score": 0.4763,
+   "hard_pass": {
+    "H1": true,
+    "H2": false,
+    "H3": true,
+    "H4": true,
+    "H5": true,
+    "H6": true,
+    "H7": true,
+    "H8": false
+   },
+   "shadow": {
+    "H9": {
+     "would_block": true,
+     "lr": 1.0,
+     "grade": "线索"
+    },
+    "H10": {
+     "would_block": false,
+     "flip_back_age_days": null
+    },
+    "H11": {
+     "would_block": false,
+     "close_pos": 0.47
+    }
+   },
+   "slice": {
+    "key": "A_liquidity_panic|GREEN|B|none|equity_single",
+    "lr": 1.0,
+    "n": 0,
+    "wins": 0,
+    "wilson95": null,
+    "grade": "线索"
+   }
+  }
+ },
+ {
+  "id": "S-CATCH:FINV:2026-12-18",
+  "kind": "S-CATCH",
+  "symbol": "FINV",
+  "date": "2026-12-18",
+  "trigger_px": 3.1649999618530273,
+  "stop_price": 3.15,
+  "features": {
+   "dd52w": -48.79,
+   "dd250": -48.79,
+   "ret10": 13.44,
+   "rsi14": 69.6,
+   "vol_ratio": 0.41,
+   "close_pos": 0.07,
+   "falling": false,
+   "capitulation": false,
+   "hammer": false,
+   "checklist": {
+    "reversal_day": false,
+    "no_new_low_3d": true,
+    "vol_compress": true,
+    "gate_ok": true,
+    "rsi_divergence": false
+   },
+   "checklist_n": 3,
+   "tier_time": "-",
+   "days_from_peak": 441,
+   "stop_price": 3.15,
+   "last_date": "2026-12-17",
+   "cls": "equity_single",
+   "tier": "ORNAMENT",
+   "state": "CATCH",
+   "score_parts": {
+    "fall_40": 13.8,
+    "capitulation_20": 0.0,
+    "checklist_20": 12.0,
+    "gate_20": 20.0
+   }
+  },
+  "score": 46,
+  "market": {
+   "blade_index": 12,
+   "gate_state": "GREEN",
+   "vix": 20.84000015258789,
+   "vix_ratio": 0.9266340757971364
+  },
+  "jev": {
+   "news_heat": null,
+   "catch_prior": 0.34,
+   "outcome_defs": {
+    "p_terminal": "180 日内 X-EVENT 或较 veto 日再跌 90%",
+    "heat": "|5 日前向收益|>=2×ATR14%",
+    "catch_prior": "该笔 CATCH 按 A 档退出规则胜负"
+   }
+  },
+  "params_version": "v1.2-preregistered",
+  "engine_sha": "69e75ef468979668",
+  "features_sha": "ef1a1a02adb65f64",
+  "realized": {
+   "ledger_ref": "FINV@2026-12-18"
+  },
+  "settled": false,
+  "stier": {
+   "rules_version": "s1",
+   "admitted": false,
+   "status": null,
+   "soft_score": 0.444,
+   "hard_pass": {
+    "H1": true,
+    "H2": false,
+    "H3": false,
+    "H4": true,
+    "H5": false,
+    "H6": true,
+    "H7": false,
+    "H8": false
+   },
+   "shadow": {
+    "H9": {
+     "would_block": true,
+     "lr": 1.0,
+     "grade": "线索"
+    },
+    "H10": {
+     "would_block": false,
+     "flip_back_age_days": null
+    },
+    "H11": {
+     "would_block": true,
+     "close_pos": 0.07
+    }
+   },
+   "slice": {
+    "key": "None|GREEN|-|none|equity_single",
+    "lr": 1.0,
+    "n": 0,
+    "wins": 0,
+    "wilson95": null,
+    "grade": "线索"
+   }
+  }
  }
 ]

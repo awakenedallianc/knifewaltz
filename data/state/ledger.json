@@ -1712,5 +1712,29 @@
   "tier_time": "-",
   "status": "open",
   "snapshot_ref": "S-CATCH:DIDIY:2026-12-17"
+ },
+ {
+  "kind": "live",
+  "signal": "S-CATCH",
+  "symbol": "CRWV",
+  "date": "2026-12-18",
+  "entry": 51.15700149536133,
+  "stop": 49.945,
+  "score": 53,
+  "tier_time": "B",
+  "status": "open",
+  "snapshot_ref": "S-CATCH:CRWV:2026-12-18"
+ },
+ {
+  "kind": "live",
+  "signal": "S-CATCH",
+  "symbol": "FINV",
+  "date": "2026-12-18",
+  "entry": 3.1649999618530273,
+  "stop": 3.15,
+  "score": 46,
+  "tier_time": "-",
+  "status": "open",
+  "snapshot_ref": "S-CATCH:FINV:2026-12-18"
  }
 ]
