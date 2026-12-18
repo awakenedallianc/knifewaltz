@@ -31,8 +31,8 @@
    "name": "China Hongqiao Group Ltd",
    "pool": "CN_HK",
    "dd250": -57.4,
-   "px": 17.149999618530273,
-   "asof": "2026-12-17"
+   "px": 17.139999389648438,
+   "asof": "2026-12-18"
   },
   {
    "symbol": "WB",
@@ -49,26 +49,8 @@
    "name": "Sands China Ltd",
    "pool": "CN_HK",
    "dd250": -53.7,
-   "px": 9.6850004196167,
-   "asof": "2026-12-17"
-  },
-  {
-   "symbol": "0968.HK",
-   "key": "0968_HK",
-   "name": "Xinyi Solar Holdings Ltd",
-   "pool": "CN_HK",
-   "dd250": -53.1,
-   "px": 1.7350000143051147,
-   "asof": "2026-12-17"
-  },
-  {
-   "symbol": "9988.HK",
-   "key": "9988_HK",
-   "name": "Alibaba Group Holding Ltd",
-   "pool": "CN_HK",
-   "dd250": -53.1,
-   "px": 81.44999694824219,
-   "asof": "2026-12-17"
+   "px": 9.670000076293945,
+   "asof": "2026-12-18"
   },
   {
    "symbol": "BABA",
@@ -78,6 +60,24 @@
    "dd250": -52.9,
    "px": 83.37999725341797,
    "asof": "2026-12-17"
+  },
+  {
+   "symbol": "9988.HK",
+   "key": "9988_HK",
+   "name": "Alibaba Group Holding Ltd",
+   "pool": "CN_HK",
+   "dd250": -52.9,
+   "px": 81.75,
+   "asof": "2026-12-18"
+  },
+  {
+   "symbol": "0968.HK",
+   "key": "0968_HK",
+   "name": "Xinyi Solar Holdings Ltd",
+   "pool": "CN_HK",
+   "dd250": -52.8,
+   "px": 1.7450000047683716,
+   "asof": "2026-12-18"
   },
   {
    "symbol": "FUTU",
@@ -93,18 +93,9 @@
    "key": "1211_HK",
    "name": "BYD Co Ltd",
    "pool": "CN_HK",
-   "dd250": -50.9,
-   "px": 55.599998474121094,
-   "asof": "2026-12-17"
-  },
-  {
-   "symbol": "9992.HK",
-   "key": "9992_HK",
-   "name": "Pop Mart International Group Ltd",
-   "pool": "CN_HK",
-   "dd250": -50.4,
-   "px": 133.6999969482422,
-   "asof": "2026-12-17"
+   "dd250": -50.8,
+   "px": 55.650001525878906,
+   "asof": "2026-12-18"
   }
  ]
 }

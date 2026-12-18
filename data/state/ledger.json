@@ -1736,5 +1736,29 @@
   "tier_time": "-",
   "status": "open",
   "snapshot_ref": "S-CATCH:FINV:2026-12-18"
+ },
+ {
+  "kind": "live",
+  "signal": "S-CATCH",
+  "symbol": "HO=F",
+  "date": "2026-12-18",
+  "entry": 3.354099988937378,
+  "stop": 3.3352,
+  "score": 40,
+  "tier_time": "-",
+  "status": "open",
+  "snapshot_ref": "S-CATCH:HO_F:2026-12-18"
+ },
+ {
+  "kind": "live",
+  "signal": "S-CATCH",
+  "symbol": "CL=F",
+  "date": "2026-12-18",
+  "entry": 80.63999938964844,
+  "stop": 80.31,
+  "score": 36,
+  "tier_time": "-",
+  "status": "open",
+  "snapshot_ref": "S-CATCH:CL_F:2026-12-18"
  }
 ]

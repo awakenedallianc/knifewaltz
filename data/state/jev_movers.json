@@ -1,109 +1,121 @@
 {
- "ETHUSDT": {
-  "family": "systemic",
-  "flavor": 0.92,
-  "probs": {
-   "noise": 0.08,
-   "liquidation_cascade": 0.0,
-   "event_driven": 0.21,
-   "systemic": 0.69,
-   "unclear": 0.02
-  },
-  "date": "2026-12-18"
- },
  "XNVDAUSDT": {
   "family": "noise",
-  "flavor": 0.35,
+  "flavor": 0.22,
   "probs": {
-   "noise": 0.65,
-   "liquidation_cascade": 0.0,
+   "noise": 0.78,
+   "liquidation_cascade": 0.01,
    "event_driven": 0.0,
-   "systemic": 0.22,
-   "unclear": 0.13
-  },
-  "date": "2026-12-18"
- },
- "DOGEUSDT": {
-  "family": "systemic",
-  "flavor": 0.67,
-  "probs": {
-   "noise": 0.33,
-   "liquidation_cascade": 0.0,
-   "event_driven": 0.0,
-   "systemic": 0.55,
-   "unclear": 0.12
-  },
-  "date": "2026-12-18"
- },
- "ZECUSDT": {
-  "family": "systemic",
-  "flavor": 0.64,
-  "probs": {
-   "noise": 0.36,
-   "liquidation_cascade": 0.0,
-   "event_driven": 0.0,
-   "systemic": 0.46,
-   "unclear": 0.18
-  },
-  "date": "2026-12-18"
- },
- "PEPEUSDT": {
-  "family": "noise",
-  "flavor": 0.54,
-  "probs": {
-   "noise": 0.46,
-   "liquidation_cascade": 0.0,
-   "event_driven": 0.0,
-   "systemic": 0.39,
-   "unclear": 0.15
-  },
-  "date": "2026-12-18"
- },
- "SOLUSDT": {
-  "family": "systemic",
-  "flavor": 0.97,
-  "probs": {
-   "noise": 0.03,
-   "liquidation_cascade": 0.0,
-   "event_driven": 0.27,
-   "systemic": 0.66,
-   "unclear": 0.04
+   "systemic": 0.02,
+   "unclear": 0.19
   },
   "date": "2026-12-18"
  },
  "XRPUSDT": {
-  "family": "systemic",
-  "flavor": 0.95,
+  "family": "unclear",
+  "flavor": 0.79,
   "probs": {
-   "noise": 0.05,
+   "noise": 0.21,
    "liquidation_cascade": 0.0,
    "event_driven": 0.0,
-   "systemic": 0.85,
-   "unclear": 0.1
+   "systemic": 0.07,
+   "unclear": 0.72
+  },
+  "date": "2026-12-18"
+ },
+ "DOGEUSDT": {
+  "family": "noise",
+  "flavor": 0.51,
+  "probs": {
+   "noise": 0.49,
+   "liquidation_cascade": 0.0,
+   "event_driven": 0.01,
+   "systemic": 0.06,
+   "unclear": 0.44
+  },
+  "date": "2026-12-18"
+ },
+ "ETHUSDT": {
+  "family": "event_driven",
+  "flavor": 0.89,
+  "probs": {
+   "noise": 0.11,
+   "liquidation_cascade": 0.01,
+   "event_driven": 0.59,
+   "systemic": 0.11,
+   "unclear": 0.18
+  },
+  "date": "2026-12-18"
+ },
+ "SOLUSDT": {
+  "family": "unclear",
+  "flavor": 0.73,
+  "probs": {
+   "noise": 0.27,
+   "liquidation_cascade": 0.0,
+   "event_driven": 0.26,
+   "systemic": 0.07,
+   "unclear": 0.4
+  },
+  "date": "2026-12-18"
+ },
+ "RLUSDUSDT": {
+  "family": "unclear",
+  "flavor": 0.72,
+  "probs": {
+   "noise": 0.28,
+   "liquidation_cascade": 0.0,
+   "event_driven": 0.0,
+   "systemic": 0.06,
+   "unclear": 0.66
   },
   "date": "2026-12-18"
  },
  "BTCUSDT": {
   "family": "systemic",
-  "flavor": 0.99,
+  "flavor": 0.96,
   "probs": {
-   "noise": 0.01,
+   "noise": 0.04,
    "liquidation_cascade": 0.0,
-   "event_driven": 0.14,
-   "systemic": 0.83,
-   "unclear": 0.02
+   "event_driven": 0.29,
+   "systemic": 0.6,
+   "unclear": 0.07
+  },
+  "date": "2026-12-18"
+ },
+ "ZECUSDT": {
+  "family": "systemic",
+  "flavor": 0.88,
+  "probs": {
+   "noise": 0.12,
+   "liquidation_cascade": 0.02,
+   "event_driven": 0.0,
+   "systemic": 0.64,
+   "unclear": 0.22
   },
   "date": "2026-12-18"
  },
  "HYPEUSDT": {
-  "family": "systemic",
-  "flavor": 0.76,
+  "family": "noise",
+  "flavor": 0.55,
   "probs": {
-   "noise": 0.24,
-   "liquidation_cascade": 0.0,
+   "noise": 0.45,
+   "liquidation_cascade": 0.15,
    "event_driven": 0.0,
-   "systemic": 0.59,
-   "unclear": 0.17
+   "systemic": 0.08,
+   "unclear": 0.32
+  },
+  "date": "2026-12-18"
+ },
+ "NOTUSDT": {
+  "family": "liquidation_cascade",
+  "flavor": 0.92,
+  "probs": {
+   "noise": 0.08,
+   "liquidation_cascade": 0.84,
+   "event_driven": 0.0,
+   "systemic": 0.01,
+   "unclear": 0.07
   },
   "date": "2026-12-18"
  }

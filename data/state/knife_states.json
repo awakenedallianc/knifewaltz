@@ -799,8 +799,8 @@
   "events": []
  },
  "CL_F": {
-  "state": "STABILIZING",
-  "since": "2026-12-16",
+  "state": "CATCH",
+  "since": "2026-12-18",
   "events": [
    {
     "d": "2026-12-16",
@@ -813,8 +813,17 @@
     "from": "KNIFE_FALLING",
     "to": "STABILIZING",
     "note": "checklist 1/5"
+   },
+   {
+    "d": "2026-12-18",
+    "from": "STABILIZING",
+    "to": "CATCH",
+    "note": "checklist 3/5"
    }
-  ]
+  ],
+  "catch_ref_price": 80.63999938964844,
+  "catch_day_low": 80.31,
+  "expires": "2027-01-03"
  },
  "GC_F": {
   "state": "CATCH",
@@ -1405,8 +1414,8 @@
   "cooldown_until": "2026-12-27"
  },
  "HO_F": {
-  "state": "STABILIZING",
-  "since": "2026-12-17",
+  "state": "CATCH",
+  "since": "2026-12-18",
   "events": [
    {
     "d": "2026-11-24",
@@ -1443,11 +1452,17 @@
     "from": "KNIFE_FALLING",
     "to": "STABILIZING",
     "note": "checklist 2/5"
+   },
+   {
+    "d": "2026-12-18",
+    "from": "STABILIZING",
+    "to": "CATCH",
+    "note": "checklist 3/5"
    }
   ],
-  "catch_ref_price": 3.7144999504089355,
-  "catch_day_low": 3.673,
-  "expires": "2026-12-15",
+  "catch_ref_price": 3.354099988937378,
+  "catch_day_low": 3.3352,
+  "expires": "2027-01-03",
   "cooldown_until": "2026-12-17"
  },
  "OJ_F": {
@@ -3981,7 +3996,7 @@
   "expires": "2027-01-02"
  },
  "CRWV": {
-  "state": "CATCH",
+  "state": "NORMAL",
   "since": "2026-12-18",
   "events": [
    {
@@ -4001,11 +4016,18 @@
     "from": "STABILIZING",
     "to": "CATCH",
     "note": "checklist 3/5"
+   },
+   {
+    "d": "2026-12-18",
+    "from": "CATCH",
+    "to": "NORMAL",
+    "note": "跌破接刀日低点（X-STOP）"
    }
   ],
   "catch_ref_price": 51.15700149536133,
   "catch_day_low": 49.945,
-  "expires": "2027-01-03"
+  "expires": "2027-01-03",
+  "cooldown_until": "2027-01-03"
  },
  "RKLB": {
   "state": "NORMAL",
