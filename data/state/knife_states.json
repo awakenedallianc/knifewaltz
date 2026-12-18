@@ -3456,8 +3456,8 @@
   "cooldown_until": "2026-12-03"
  },
  "INTC": {
-  "state": "STABILIZING",
-  "since": "2026-12-16",
+  "state": "CATCH",
+  "since": "2026-12-18",
   "events": [
    {
     "d": "2026-10-31",
@@ -3494,11 +3494,17 @@
     "from": "KNIFE_FALLING",
     "to": "STABILIZING",
     "note": "checklist 1/5"
+   },
+   {
+    "d": "2026-12-18",
+    "from": "STABILIZING",
+    "to": "CATCH",
+    "note": "checklist 3/5"
    }
   ],
-  "catch_ref_price": 57.4109992980957,
-  "catch_day_low": 56.8501,
-  "expires": "2026-11-27",
+  "catch_ref_price": 57.7599983215332,
+  "catch_day_low": 55.8,
+  "expires": "2027-01-03",
   "cooldown_until": "2026-12-03"
  },
  "SNDK": {
