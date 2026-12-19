@@ -1426,8 +1426,8 @@
   "cooldown_until": "2026-12-27"
  },
  "HO_F": {
-  "state": "CATCH",
-  "since": "2026-12-18",
+  "state": "NORMAL",
+  "since": "2026-12-19",
   "events": [
    {
     "d": "2026-11-24",
@@ -1470,12 +1470,18 @@
     "from": "STABILIZING",
     "to": "CATCH",
     "note": "checklist 3/5"
+   },
+   {
+    "d": "2026-12-19",
+    "from": "CATCH",
+    "to": "NORMAL",
+    "note": "跌破接刀日低点（X-STOP）"
    }
   ],
   "catch_ref_price": 3.354099988937378,
   "catch_day_low": 3.3352,
   "expires": "2027-01-03",
-  "cooldown_until": "2026-12-17"
+  "cooldown_until": "2027-01-04"
  },
  "OJ_F": {
   "state": "STABILIZING",
