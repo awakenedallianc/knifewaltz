@@ -159,8 +159,8 @@
   "events": []
  },
  "GLD": {
-  "state": "CATCH",
-  "since": "2026-12-02",
+  "state": "NORMAL",
+  "since": "2026-12-19",
   "events": [
    {
     "d": "2026-11-20",
@@ -191,6 +191,12 @@
     "from": "STABILIZING",
     "to": "CATCH",
     "note": "checklist 3/5"
+   },
+   {
+    "d": "2026-12-19",
+    "from": "CATCH",
+    "to": "NORMAL",
+    "note": "接刀窗过期未确认"
    }
   ],
   "catch_ref_price": 330.6199951171875,
@@ -826,8 +832,8 @@
   "expires": "2027-01-03"
  },
  "GC_F": {
-  "state": "CATCH",
-  "since": "2026-12-02",
+  "state": "NORMAL",
+  "since": "2026-12-19",
   "events": [
    {
     "d": "2026-11-20",
@@ -846,6 +852,12 @@
     "from": "STABILIZING",
     "to": "CATCH",
     "note": "checklist 3/5"
+   },
+   {
+    "d": "2026-12-19",
+    "from": "CATCH",
+    "to": "NORMAL",
+    "note": "接刀窗过期未确认"
    }
   ],
   "catch_ref_price": 3650.800048828125,
@@ -2433,8 +2445,8 @@
   "expires": "2027-01-03"
  },
  "LX": {
-  "state": "CATCH",
-  "since": "2026-12-02",
+  "state": "NORMAL",
+  "since": "2026-12-19",
   "events": [
    {
     "d": "2026-11-17",
@@ -2465,6 +2477,12 @@
     "from": "STABILIZING",
     "to": "CATCH",
     "note": "checklist 3/5"
+   },
+   {
+    "d": "2026-12-19",
+    "from": "CATCH",
+    "to": "NORMAL",
+    "note": "接刀窗过期未确认"
    }
   ],
   "catch_ref_price": 0.5370000004768372,
@@ -2721,8 +2739,8 @@
   "cooldown_until": "2026-12-21"
  },
  "1024_HK": {
-  "state": "CATCH",
-  "since": "2026-12-02",
+  "state": "NORMAL",
+  "since": "2026-12-19",
   "events": [
    {
     "d": "2026-11-19",
@@ -2741,6 +2759,12 @@
     "from": "STABILIZING",
     "to": "CATCH",
     "note": "checklist 3/5"
+   },
+   {
+    "d": "2026-12-19",
+    "from": "CATCH",
+    "to": "NORMAL",
+    "note": "接刀窗过期未确认"
    }
   ],
   "catch_ref_price": 20.719999313354492,
