@@ -2360,8 +2360,8 @@
   "events": []
  },
  "QFIN": {
-  "state": "CATCH",
-  "since": "2026-12-03",
+  "state": "NORMAL",
+  "since": "2026-12-20",
   "events": [
    {
     "d": "2026-09-29",
@@ -2416,6 +2416,12 @@
     "from": "STABILIZING",
     "to": "CATCH",
     "note": "checklist 3/5"
+   },
+   {
+    "d": "2026-12-20",
+    "from": "CATCH",
+    "to": "NORMAL",
+    "note": "接刀窗过期未确认"
    }
   ],
   "catch_ref_price": 4.855000019073486,
