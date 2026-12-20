@@ -1,13 +1,25 @@
 {
- "SOLUSDT": {
-  "family": "systemic",
-  "flavor": 0.96,
+ "ZECUSDT": {
+  "family": "noise",
+  "flavor": 0.44,
   "probs": {
-   "noise": 0.04,
+   "noise": 0.56,
    "liquidation_cascade": 0.0,
    "event_driven": 0.0,
-   "systemic": 0.82,
-   "unclear": 0.14
+   "systemic": 0.05,
+   "unclear": 0.39
+  },
+  "date": "2026-12-20"
+ },
+ "SOLUSDT": {
+  "family": "systemic",
+  "flavor": 0.98,
+  "probs": {
+   "noise": 0.02,
+   "liquidation_cascade": 0.0,
+   "event_driven": 0.0,
+   "systemic": 0.87,
+   "unclear": 0.11
   },
   "date": "2026-12-20"
  },
@@ -17,9 +29,9 @@
   "probs": {
    "noise": 0.01,
    "liquidation_cascade": 0.0,
-   "event_driven": 0.23,
-   "systemic": 0.73,
-   "unclear": 0.03
+   "event_driven": 0.2,
+   "systemic": 0.77,
+   "unclear": 0.02
   },
   "date": "2026-12-20"
  },
@@ -29,8 +41,8 @@
   "probs": {
    "noise": 0.0,
    "liquidation_cascade": 0.0,
-   "event_driven": 0.11,
-   "systemic": 0.88,
+   "event_driven": 0.13,
+   "systemic": 0.86,
    "unclear": 0.01
   },
   "date": "2026-12-20"
@@ -40,21 +52,21 @@
   "flavor": 0.93,
   "probs": {
    "noise": 0.07,
-   "liquidation_cascade": 0.33,
-   "event_driven": 0.54,
-   "systemic": 0.03,
-   "unclear": 0.03
+   "liquidation_cascade": 0.41,
+   "event_driven": 0.46,
+   "systemic": 0.02,
+   "unclear": 0.04
   },
   "date": "2026-12-20"
  },
- "BTWUSDT": {
+ "MMTUSDT": {
   "family": "liquidation_cascade",
-  "flavor": 0.7,
+  "flavor": 0.71,
   "probs": {
-   "noise": 0.3,
-   "liquidation_cascade": 0.41,
+   "noise": 0.29,
+   "liquidation_cascade": 0.48,
    "event_driven": 0.01,
-   "systemic": 0.12,
+   "systemic": 0.06,
    "unclear": 0.16
   },
   "date": "2026-12-20"
