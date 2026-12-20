@@ -1,14 +1,14 @@
 {
- "week_of": "2026-12-13",
- "generated_at": "2026-12-13T22:03:34+07:00",
+ "week_of": "2026-12-20",
+ "generated_at": "2026-12-20T14:07:30+07:00",
  "new_signals": [
   {
-   "kind": "S-CATCH",
-   "symbol": "BTC-USD",
-   "date": "2026-12-08",
-   "score": 54,
-   "tier_time": "-",
-   "fwd5_pct": 1.48,
+   "kind": "S-FALL",
+   "symbol": "CRWV",
+   "date": "2026-12-15",
+   "score": 60,
+   "tier_time": "B",
+   "fwd5_pct": null,
    "fwd20_pct": null,
    "fwd60_pct": null,
    "atier_pct": null,
@@ -17,22 +17,9 @@
   },
   {
    "kind": "S-CATCH",
-   "symbol": "ETH-USD",
-   "date": "2026-12-08",
-   "score": 51,
-   "tier_time": "-",
-   "fwd5_pct": 3.73,
-   "fwd20_pct": null,
-   "fwd60_pct": null,
-   "atier_pct": null,
-   "atier_exit": null,
-   "settled": false
-  },
-  {
-   "kind": "S-CATCH",
-   "symbol": "WB",
-   "date": "2026-12-09",
-   "score": 49,
+   "symbol": "DIDIY",
+   "date": "2026-12-17",
+   "score": 44,
    "tier_time": "-",
    "fwd5_pct": null,
    "fwd20_pct": null,
@@ -42,9 +29,9 @@
    "settled": false
   },
   {
-   "kind": "S-FALL",
-   "symbol": "ALAB",
-   "date": "2026-12-09",
+   "kind": "S-CATCH",
+   "symbol": "NBIS",
+   "date": "2026-12-17",
    "score": 57,
    "tier_time": "B",
    "fwd5_pct": null,
@@ -55,11 +42,11 @@
    "settled": false
   },
   {
-   "kind": "G-FLIP-BACK",
-   "symbol": "_GSPC",
-   "date": "2026-12-11",
-   "score": null,
-   "tier_time": null,
+   "kind": "S-FALL",
+   "symbol": "COIN",
+   "date": "2026-12-17",
+   "score": 59,
+   "tier_time": "B",
    "fwd5_pct": null,
    "fwd20_pct": null,
    "fwd60_pct": null,
@@ -69,36 +56,75 @@
   },
   {
    "kind": "S-FALL",
-   "symbol": "FIS",
-   "date": "2026-12-11",
-   "score": 29,
-   "tier_time": "B",
-   "fwd5_pct": null,
-   "fwd20_pct": null,
-   "fwd60_pct": null,
-   "atier_pct": null,
-   "atier_exit": null,
-   "settled": false
-  },
-  {
-   "kind": "S-CATCH",
-   "symbol": "FIS",
-   "date": "2026-12-12",
-   "score": 63,
-   "tier_time": "B",
-   "fwd5_pct": null,
-   "fwd20_pct": null,
-   "fwd60_pct": null,
-   "atier_pct": null,
-   "atier_exit": null,
-   "settled": false
-  },
-  {
-   "kind": "S-CATCH",
-   "symbol": "NOAH",
-   "date": "2026-12-12",
-   "score": 52,
+   "symbol": "HO_F",
+   "date": "2026-12-17",
+   "score": 42,
    "tier_time": "-",
+   "fwd5_pct": null,
+   "fwd20_pct": null,
+   "fwd60_pct": null,
+   "atier_pct": null,
+   "atier_exit": null,
+   "settled": false
+  },
+  {
+   "kind": "S-CATCH",
+   "symbol": "CL_F",
+   "date": "2026-12-18",
+   "score": 36,
+   "tier_time": "-",
+   "fwd5_pct": null,
+   "fwd20_pct": null,
+   "fwd60_pct": null,
+   "atier_pct": null,
+   "atier_exit": null,
+   "settled": false
+  },
+  {
+   "kind": "S-CATCH",
+   "symbol": "CRWV",
+   "date": "2026-12-18",
+   "score": 53,
+   "tier_time": "B",
+   "fwd5_pct": null,
+   "fwd20_pct": null,
+   "fwd60_pct": null,
+   "atier_pct": null,
+   "atier_exit": null,
+   "settled": false
+  },
+  {
+   "kind": "S-CATCH",
+   "symbol": "FINV",
+   "date": "2026-12-18",
+   "score": 46,
+   "tier_time": "-",
+   "fwd5_pct": null,
+   "fwd20_pct": null,
+   "fwd60_pct": null,
+   "atier_pct": null,
+   "atier_exit": null,
+   "settled": false
+  },
+  {
+   "kind": "S-CATCH",
+   "symbol": "HO_F",
+   "date": "2026-12-18",
+   "score": 40,
+   "tier_time": "-",
+   "fwd5_pct": null,
+   "fwd20_pct": null,
+   "fwd60_pct": null,
+   "atier_pct": null,
+   "atier_exit": null,
+   "settled": false
+  },
+  {
+   "kind": "S-CATCH",
+   "symbol": "INTC",
+   "date": "2026-12-18",
+   "score": 51,
+   "tier_time": "DEAD_ZONE",
    "fwd5_pct": null,
    "fwd20_pct": null,
    "fwd60_pct": null,
@@ -107,8 +133,130 @@
    "settled": false
   }
  ],
- "settled": [],
- "worst_of_week": null,
+ "settled": [
+  {
+   "kind": "S-FALL",
+   "symbol": "0881_HK",
+   "date": "2026-09-22",
+   "score": 60,
+   "tier_time": "B",
+   "fwd5_pct": -6.81,
+   "fwd20_pct": -23.0,
+   "fwd60_pct": -50.77,
+   "atier_pct": -1.19,
+   "atier_exit": "X-STOP@3日",
+   "settled": true
+  },
+  {
+   "kind": "S-FALL",
+   "symbol": "URA",
+   "date": "2026-09-23",
+   "score": 41,
+   "tier_time": "DEAD_ZONE",
+   "fwd5_pct": -4.32,
+   "fwd20_pct": -15.23,
+   "fwd60_pct": -29.89,
+   "atier_pct": -2.69,
+   "atier_exit": "X-STOP@1日",
+   "settled": true
+  },
+  {
+   "kind": "S-CATCH",
+   "symbol": "URA",
+   "date": "2026-09-24",
+   "score": 42,
+   "tier_time": "DEAD_ZONE",
+   "fwd5_pct": -2.94,
+   "fwd20_pct": -15.88,
+   "fwd60_pct": -26.09,
+   "atier_pct": -1.79,
+   "atier_exit": "X-STOP@2日",
+   "settled": true
+  }
+ ],
+ "worst_of_week": {
+  "snapshot_id": "S-FALL:URA:2026-09-23",
+  "kind": "S-FALL",
+  "symbol": "URA",
+  "date": "2026-09-23",
+  "result_pct": -2.69,
+  "realized": {
+   "fwd5_pct": -4.32,
+   "fwd20_pct": -15.23,
+   "mae20_pct": -18.29,
+   "atier": {
+    "pnl_pct": -2.69,
+    "exit": "X-STOP@1日",
+    "exit_bar": 1
+   },
+   "fwd60_pct": -29.89,
+   "settled_at": "2026-12-18"
+  },
+  "features_echo": {
+   "dd52w": -31.37,
+   "dd250": -31.37,
+   "ret10": -10.69,
+   "rsi14": 44.5,
+   "vol_ratio": 0.21,
+   "close_pos": 0.35,
+   "falling": true,
+   "capitulation": false,
+   "hammer": false,
+   "checklist": {
+    "reversal_day": false,
+    "no_new_low_3d": true,
+    "vol_compress": true,
+    "gate_ok": true,
+    "rsi_divergence": false
+   },
+   "checklist_n": 3,
+   "tier_time": "DEAD_ZONE",
+   "days_from_peak": 163,
+   "stop_price": 42.108,
+   "last_date": "2026-09-23",
+   "cls": "commodity",
+   "tier": "T1",
+   "state": "KNIFE_FALLING",
+   "score_parts": {
+    "fall_40": 9.1,
+    "capitulation_20": 0.0,
+    "checklist_20": 12.0,
+    "gate_20": 20.0
+   }
+  },
+  "market_at_trigger": {
+   "blade_index": 5,
+   "gate_state": "GREEN",
+   "vix": 14.649999618530273,
+   "vix_ratio": 0.8207282524060108
+  },
+  "counterfactuals": [
+   {
+    "candidate": "checklist>=4",
+    "would_trigger": false,
+    "note": "当时 checklist 3/5"
+   },
+   {
+    "candidate": "gate_ok限FLIP_BACK",
+    "checklist_n_cf": 2,
+    "would_trigger": false,
+    "note": "当时闸门 GREEN"
+   },
+   {
+    "candidate": "vol_climax_ratio=4.0",
+    "capitulation_cf": false,
+    "score_delta": 0.0,
+    "note": "当时量比 0.21"
+   },
+   {
+    "candidate": "X-STOP上移2%",
+    "cf_pnl_pct": -3.68,
+    "orig_pnl_pct": -2.69,
+    "cf_exit": "X-STOP@1日"
+   }
+  ],
+  "footnote": "反事实仅作归因展示，永不作为换参依据（RL-9）；换参只走季度 walk-forward"
+ },
  "jev_summary": {
   "J1": {
    "n": 0,
@@ -117,15 +265,15 @@
    "note": "收集中 0/30"
   },
   "J2": {
-   "n": 7558,
-   "brier": 0.2104,
-   "baseline": 0.1739,
+   "n": 8241,
+   "brier": 0.207,
+   "baseline": 0.1698,
    "note": null
   },
   "J3": {
-   "n": 2593,
-   "brier": 0.1758,
-   "baseline": 0.0353,
+   "n": 2856,
+   "brier": 0.1692,
+   "baseline": 0.0322,
    "note": null
   },
   "J4": {
@@ -135,19 +283,19 @@
    "note": "收集中 0/30"
   },
   "J5": {
-   "n": 1584,
-   "brier": 0.7018,
-   "baseline": 0.0558,
+   "n": 1662,
+   "brier": 0.7047,
+   "baseline": 0.055,
    "note": null
   }
  },
  "calibration_delta": {
   "brier": {
    "J1": null,
-   "J2": -0.0042,
-   "J3": 0.0109,
+   "J2": -0.0034,
+   "J3": -0.0066,
    "J4": null,
-   "J5": 0.0043
+   "J5": 0.0029
   },
   "note": "对上一期复盘的 Brier 变化；任一侧未成样（n<30）则 null"
  },
@@ -168,7 +316,7 @@
    "id": "RL-3",
    "rule": "快照不可篡改：snapshots append-only，settle 只填 realized/settled；feat",
    "pass": true,
-   "detail": "features_sha 复核 240 条"
+   "detail": "features_sha 复核 250 条"
   },
   {
    "id": "RL-4",
@@ -198,7 +346,7 @@
    "id": "RL-8",
    "rule": "台账与快照永不删除：标的移出监控池后其历史快照仍参与统计（防幸存者偏差）；退市标的结算用最后可得价并标注",
    "pass": true,
-   "detail": "快照全量 240 条（上期 232）"
+   "detail": "快照全量 250 条（上期 240）"
   },
   {
    "id": "RL-9",
@@ -234,7 +382,7 @@
  "red_lines_pass": false,
  "params": {
   "registry_version": "v1.2-preregistered",
-  "asof": "2026-12-13",
+  "asof": "2026-12-20",
   "rows": [
    {
     "param": "vix_gate.primary",
@@ -922,7 +1070,7 @@
   "attribution_counts": {},
   "note": "GRANTED 与 CANDIDATE 分列；假想回放（hypothetical）永不入内（SR-3）"
  },
- "snapshots_total": 240,
+ "snapshots_total": 250,
  "footnotes": [
   "反事实归因不作换参依据（RL-9）；换参唯一通道 = 季度 walk-forward + params_history 留痕",
   "n<30 一律只显示『收集中』，不显示命中率与 Brier（RL-4）",

@@ -29,7 +29,7 @@
  },
  "PODD": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.0,
   "date": "2026-12-20",
   "clear_streak": 0,
   "top_headline": "PODD271217C00105000 Interactive Stock Chart | PODD Dec 2027 105.000 call Stock - Yahoo Finance"
@@ -148,7 +148,7 @@
  },
  "PL_F": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.0,
   "date": "2026-12-20",
   "clear_streak": 0,
   "top_headline": "NYMEX: Precious Metals Prices - 18-12-26 - Armenpress"
@@ -246,7 +246,7 @@
  },
  "TCOM": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.02,
   "date": "2026-12-20",
   "clear_streak": 0,
   "top_headline": "Kaplan Fox Encourages Trip.com Group Limited (NASDAQ: TCOM) Investors With Significant Losses to Contact the Firm Before January 25, 2027 - NewMediaWire"
@@ -393,7 +393,7 @@
  },
  "FIS": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.0,
   "date": "2026-12-20",
   "clear_streak": 0,
   "top_headline": "FIS Alpine Skiing World Cup: Men's Slalom Run 2 - Alta Badia - CBC"
@@ -743,7 +743,7 @@
  },
  "BTC-USD": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.02,
   "date": "2026-12-20",
   "clear_streak": 0,
   "top_headline": "Texas adopts new power grid fees for Bitcoin miners, AI data centers"
