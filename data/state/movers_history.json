@@ -1,52 +1,5 @@
 {
  "days": {
-  "2026-11-22": [
-   {
-    "date": "2026-11-22",
-    "sym": "ZECUSDT",
-    "last": 791.98,
-    "pct24": 7.84,
-    "quote_vol": 54425563.0,
-    "funding": null,
-    "source": "okx"
-   },
-   {
-    "date": "2026-11-22",
-    "sym": "XRPUSDT",
-    "last": 0.9246,
-    "pct24": 3.958,
-    "quote_vol": 30146180.0,
-    "funding": 6.49754057289e-05,
-    "source": "okx"
-   },
-   {
-    "date": "2026-11-22",
-    "sym": "SOLUSDT",
-    "last": 69.78,
-    "pct24": 3.347,
-    "quote_vol": 58712064.0,
-    "funding": 3.07803535421e-05,
-    "source": "okx"
-   },
-   {
-    "date": "2026-11-22",
-    "sym": "ETHUSDT",
-    "last": 1684.11,
-    "pct24": 3.206,
-    "quote_vol": 231336690.0,
-    "funding": -3.39352778654e-05,
-    "source": "okx"
-   },
-   {
-    "date": "2026-11-22",
-    "sym": "BTCUSDT",
-    "last": 59727.1,
-    "pct24": 3.023,
-    "quote_vol": 572774541.0,
-    "funding": 3.73659692528e-05,
-    "source": "okx"
-   }
-  ],
   "2026-11-23": [
    {
     "date": "2026-11-23",
@@ -2138,7 +2091,54 @@
     "funding": -0.0014226179684446,
     "source": "okx"
    }
+  ],
+  "2026-12-22": [
+   {
+    "date": "2026-12-22",
+    "sym": "BTCUSDT",
+    "last": 44600.1,
+    "pct24": -4.772,
+    "quote_vol": 367817781.0,
+    "funding": 4.89397516652e-05,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-22",
+    "sym": "ETHUSDT",
+    "last": 1464.44,
+    "pct24": -5.702,
+    "quote_vol": 174956123.0,
+    "funding": -7.5339335775e-06,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-22",
+    "sym": "SOLUSDT",
+    "last": 56.85,
+    "pct24": -5.893,
+    "quote_vol": 39655233.0,
+    "funding": 6.29000262735e-05,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-22",
+    "sym": "ZECUSDT",
+    "last": 615.55,
+    "pct24": -9.092,
+    "quote_vol": 20104463.0,
+    "funding": -9.55714881136e-05,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-22",
+    "sym": "BTWUSDT",
+    "last": 1.621,
+    "pct24": -15.14,
+    "quote_vol": 308522362.0,
+    "funding": -0.0010505407118444,
+    "source": "okx"
+   }
   ]
  },
- "updated": "2026-12-21T09:34:39+07:00"
+ "updated": "2026-12-22T03:28:54+07:00"
 }

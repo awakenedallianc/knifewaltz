@@ -1772,5 +1772,29 @@
   "tier_time": "DEAD_ZONE",
   "status": "open",
   "snapshot_ref": "S-CATCH:INTC:2026-12-18"
+ },
+ {
+  "kind": "live",
+  "signal": "S-CATCH",
+  "symbol": "COIN",
+  "date": "2026-12-22",
+  "entry": 97.83699798583984,
+  "stop": 92.4301,
+  "score": 52,
+  "tier_time": "B",
+  "status": "open",
+  "snapshot_ref": "S-CATCH:COIN:2026-12-22"
+ },
+ {
+  "kind": "live",
+  "signal": "S-CATCH",
+  "symbol": "USO",
+  "date": "2026-12-22",
+  "entry": 137.8800048828125,
+  "stop": 136.66,
+  "score": 32,
+  "tier_time": "-",
+  "status": "open",
+  "snapshot_ref": "S-CATCH:USO:2026-12-22"
  }
 ]
