@@ -1,21 +1,21 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "source": "yahoo-screener",
  "promoted": [
   {
-   "symbol": "VKTX",
-   "key": "VKTX",
-   "name": "Viking Therapeutics, Inc.",
+   "symbol": "AXTI",
+   "key": "AXTI",
+   "name": "AXT Inc",
    "cls": "equity",
-   "pct_day": -27.72,
-   "mcap": 19172812800,
-   "dd52w": -33.47,
-   "ret10": -12.49,
-   "vol_ratio": 3.71,
-   "days_from_peak": 117,
-   "px": 28.030000686645508,
-   "asof": "2026-12-21",
-   "bars": 251
+   "pct_day": -16.02,
+   "mcap": 773238358016,
+   "dd52w": -75.73,
+   "ret10": 2.46,
+   "vol_ratio": 0.79,
+   "days_from_peak": 147,
+   "px": 34.18000030517578,
+   "asof": "2026-12-22",
+   "bars": 252
   }
  ],
  "degraded_reason": null
