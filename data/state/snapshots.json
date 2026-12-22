@@ -474,9 +474,11 @@
     "pnl_pct": -8.1,
     "exit": "X-STOP@2日",
     "exit_bar": 2
-   }
+   },
+   "fwd60_pct": -50.17,
+   "settled_at": "2026-12-22"
   },
-  "settled": false,
+  "settled": true,
   "stier": {
    "rules_version": "s1",
    "admitted": false,

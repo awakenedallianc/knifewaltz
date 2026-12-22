@@ -22,7 +22,7 @@
  },
  "NG_F": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-12-22",
   "clear_streak": 0,
   "top_headline": "US Natgas Prices Climb 4% as LNG Export Flows Hit One-Month High - EnergyNow.com"
@@ -162,7 +162,7 @@
  },
  "URA": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-12-22",
   "clear_streak": 0,
   "top_headline": "\"Ura\" case/ GJKKO sentences lawyer to imprisonment - www.cna.al"
@@ -218,7 +218,7 @@
  },
  "BILI": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-12-22",
   "clear_streak": 0,
   "top_headline": "Bilibili: Rui Chen Sells $31 Million In Stock - Benzinga"
@@ -281,7 +281,7 @@
  },
  "BIDU": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.02,
   "date": "2026-12-22",
   "clear_streak": 0,
   "top_headline": "Baidu: Its Market Cap Barely Covers The Net Cash, Let Alone The Business (NASDAQ:BIDU) - Seeking Alpha"
@@ -400,7 +400,7 @@
  },
  "CTVA": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.0,
   "date": "2026-12-22",
   "clear_streak": 0,
   "top_headline": "Mission Produce's Prepared Foods Business: A New Profit Growth Engine?"
@@ -659,7 +659,7 @@
  },
  "ETH-USD": {
   "veto": false,
-  "p": 0.02,
+  "p": 0.0,
   "date": "2026-12-22",
   "clear_streak": 0,
   "top_headline": "Aave enables USAT borrowing on V3 and V4 markets on Ethereum - Crypto Briefing"
@@ -743,7 +743,7 @@
  },
  "BTC-USD": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.02,
   "date": "2026-12-22",
   "clear_streak": 0,
   "top_headline": "Bitcoin falls toward $45K as Iran vows to break US naval blockade"
