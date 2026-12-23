@@ -1,22 +1,6 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "source": "yahoo-screener",
- "promoted": [
-  {
-   "symbol": "AXTI",
-   "key": "AXTI",
-   "name": "AXT Inc",
-   "cls": "equity",
-   "pct_day": -15.04,
-   "mcap": 7496258560,
-   "dd52w": -71.1,
-   "ret10": 20.7,
-   "vol_ratio": 0.76,
-   "days_from_peak": 146,
-   "px": 40.70000076293945,
-   "asof": "2026-12-21",
-   "bars": 250
-  }
- ],
+ "promoted": [],
  "degraded_reason": null
 }

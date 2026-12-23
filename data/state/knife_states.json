@@ -932,8 +932,8 @@
   "cooldown_until": "2027-01-01"
  },
  "NG_F": {
-  "state": "NORMAL",
-  "since": "2026-11-04",
+  "state": "KNIFE_FALLING",
+  "since": "2026-12-24",
   "events": [
    {
     "d": "2026-10-22",
@@ -958,6 +958,12 @@
     "from": "CATCH",
     "to": "NORMAL",
     "note": "跌破接刀日低点（X-STOP）"
+   },
+   {
+    "d": "2026-12-24",
+    "from": "NORMAL",
+    "to": "KNIFE_FALLING",
+    "note": "刀落：dd52 -57.55% / 10日 -13.19%"
    }
   ],
   "catch_ref_price": 2.880000114440918,

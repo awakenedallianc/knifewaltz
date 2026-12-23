@@ -57,9 +57,11 @@
     "pnl_pct": -0.83,
     "exit": "X-STOP@8日",
     "exit_bar": 8
-   }
+   },
+   "fwd60_pct": -24.72,
+   "settled_at": "2026-12-24"
   },
-  "settled": false
+  "settled": true
  },
  {
   "id": "S-FALL:KC_F:2026-09-21",
@@ -132,9 +134,11 @@
     "pnl_pct": -1.48,
     "exit": "X-STOP@1日",
     "exit_bar": 1
-   }
+   },
+   "fwd60_pct": 8.15,
+   "settled_at": "2026-12-24"
   },
-  "settled": false
+  "settled": true
  },
  {
   "id": "S-FALL:0881_HK:2026-09-22",
@@ -1185,9 +1189,11 @@
     "pnl_pct": -0.89,
     "exit": "X-STOP@1日",
     "exit_bar": 1
-   }
+   },
+   "fwd60_pct": 7.39,
+   "settled_at": "2026-12-24"
   },
-  "settled": false
+  "settled": true
  },
  {
   "id": "S-CATCH:CSGP:2026-09-30",
@@ -13016,7 +13022,14 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "b623b4d5dc58477e",
   "realized": {
-   "fwd5_pct": 3.03
+   "fwd5_pct": 3.03,
+   "fwd20_pct": 0.98,
+   "mae20_pct": -9.09,
+   "atier": {
+    "pnl_pct": -4.91,
+    "exit": "X-STOP@11日",
+    "exit_bar": 11
+   }
   },
   "settled": false
  },
@@ -21705,5 +21718,71 @@
     "grade": "线索"
    }
   }
+ },
+ {
+  "id": "S-FALL:NG_F:2026-12-24",
+  "kind": "S-FALL",
+  "symbol": "NG_F",
+  "date": "2026-12-24",
+  "trigger_px": 3.1670000553131104,
+  "stop_price": 3.135,
+  "features": {
+   "dd52w": -57.55,
+   "dd250": -57.55,
+   "ret10": -13.19,
+   "rsi14": 35.8,
+   "vol_ratio": 0.35,
+   "close_pos": 0.4,
+   "falling": true,
+   "capitulation": false,
+   "hammer": false,
+   "checklist": {
+    "reversal_day": false,
+    "no_new_low_3d": false,
+    "vol_compress": false,
+    "gate_ok": true,
+    "rsi_divergence": false
+   },
+   "checklist_n": 1,
+   "tier_time": "-",
+   "days_from_peak": 954,
+   "stop_price": 3.135,
+   "last_date": "2026-12-23",
+   "cls": "futures",
+   "tier": "T1F",
+   "state": "KNIFE_FALLING",
+   "score_parts": {
+    "fall_40": 23.3,
+    "capitulation_20": 0.0,
+    "checklist_20": 4.0,
+    "gate_20": 20.0
+   }
+  },
+  "score": 47,
+  "market": {
+   "blade_index": 9,
+   "gate_state": "GREEN",
+   "vix": 16.200000762939453,
+   "vix_ratio": 0.8290685774772006
+  },
+  "jev": {
+   "family": "B_fundamental_repricing",
+   "p_terminal": 0.0,
+   "conf": 0.45,
+   "veto": false,
+   "warn": false,
+   "news_heat": 0.38,
+   "catch_prior": null,
+   "outcome_defs": {
+    "p_terminal": "180 日内 X-EVENT 或较 veto 日再跌 90%",
+    "heat": "|5 日前向收益|>=2×ATR14%",
+    "catch_prior": "该笔 CATCH 按 A 档退出规则胜负"
+   }
+  },
+  "params_version": "v1.2-preregistered",
+  "engine_sha": "69e75ef468979668",
+  "features_sha": "2fd8b0aa28d2747f",
+  "realized": {},
+  "settled": false
  }
 ]
