@@ -2104,50 +2104,86 @@
   "2026-12-23": [
    {
     "date": "2026-12-23",
+    "sym": "ZECUSDT",
+    "last": 717.48,
+    "pct24": 15.592,
+    "quote_vol": 102726168.0,
+    "funding": null,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-23",
     "sym": "BTCUSDT",
-    "last": 45020.1,
-    "pct24": 0.439,
-    "quote_vol": 330747374.0,
-    "funding": 6.09690601479e-05,
+    "last": 47125.1,
+    "pct24": 3.244,
+    "quote_vol": 621607706.0,
+    "funding": 0.0001,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-23",
+    "sym": "DOGEUSDT",
+    "last": 0.04936,
+    "pct24": 2.833,
+    "quote_vol": 22434060.0,
+    "funding": null,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-23",
+    "sym": "HYPEUSDT",
+    "last": 66.371,
+    "pct24": 1.668,
+    "quote_vol": 28083723.0,
+    "funding": null,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-23",
+    "sym": "XRPUSDT",
+    "last": 0.763,
+    "pct24": 0.966,
+    "quote_vol": 28724821.0,
+    "funding": null,
     "source": "okx"
    },
    {
     "date": "2026-12-23",
     "sym": "SOLUSDT",
-    "last": 56.97,
-    "pct24": -0.715,
-    "quote_vol": 49172447.0,
-    "funding": 3.5199588167e-06,
+    "last": 58.48,
+    "pct24": 0.897,
+    "quote_vol": 73386118.0,
+    "funding": 0.0001,
     "source": "okx"
    },
    {
     "date": "2026-12-23",
     "sym": "ETHUSDT",
-    "last": 1461.0,
-    "pct24": -1.283,
-    "quote_vol": 147384972.0,
-    "funding": 9.1659242744e-06,
-    "source": "okx"
-   },
-   {
-    "date": "2026-12-23",
-    "sym": "ZECUSDT",
-    "last": 591.52,
-    "pct24": -4.964,
-    "quote_vol": 28906521.0,
-    "funding": -0.0001178977512965,
+    "last": 1518.67,
+    "pct24": 0.813,
+    "quote_vol": 217144384.0,
+    "funding": 9.38653730902e-05,
     "source": "okx"
    },
    {
     "date": "2026-12-23",
     "sym": "BTWUSDT",
-    "last": 1.1255,
-    "pct24": -26.491,
-    "quote_vol": 99946783.0,
-    "funding": -0.0046160080403972,
+    "last": 1.0245,
+    "pct24": -29.67,
+    "quote_vol": 102025452.0,
+    "funding": -0.0093797724576366,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-23",
+    "sym": "OUSDT",
+    "last": 0.2062,
+    "pct24": -36.24,
+    "quote_vol": 26398409.0,
+    "funding": -0.0036697910470939,
     "source": "okx"
    }
   ]
  },
- "updated": "2026-12-23T01:17:13+07:00"
+ "updated": "2026-12-23T10:35:34+07:00"
 }

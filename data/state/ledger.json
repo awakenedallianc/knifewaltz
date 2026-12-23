@@ -1796,5 +1796,17 @@
   "tier_time": "-",
   "status": "open",
   "snapshot_ref": "S-CATCH:USO:2026-12-22"
+ },
+ {
+  "kind": "live",
+  "signal": "S-CATCH",
+  "symbol": "TER",
+  "date": "2026-12-23",
+  "entry": 244.30999755859375,
+  "stop": 235.33,
+  "score": 46,
+  "tier_time": "DEAD_ZONE",
+  "status": "open",
+  "snapshot_ref": "S-CATCH:TER:2026-12-23"
  }
 ]

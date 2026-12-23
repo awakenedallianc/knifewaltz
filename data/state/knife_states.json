@@ -3830,8 +3830,8 @@
   "cooldown_until": "2026-12-27"
  },
  "TER": {
-  "state": "STABILIZING",
-  "since": "2026-11-17",
+  "state": "CATCH",
+  "since": "2026-12-23",
   "events": [
    {
     "d": "2026-11-06",
@@ -3844,8 +3844,17 @@
     "from": "KNIFE_FALLING",
     "to": "STABILIZING",
     "note": "checklist 1/5"
+   },
+   {
+    "d": "2026-12-23",
+    "from": "STABILIZING",
+    "to": "CATCH",
+    "note": "checklist 3/5"
    }
-  ]
+  ],
+  "catch_ref_price": 244.30999755859375,
+  "catch_day_low": 235.33,
+  "expires": "2027-01-08"
  },
  "LITE": {
   "state": "CATCH",
