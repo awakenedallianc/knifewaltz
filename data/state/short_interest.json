@@ -2,7 +2,7 @@
  "settlement": "2026-11-30",
  "staleness_note": "双月·滞后约9工作日",
  "source": "finra",
- "fetched_at": "2026-12-24T10:40:08+07:00",
+ "fetched_at": "2026-12-25T00:57:53+07:00",
  "rows": {
   "ALAB": {
    "short": 9318514,
@@ -58,11 +58,6 @@
    "short": 97564087,
    "days_to_cover": 1.49,
    "chg_pct": 11.54
-  },
-  "CSGP": {
-   "short": 11551065,
-   "days_to_cover": 2.34,
-   "chg_pct": 1.06
   },
   "CTVA": {
    "short": 54622996,
@@ -138,6 +133,11 @@
    "short": 58099017,
    "days_to_cover": 1,
    "chg_pct": 990.73
+  },
+  "TER": {
+   "short": 7995319,
+   "days_to_cover": 2.23,
+   "chg_pct": 5.51
   },
   "TSM": {
    "short": 32411038,
