@@ -12,9 +12,9 @@
    "key": "1378_HK",
    "name": "China Hongqiao Group Ltd",
    "pool": "CN_HK",
-   "dd250": -56.2,
-   "px": 17.610000610351562,
-   "asof": "2026-12-23"
+   "dd250": -57.8,
+   "px": 16.979999542236328,
+   "asof": "2026-12-24"
   },
   {
    "symbol": "XPEV",
@@ -26,21 +26,21 @@
    "asof": "2026-12-23"
   },
   {
+   "symbol": "1928.HK",
+   "key": "1928_HK",
+   "name": "Sands China Ltd",
+   "pool": "CN_HK",
+   "dd250": -54.1,
+   "px": 9.59000015258789,
+   "asof": "2026-12-24"
+  },
+  {
    "symbol": "WB",
    "key": "WB",
    "name": "微博",
    "pool": "CN_ADR",
    "dd250": -53.4,
    "px": 5.228799819946289,
-   "asof": "2026-12-23"
-  },
-  {
-   "symbol": "1928.HK",
-   "key": "1928_HK",
-   "name": "Sands China Ltd",
-   "pool": "CN_HK",
-   "dd250": -53.2,
-   "px": 9.774999618530273,
    "asof": "2026-12-23"
   },
   {
@@ -51,6 +51,15 @@
    "dd250": -52.2,
    "px": 84.70999908447266,
    "asof": "2026-12-23"
+  },
+  {
+   "symbol": "9988.HK",
+   "key": "9988_HK",
+   "name": "Alibaba Group Holding Ltd",
+   "pool": "CN_HK",
+   "dd250": -52.0,
+   "px": 83.3499984741211,
+   "asof": "2026-12-24"
   },
   {
    "symbol": "FUTU",
@@ -66,27 +75,18 @@
    "key": "0968_HK",
    "name": "Xinyi Solar Holdings Ltd",
    "pool": "CN_HK",
-   "dd250": -51.4,
-   "px": 1.7999999523162842,
-   "asof": "2026-12-23"
+   "dd250": -51.5,
+   "px": 1.7949999570846558,
+   "asof": "2026-12-24"
   },
   {
-   "symbol": "9988.HK",
-   "key": "9988_HK",
-   "name": "Alibaba Group Holding Ltd",
+   "symbol": "0981.HK",
+   "key": "0981_HK",
+   "name": "Semiconductor Manufacturing International Corp",
    "pool": "CN_HK",
-   "dd250": -51.1,
-   "px": 84.8499984741211,
-   "asof": "2026-12-23"
-  },
-  {
-   "symbol": "0992.HK",
-   "key": "0992_HK",
-   "name": "Lenovo Group Ltd",
-   "pool": "CN_HK",
-   "dd250": -50.8,
-   "px": 18.5,
-   "asof": "2026-12-23"
+   "dd250": -50.7,
+   "px": 44.040000915527344,
+   "asof": "2026-12-24"
   }
  ]
 }

@@ -2104,68 +2104,50 @@
   "2026-12-24": [
    {
     "date": "2026-12-24",
-    "sym": "ZECUSDT",
-    "last": 703.17,
-    "pct24": 18.355,
-    "quote_vol": 133471756.0,
-    "funding": null,
-    "source": "okx"
-   },
-   {
-    "date": "2026-12-24",
-    "sym": "HYPEUSDT",
-    "last": 68.45,
-    "pct24": 6.198,
-    "quote_vol": 28588673.0,
-    "funding": null,
-    "source": "okx"
-   },
-   {
-    "date": "2026-12-24",
-    "sym": "XRPUSDT",
-    "last": 0.7678,
-    "pct24": 4.137,
-    "quote_vol": 27032948.0,
-    "funding": null,
-    "source": "okx"
-   },
-   {
-    "date": "2026-12-24",
-    "sym": "BTCUSDT",
-    "last": 46881.1,
-    "pct24": 4.088,
-    "quote_vol": 625172091.0,
-    "funding": 8.97531040714e-05,
-    "source": "okx"
-   },
-   {
-    "date": "2026-12-24",
     "sym": "SOLUSDT",
-    "last": 59.1,
-    "pct24": 3.702,
-    "quote_vol": 64470836.0,
-    "funding": 3.9029926632e-05,
+    "last": 58.94,
+    "pct24": 0.942,
+    "quote_vol": 37103297.0,
+    "funding": 9.70106295056e-05,
     "source": "okx"
    },
    {
     "date": "2026-12-24",
     "sym": "ETHUSDT",
-    "last": 1512.74,
-    "pct24": 3.524,
-    "quote_vol": 197544899.0,
-    "funding": 7.15721602069e-05,
+    "last": 1526.43,
+    "pct24": 0.631,
+    "quote_vol": 121148148.0,
+    "funding": 0.0001,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-24",
+    "sym": "BTCUSDT",
+    "last": 47005.5,
+    "pct24": 0.008,
+    "quote_vol": 290039803.0,
+    "funding": 7.25136293622e-05,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-24",
+    "sym": "ZECUSDT",
+    "last": 701.67,
+    "pct24": -2.09,
+    "quote_vol": 73721340.0,
+    "funding": 0.0001,
     "source": "okx"
    },
    {
     "date": "2026-12-24",
     "sym": "OUSDT",
-    "last": 0.1731,
-    "pct24": -20.009,
-    "quote_vol": 26284588.0,
-    "funding": -0.0036144054241177,
+    "last": 0.1813,
+    "pct24": -11.127,
+    "quote_vol": 25174087.0,
+    "funding": -0.0011145888978113,
     "source": "okx"
    }
   ]
  },
- "updated": "2026-12-24T01:13:38+07:00"
+ "updated": "2026-12-24T10:40:18+07:00"
 }

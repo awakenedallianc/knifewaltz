@@ -820,9 +820,11 @@
     "pnl_pct": -4.11,
     "exit": "X-STOP@1日",
     "exit_bar": 1
-   }
+   },
+   "fwd60_pct": 1.19,
+   "settled_at": "2026-12-24"
   },
-  "settled": false,
+  "settled": true,
   "stier": {
    "rules_version": "s1",
    "admitted": false,
@@ -930,9 +932,16 @@
    "ledger_ref": "INTU@2026-09-29",
    "fwd5_pct": 7.51,
    "fwd20_pct": 21.76,
-   "mae20_pct": -0.03
+   "mae20_pct": -0.03,
+   "fwd60_pct": 4.09,
+   "atier": {
+    "pnl_pct": 4.09,
+    "exit": "60日全退",
+    "exit_bar": 60
+   },
+   "settled_at": "2026-12-24"
   },
-  "settled": false,
+  "settled": true,
   "stier": {
    "rules_version": "s1",
    "admitted": false,
@@ -1044,9 +1053,11 @@
     "pnl_pct": -4.11,
     "exit": "X-STOP@1日",
     "exit_bar": 1
-   }
+   },
+   "fwd60_pct": 1.19,
+   "settled_at": "2026-12-24"
   },
-  "settled": false
+  "settled": true
  },
  {
   "id": "S-FALL:INTU:2026-09-29",
@@ -1114,9 +1125,16 @@
   "realized": {
    "fwd5_pct": 7.51,
    "fwd20_pct": 21.76,
-   "mae20_pct": -0.03
+   "mae20_pct": -0.03,
+   "fwd60_pct": 4.09,
+   "atier": {
+    "pnl_pct": 4.09,
+    "exit": "60日全退",
+    "exit_bar": 60
+   },
+   "settled_at": "2026-12-24"
   },
-  "settled": false
+  "settled": true
  },
  {
   "id": "S-FALL:QFIN:2026-09-29",
@@ -20865,7 +20883,9 @@
   "params_version": "v1.2-preregistered",
   "engine_sha": "69e75ef468979668",
   "features_sha": "840299ea0247fc1d",
-  "realized": {},
+  "realized": {
+   "fwd5_pct": -1.0
+  },
   "settled": false
  },
  {

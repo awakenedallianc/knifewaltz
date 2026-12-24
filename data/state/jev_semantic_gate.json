@@ -141,7 +141,7 @@
  },
  "UNG": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-12-24",
   "clear_streak": 0,
   "top_headline": "UNG Jan 2027 12.000 call (UNG270115C00012000) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada"
@@ -400,7 +400,7 @@
  },
  "CTVA": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.03,
   "date": "2026-12-24",
   "clear_streak": 0,
   "top_headline": "CTVA Mar 2027 2.500 call (CTVA270319C00002500) stock price, news, quote and history - Yahoo Finance Australia"
@@ -484,7 +484,7 @@
  },
  "COPX": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-12-24",
   "clear_streak": 0,
   "top_headline": "ETFs to Benefit as AI Boom & Energy Transition Fuel Copper Demand"
@@ -645,7 +645,7 @@
  },
  "RB_F": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-12-24",
   "clear_streak": 0,
   "top_headline": "Crude Oil Prices Soar as Tanker Attacks Escalate in the Middle East - Yahoo Finance"
@@ -708,7 +708,7 @@
  },
  "HO_F": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-12-24",
   "clear_streak": 0,
   "top_headline": "Analyzing Oil Refining Margins With Python and the 3-2-1 Crack Spread - HackerNoon"
@@ -743,7 +743,7 @@
  },
  "BTC-USD": {
   "veto": false,
-  "p": 0.05,
+  "p": 0.04,
   "date": "2026-12-24",
   "clear_streak": 0,
   "top_headline": "Bitcoin trades near $47K as US inflation fuels rate hike expectations"
