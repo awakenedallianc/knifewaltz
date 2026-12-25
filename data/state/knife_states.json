@@ -2363,8 +2363,8 @@
   "cooldown_until": "2026-12-27"
  },
  "WB": {
-  "state": "CATCH",
-  "since": "2026-12-09",
+  "state": "NORMAL",
+  "since": "2026-12-26",
   "events": [
    {
     "d": "2026-11-19",
@@ -2383,6 +2383,12 @@
     "from": "STABILIZING",
     "to": "CATCH",
     "note": "checklist 3/5"
+   },
+   {
+    "d": "2026-12-26",
+    "from": "CATCH",
+    "to": "NORMAL",
+    "note": "接刀窗过期未确认"
    }
   ],
   "catch_ref_price": 5.070000171661377,
