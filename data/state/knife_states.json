@@ -296,7 +296,7 @@
   "cooldown_until": "2027-01-10"
  },
  "UNG": {
-  "state": "KNIFE_FALLING",
+  "state": "STABILIZING",
   "since": "2026-12-25",
   "events": [
    {
@@ -328,6 +328,12 @@
     "from": "NORMAL",
     "to": "KNIFE_FALLING",
     "note": "刀落：dd52 -40.09% / 10日 -10.48%"
+   },
+   {
+    "d": "2026-12-25",
+    "from": "KNIFE_FALLING",
+    "to": "STABILIZING",
+    "note": "checklist 2/5"
    }
   ],
   "catch_ref_price": 9.999899864196777,
