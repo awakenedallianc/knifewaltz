@@ -19763,7 +19763,9 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "73c795fb0c3abd33",
   "realized": {
-   "fwd5_pct": 1.01
+   "fwd5_pct": 1.01,
+   "fwd20_pct": 6.28,
+   "mae20_pct": -8.47
   },
   "settled": false
  },
@@ -19831,7 +19833,9 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "a1dba0db0304aafb",
   "realized": {
-   "fwd5_pct": 1.76
+   "fwd5_pct": 1.76,
+   "fwd20_pct": 10.1,
+   "mae20_pct": -8.94
   },
   "settled": false
  },
