@@ -5,11 +5,11 @@
   "probs": {
    "noise": 0.02,
    "liquidation_cascade": 0.0,
-   "event_driven": 0.6,
-   "systemic": 0.36,
+   "event_driven": 0.58,
+   "systemic": 0.38,
    "unclear": 0.02
   },
-  "date": "2026-12-27"
+  "date": "2026-12-28"
  },
  "BTCUSDT": {
   "family": "systemic",
@@ -18,21 +18,21 @@
    "noise": 0.04,
    "liquidation_cascade": 0.0,
    "event_driven": 0.07,
-   "systemic": 0.73,
-   "unclear": 0.16
+   "systemic": 0.61,
+   "unclear": 0.28
   },
-  "date": "2026-12-27"
+  "date": "2026-12-28"
  },
- "BTWUSDT": {
+ "MOVEUSDT": {
   "family": "liquidation_cascade",
-  "flavor": 0.76,
+  "flavor": 0.71,
   "probs": {
-   "noise": 0.24,
-   "liquidation_cascade": 0.51,
-   "event_driven": 0.01,
+   "noise": 0.29,
+   "liquidation_cascade": 0.45,
+   "event_driven": 0.0,
    "systemic": 0.01,
-   "unclear": 0.23
+   "unclear": 0.25
   },
-  "date": "2026-12-27"
+  "date": "2026-12-28"
  }
 }
