@@ -1,52 +1,39 @@
 {
- "week_of": "2026-12-20",
- "generated_at": "2026-12-20T14:07:30+07:00",
+ "week_of": "2026-12-27",
+ "generated_at": "2026-12-27T14:48:38+07:00",
  "new_signals": [
   {
-   "kind": "S-FALL",
-   "symbol": "CRWV",
-   "date": "2026-12-15",
-   "score": 60,
-   "tier_time": "B",
-   "fwd5_pct": null,
-   "fwd20_pct": null,
-   "fwd60_pct": null,
-   "atier_pct": null,
-   "atier_exit": null,
-   "settled": false
-  },
-  {
    "kind": "S-CATCH",
-   "symbol": "DIDIY",
-   "date": "2026-12-17",
-   "score": 44,
-   "tier_time": "-",
-   "fwd5_pct": null,
-   "fwd20_pct": null,
-   "fwd60_pct": null,
-   "atier_pct": null,
-   "atier_exit": null,
-   "settled": false
-  },
-  {
-   "kind": "S-CATCH",
-   "symbol": "NBIS",
-   "date": "2026-12-17",
-   "score": 57,
-   "tier_time": "B",
-   "fwd5_pct": null,
-   "fwd20_pct": null,
-   "fwd60_pct": null,
-   "atier_pct": null,
-   "atier_exit": null,
-   "settled": false
-  },
-  {
-   "kind": "S-FALL",
    "symbol": "COIN",
-   "date": "2026-12-17",
-   "score": 59,
+   "date": "2026-12-22",
+   "score": 52,
    "tier_time": "B",
+   "fwd5_pct": null,
+   "fwd20_pct": null,
+   "fwd60_pct": null,
+   "atier_pct": null,
+   "atier_exit": null,
+   "settled": false
+  },
+  {
+   "kind": "S-CATCH",
+   "symbol": "USO",
+   "date": "2026-12-22",
+   "score": 32,
+   "tier_time": "-",
+   "fwd5_pct": null,
+   "fwd20_pct": null,
+   "fwd60_pct": null,
+   "atier_pct": null,
+   "atier_exit": null,
+   "settled": false
+  },
+  {
+   "kind": "S-CATCH",
+   "symbol": "TER",
+   "date": "2026-12-23",
+   "score": 46,
+   "tier_time": "DEAD_ZONE",
    "fwd5_pct": null,
    "fwd20_pct": null,
    "fwd60_pct": null,
@@ -56,9 +43,9 @@
   },
   {
    "kind": "S-FALL",
-   "symbol": "HO_F",
-   "date": "2026-12-17",
-   "score": 42,
+   "symbol": "NG_F",
+   "date": "2026-12-24",
+   "score": 47,
    "tier_time": "-",
    "fwd5_pct": null,
    "fwd20_pct": null,
@@ -68,63 +55,11 @@
    "settled": false
   },
   {
-   "kind": "S-CATCH",
-   "symbol": "CL_F",
-   "date": "2026-12-18",
-   "score": 36,
+   "kind": "S-FALL",
+   "symbol": "UNG",
+   "date": "2026-12-25",
+   "score": 41,
    "tier_time": "-",
-   "fwd5_pct": null,
-   "fwd20_pct": null,
-   "fwd60_pct": null,
-   "atier_pct": null,
-   "atier_exit": null,
-   "settled": false
-  },
-  {
-   "kind": "S-CATCH",
-   "symbol": "CRWV",
-   "date": "2026-12-18",
-   "score": 53,
-   "tier_time": "B",
-   "fwd5_pct": null,
-   "fwd20_pct": null,
-   "fwd60_pct": null,
-   "atier_pct": null,
-   "atier_exit": null,
-   "settled": false
-  },
-  {
-   "kind": "S-CATCH",
-   "symbol": "FINV",
-   "date": "2026-12-18",
-   "score": 46,
-   "tier_time": "-",
-   "fwd5_pct": null,
-   "fwd20_pct": null,
-   "fwd60_pct": null,
-   "atier_pct": null,
-   "atier_exit": null,
-   "settled": false
-  },
-  {
-   "kind": "S-CATCH",
-   "symbol": "HO_F",
-   "date": "2026-12-18",
-   "score": 40,
-   "tier_time": "-",
-   "fwd5_pct": null,
-   "fwd20_pct": null,
-   "fwd60_pct": null,
-   "atier_pct": null,
-   "atier_exit": null,
-   "settled": false
-  },
-  {
-   "kind": "S-CATCH",
-   "symbol": "INTC",
-   "date": "2026-12-18",
-   "score": 51,
-   "tier_time": "DEAD_ZONE",
    "fwd5_pct": null,
    "fwd20_pct": null,
    "fwd60_pct": null,
@@ -136,99 +71,178 @@
  "settled": [
   {
    "kind": "S-FALL",
-   "symbol": "0881_HK",
-   "date": "2026-09-22",
-   "score": 60,
-   "tier_time": "B",
-   "fwd5_pct": -6.81,
-   "fwd20_pct": -23.0,
-   "fwd60_pct": -50.77,
-   "atier_pct": -1.19,
-   "atier_exit": "X-STOP@3日",
+   "symbol": "HE_F",
+   "date": "2026-09-21",
+   "score": 36,
+   "tier_time": "-",
+   "fwd5_pct": -12.35,
+   "fwd20_pct": -14.78,
+   "fwd60_pct": -24.72,
+   "atier_pct": -0.83,
+   "atier_exit": "X-STOP@8日",
    "settled": true
   },
   {
    "kind": "S-FALL",
-   "symbol": "URA",
-   "date": "2026-09-23",
-   "score": 41,
-   "tier_time": "DEAD_ZONE",
-   "fwd5_pct": -4.32,
-   "fwd20_pct": -15.23,
-   "fwd60_pct": -29.89,
-   "atier_pct": -2.69,
+   "symbol": "KC_F",
+   "date": "2026-09-21",
+   "score": 53,
+   "tier_time": "-",
+   "fwd5_pct": 4.34,
+   "fwd20_pct": 13.8,
+   "fwd60_pct": 8.15,
+   "atier_pct": -1.48,
    "atier_exit": "X-STOP@1日",
    "settled": true
   },
   {
    "kind": "S-CATCH",
-   "symbol": "URA",
-   "date": "2026-09-24",
-   "score": 42,
-   "tier_time": "DEAD_ZONE",
-   "fwd5_pct": -2.94,
-   "fwd20_pct": -15.88,
-   "fwd60_pct": -26.09,
-   "atier_pct": -1.79,
+   "symbol": "0881_HK",
+   "date": "2026-09-25",
+   "score": 59,
+   "tier_time": "B",
+   "fwd5_pct": -12.24,
+   "fwd20_pct": -20.52,
+   "fwd60_pct": -50.17,
+   "atier_pct": -8.1,
    "atier_exit": "X-STOP@2日",
+   "settled": true
+  },
+  {
+   "kind": "S-CATCH",
+   "symbol": "FICO",
+   "date": "2026-09-29",
+   "score": 56,
+   "tier_time": "-",
+   "fwd5_pct": 10.7,
+   "fwd20_pct": 12.3,
+   "fwd60_pct": 1.19,
+   "atier_pct": -4.11,
+   "atier_exit": "X-STOP@1日",
+   "settled": true
+  },
+  {
+   "kind": "S-CATCH",
+   "symbol": "INTU",
+   "date": "2026-09-29",
+   "score": 62,
+   "tier_time": "B",
+   "fwd5_pct": 7.51,
+   "fwd20_pct": 21.76,
+   "fwd60_pct": 4.09,
+   "atier_pct": 4.09,
+   "atier_exit": "60日全退",
+   "settled": true
+  },
+  {
+   "kind": "S-FALL",
+   "symbol": "FICO",
+   "date": "2026-09-29",
+   "score": 56,
+   "tier_time": "-",
+   "fwd5_pct": 10.7,
+   "fwd20_pct": 12.3,
+   "fwd60_pct": 1.19,
+   "atier_pct": -4.11,
+   "atier_exit": "X-STOP@1日",
+   "settled": true
+  },
+  {
+   "kind": "S-FALL",
+   "symbol": "INTU",
+   "date": "2026-09-29",
+   "score": 62,
+   "tier_time": "B",
+   "fwd5_pct": 7.51,
+   "fwd20_pct": 21.76,
+   "fwd60_pct": 4.09,
+   "atier_pct": 4.09,
+   "atier_exit": "60日全退",
+   "settled": true
+  },
+  {
+   "kind": "S-FALL",
+   "symbol": "QFIN",
+   "date": "2026-09-29",
+   "score": 59,
+   "tier_time": "B",
+   "fwd5_pct": -4.73,
+   "fwd20_pct": -17.83,
+   "fwd60_pct": 7.39,
+   "atier_pct": -0.89,
+   "atier_exit": "X-STOP@1日",
+   "settled": true
+  },
+  {
+   "kind": "S-CATCH",
+   "symbol": "CSGP",
+   "date": "2026-09-30",
+   "score": 61,
+   "tier_time": "B",
+   "fwd5_pct": 0.97,
+   "fwd20_pct": -0.4,
+   "fwd60_pct": 16.84,
+   "atier_pct": 16.84,
+   "atier_exit": "60日全退",
    "settled": true
   }
  ],
  "worst_of_week": {
-  "snapshot_id": "S-FALL:URA:2026-09-23",
-  "kind": "S-FALL",
-  "symbol": "URA",
-  "date": "2026-09-23",
-  "result_pct": -2.69,
+  "snapshot_id": "S-CATCH:0881_HK:2026-09-25",
+  "kind": "S-CATCH",
+  "symbol": "0881_HK",
+  "date": "2026-09-25",
+  "result_pct": -8.1,
   "realized": {
-   "fwd5_pct": -4.32,
-   "fwd20_pct": -15.23,
-   "mae20_pct": -18.29,
+   "ledger_ref": "0881.HK@2026-09-25",
+   "fwd5_pct": -12.24,
+   "fwd20_pct": -20.52,
+   "mae20_pct": -23.97,
    "atier": {
-    "pnl_pct": -2.69,
-    "exit": "X-STOP@1日",
-    "exit_bar": 1
+    "pnl_pct": -8.1,
+    "exit": "X-STOP@2日",
+    "exit_bar": 2
    },
-   "fwd60_pct": -29.89,
-   "settled_at": "2026-12-18"
+   "fwd60_pct": -50.17,
+   "settled_at": "2026-12-22"
   },
   "features_echo": {
-   "dd52w": -31.37,
-   "dd250": -31.37,
-   "ret10": -10.69,
-   "rsi14": 44.5,
-   "vol_ratio": 0.21,
-   "close_pos": 0.35,
-   "falling": true,
+   "dd52w": -81.12,
+   "dd250": -81.12,
+   "ret10": -10.03,
+   "rsi14": 13.1,
+   "vol_ratio": 0.02,
+   "close_pos": 0.05,
+   "falling": false,
    "capitulation": false,
    "hammer": false,
    "checklist": {
     "reversal_day": false,
-    "no_new_low_3d": true,
+    "no_new_low_3d": false,
     "vol_compress": true,
     "gate_ok": true,
-    "rsi_divergence": false
+    "rsi_divergence": true
    },
    "checklist_n": 3,
-   "tier_time": "DEAD_ZONE",
-   "days_from_peak": 163,
-   "stop_price": 42.108,
-   "last_date": "2026-09-23",
-   "cls": "commodity",
-   "tier": "T1",
-   "state": "KNIFE_FALLING",
+   "tier_time": "B",
+   "days_from_peak": 734,
+   "stop_price": 2.865,
+   "last_date": "2026-09-25",
+   "cls": "equity_single",
+   "tier": "T2C",
+   "state": "CATCH",
    "score_parts": {
-    "fall_40": 9.1,
+    "fall_40": 27.2,
     "capitulation_20": 0.0,
     "checklist_20": 12.0,
     "gate_20": 20.0
    }
   },
   "market_at_trigger": {
-   "blade_index": 5,
+   "blade_index": 11,
    "gate_state": "GREEN",
-   "vix": 14.649999618530273,
-   "vix_ratio": 0.8207282524060108
+   "vix": 15.670000076293945,
+   "vix_ratio": 0.8502441571795996
   },
   "counterfactuals": [
    {
@@ -246,12 +260,12 @@
     "candidate": "vol_climax_ratio=4.0",
     "capitulation_cf": false,
     "score_delta": 0.0,
-    "note": "当时量比 0.21"
+    "note": "当时量比 0.02"
    },
    {
     "candidate": "X-STOP上移2%",
-    "cf_pnl_pct": -3.68,
-    "orig_pnl_pct": -2.69,
+    "cf_pnl_pct": -2.09,
+    "orig_pnl_pct": -8.1,
     "cf_exit": "X-STOP@1日"
    }
   ],
@@ -265,15 +279,15 @@
    "note": "收集中 0/30"
   },
   "J2": {
-   "n": 8241,
-   "brier": 0.207,
-   "baseline": 0.1698,
+   "n": 8650,
+   "brier": 0.2048,
+   "baseline": 0.1677,
    "note": null
   },
   "J3": {
-   "n": 2856,
-   "brier": 0.1692,
-   "baseline": 0.0322,
+   "n": 3127,
+   "brier": 0.1652,
+   "baseline": 0.0295,
    "note": null
   },
   "J4": {
@@ -283,19 +297,19 @@
    "note": "收集中 0/30"
   },
   "J5": {
-   "n": 1662,
-   "brier": 0.7047,
-   "baseline": 0.055,
+   "n": 1737,
+   "brier": 0.703,
+   "baseline": 0.0573,
    "note": null
   }
  },
  "calibration_delta": {
   "brier": {
    "J1": null,
-   "J2": -0.0034,
-   "J3": -0.0066,
+   "J2": -0.0022,
+   "J3": -0.004,
    "J4": null,
-   "J5": 0.0029
+   "J5": -0.0017
   },
   "note": "对上一期复盘的 Brier 变化；任一侧未成样（n<30）则 null"
  },
@@ -316,7 +330,7 @@
    "id": "RL-3",
    "rule": "快照不可篡改：snapshots append-only，settle 只填 realized/settled；feat",
    "pass": true,
-   "detail": "features_sha 复核 250 条"
+   "detail": "features_sha 复核 255 条"
   },
   {
    "id": "RL-4",
@@ -346,7 +360,7 @@
    "id": "RL-8",
    "rule": "台账与快照永不删除：标的移出监控池后其历史快照仍参与统计（防幸存者偏差）；退市标的结算用最后可得价并标注",
    "pass": true,
-   "detail": "快照全量 250 条（上期 240）"
+   "detail": "快照全量 255 条（上期 250）"
   },
   {
    "id": "RL-9",
@@ -382,7 +396,7 @@
  "red_lines_pass": false,
  "params": {
   "registry_version": "v1.2-preregistered",
-  "asof": "2026-12-20",
+  "asof": "2026-12-27",
   "rows": [
    {
     "param": "vix_gate.primary",
@@ -1070,7 +1084,7 @@
   "attribution_counts": {},
   "note": "GRANTED 与 CANDIDATE 分列；假想回放（hypothetical）永不入内（SR-3）"
  },
- "snapshots_total": 250,
+ "snapshots_total": 255,
  "footnotes": [
   "反事实归因不作换参依据（RL-9）；换参唯一通道 = 季度 walk-forward + params_history 留痕",
   "n<30 一律只显示『收集中』，不显示命中率与 Brier（RL-4）",
