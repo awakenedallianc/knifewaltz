@@ -14263,7 +14263,9 @@
   "features_sha": "d0f4075679352718",
   "realized": {
    "ledger_ref": "9888.HK@2026-11-28",
-   "fwd5_pct": -1.36
+   "fwd5_pct": -1.36,
+   "fwd20_pct": -3.75,
+   "mae20_pct": -5.83
   },
   "settled": false,
   "stier": {

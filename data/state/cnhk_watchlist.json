@@ -12,9 +12,9 @@
    "key": "1378_HK",
    "name": "China Hongqiao Group Ltd",
    "pool": "CN_HK",
-   "dd250": -57.7,
-   "px": 17.030000686645508,
-   "asof": "2026-12-24"
+   "dd250": -58.2,
+   "px": 16.809999465942383,
+   "asof": "2026-12-28"
   },
   {
    "symbol": "XPEV",
@@ -30,9 +30,27 @@
    "key": "1928_HK",
    "name": "Sands China Ltd",
    "pool": "CN_HK",
-   "dd250": -54.1,
-   "px": 9.59000015258789,
-   "asof": "2026-12-24"
+   "dd250": -53.9,
+   "px": 9.625,
+   "asof": "2026-12-28"
+  },
+  {
+   "symbol": "0981.HK",
+   "key": "0981_HK",
+   "name": "Semiconductor Manufacturing International Corp",
+   "pool": "CN_HK",
+   "dd250": -53.3,
+   "px": 41.7599983215332,
+   "asof": "2026-12-28"
+  },
+  {
+   "symbol": "9988.HK",
+   "key": "9988_HK",
+   "name": "Alibaba Group Holding Ltd",
+   "pool": "CN_HK",
+   "dd250": -53.0,
+   "px": 81.5999984741211,
+   "asof": "2026-12-28"
   },
   {
    "symbol": "WB",
@@ -44,6 +62,15 @@
    "asof": "2026-12-24"
   },
   {
+   "symbol": "0968.HK",
+   "key": "0968_HK",
+   "name": "Xinyi Solar Holdings Ltd",
+   "pool": "CN_HK",
+   "dd250": -52.2,
+   "px": 1.7699999809265137,
+   "asof": "2026-12-28"
+  },
+  {
    "symbol": "BABA",
    "key": "BABA",
    "name": "阿里巴巴",
@@ -53,22 +80,13 @@
    "asof": "2026-12-24"
   },
   {
-   "symbol": "9988.HK",
-   "key": "9988_HK",
-   "name": "Alibaba Group Holding Ltd",
+   "symbol": "1211.HK",
+   "key": "1211_HK",
+   "name": "BYD Co Ltd",
    "pool": "CN_HK",
-   "dd250": -51.8,
-   "px": 83.6500015258789,
-   "asof": "2026-12-24"
-  },
-  {
-   "symbol": "0968.HK",
-   "key": "0968_HK",
-   "name": "Xinyi Solar Holdings Ltd",
-   "pool": "CN_HK",
-   "dd250": -51.5,
-   "px": 1.7949999570846558,
-   "asof": "2026-12-24"
+   "dd250": -51.3,
+   "px": 55.150001525878906,
+   "asof": "2026-12-28"
   },
   {
    "symbol": "FUTU",
@@ -80,13 +98,22 @@
    "asof": "2026-12-24"
   },
   {
-   "symbol": "0981.HK",
-   "key": "0981_HK",
-   "name": "Semiconductor Manufacturing International Corp",
+   "symbol": "0285.HK",
+   "key": "0285_HK",
+   "name": "BYD Electronic International Co Ltd",
    "pool": "CN_HK",
-   "dd250": -50.7,
-   "px": 44.040000915527344,
-   "asof": "2026-12-24"
+   "dd250": -50.5,
+   "px": 17.850000381469727,
+   "asof": "2026-12-28"
+  },
+  {
+   "symbol": "0992.HK",
+   "key": "0992_HK",
+   "name": "Lenovo Group Ltd",
+   "pool": "CN_HK",
+   "dd250": -50.5,
+   "px": 18.59000015258789,
+   "asof": "2026-12-28"
   }
  ]
 }
