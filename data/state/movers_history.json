@@ -1,52 +1,5 @@
 {
  "days": {
-  "2026-11-29": [
-   {
-    "date": "2026-11-29",
-    "sym": "BTCUSDT",
-    "last": 58727.2,
-    "pct24": -1.455,
-    "quote_vol": 146335468.0,
-    "funding": -8.4550175451e-06,
-    "source": "okx"
-   },
-   {
-    "date": "2026-11-29",
-    "sym": "ETHUSDT",
-    "last": 1622.32,
-    "pct24": -1.697,
-    "quote_vol": 248548310.0,
-    "funding": 1.30099236426e-05,
-    "source": "okx"
-   },
-   {
-    "date": "2026-11-29",
-    "sym": "SOLUSDT",
-    "last": 69.78,
-    "pct24": -1.746,
-    "quote_vol": 26281710.0,
-    "funding": -5.0149623654e-05,
-    "source": "okx"
-   },
-   {
-    "date": "2026-11-29",
-    "sym": "ZECUSDT",
-    "last": 701.67,
-    "pct24": -4.105,
-    "quote_vol": 23412108.0,
-    "funding": 0.0001,
-    "source": "okx"
-   },
-   {
-    "date": "2026-11-29",
-    "sym": "WLFIUSDT",
-    "last": 0.01697,
-    "pct24": -18.374,
-    "quote_vol": 21740738.0,
-    "funding": -0.0008913432132556,
-    "source": "okx"
-   }
-  ],
   "2026-11-30": [
    {
     "date": "2026-11-30",
@@ -2039,7 +1992,63 @@
     "funding": 8.2782973459e-05,
     "source": "okx"
    }
+  ],
+  "2026-12-29": [
+   {
+    "date": "2026-12-29",
+    "sym": "ZECUSDT",
+    "last": 808.28,
+    "pct24": 0.626,
+    "quote_vol": 28556987.0,
+    "funding": null,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-29",
+    "sym": "SOLUSDT",
+    "last": 59.41,
+    "pct24": -1.443,
+    "quote_vol": 26539733.0,
+    "funding": 3.61691263885e-05,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-29",
+    "sym": "ETHUSDT",
+    "last": 1561.69,
+    "pct24": -1.444,
+    "quote_vol": 141444204.0,
+    "funding": 2.42581971407e-05,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-29",
+    "sym": "BTCUSDT",
+    "last": 48773.4,
+    "pct24": -1.625,
+    "quote_vol": 341850405.0,
+    "funding": 6.08954941532e-05,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-29",
+    "sym": "XRPUSDT",
+    "last": 0.7674,
+    "pct24": -3.871,
+    "quote_vol": 22380858.0,
+    "funding": -4.2254218952e-06,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-29",
+    "sym": "BTWUSDT",
+    "last": 0.455,
+    "pct24": -20.468,
+    "quote_vol": 64260584.0,
+    "funding": -0.0015171505210593,
+    "source": "okx"
+   }
   ]
  },
- "updated": "2026-12-28T10:11:45+07:00"
+ "updated": "2026-12-29T04:44:27+07:00"
 }

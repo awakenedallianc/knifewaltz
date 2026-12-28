@@ -833,8 +833,8 @@
   "events": []
  },
  "CL_F": {
-  "state": "CATCH",
-  "since": "2026-12-18",
+  "state": "NORMAL",
+  "since": "2026-12-29",
   "events": [
    {
     "d": "2026-12-16",
@@ -853,11 +853,18 @@
     "from": "STABILIZING",
     "to": "CATCH",
     "note": "checklist 3/5"
+   },
+   {
+    "d": "2026-12-29",
+    "from": "CATCH",
+    "to": "NORMAL",
+    "note": "跌破接刀日低点（X-STOP）"
    }
   ],
   "catch_ref_price": 80.63999938964844,
   "catch_day_low": 80.31,
-  "expires": "2027-01-03"
+  "expires": "2027-01-03",
+  "cooldown_until": "2027-01-14"
  },
  "GC_F": {
   "state": "NORMAL",
@@ -2010,8 +2017,8 @@
   "cooldown_until": "2026-12-21"
  },
  "IQ": {
-  "state": "NORMAL",
-  "since": "2026-12-02",
+  "state": "KNIFE_FALLING",
+  "since": "2026-12-29",
   "events": [
    {
     "d": "2026-10-27",
@@ -2054,6 +2061,12 @@
     "from": "CATCH",
     "to": "NORMAL",
     "note": "跌破接刀日低点（X-STOP）"
+   },
+   {
+    "d": "2026-12-29",
+    "from": "NORMAL",
+    "to": "KNIFE_FALLING",
+    "note": "刀落：dd52 -79.45% / 10日 -27.29%"
    }
   ],
   "catch_ref_price": 0.49729999899864197,
@@ -2555,8 +2568,8 @@
   "expires": "2026-12-18"
  },
  "NOAH": {
-  "state": "CATCH",
-  "since": "2026-12-12",
+  "state": "NORMAL",
+  "since": "2026-12-29",
   "events": [
    {
     "d": "2026-11-26",
@@ -2587,6 +2600,12 @@
     "from": "STABILIZING",
     "to": "CATCH",
     "note": "checklist 3/5"
+   },
+   {
+    "d": "2026-12-29",
+    "from": "CATCH",
+    "to": "NORMAL",
+    "note": "接刀窗过期未确认"
    }
   ],
   "catch_ref_price": 4.96999979019165,
@@ -3062,8 +3081,8 @@
   "cooldown_until": "2026-12-25"
  },
  "FIS": {
-  "state": "CATCH",
-  "since": "2026-12-12",
+  "state": "NORMAL",
+  "since": "2026-12-29",
   "events": [
    {
     "d": "2026-11-05",
@@ -3118,6 +3137,12 @@
     "from": "STABILIZING",
     "to": "CATCH",
     "note": "checklist 3/5"
+   },
+   {
+    "d": "2026-12-29",
+    "from": "CATCH",
+    "to": "NORMAL",
+    "note": "接刀窗过期未确认"
    }
   ],
   "catch_ref_price": 22.90999984741211,
