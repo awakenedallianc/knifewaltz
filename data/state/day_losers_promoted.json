@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "source": "yahoo-screener",
  "promoted": [
   {
@@ -7,15 +7,15 @@
    "key": "MAAS",
    "name": "Maase Inc.",
    "cls": "equity",
-   "pct_day": -16.34,
-   "mcap": 11873276928,
-   "dd52w": -16.34,
-   "ret10": 34.01,
-   "vol_ratio": 2.28,
-   "days_from_peak": 1,
-   "px": 20.329999923706055,
-   "asof": "2026-12-28",
-   "bars": 251
+   "pct_day": -45.4,
+   "mcap": 2714894336,
+   "dd52w": -54.32,
+   "ret10": -35.2,
+   "vol_ratio": 9.17,
+   "days_from_peak": 2,
+   "px": 11.100000381469727,
+   "asof": "2026-12-29",
+   "bars": 252
   }
  ],
  "degraded_reason": null
