@@ -2017,7 +2017,7 @@
   "cooldown_until": "2026-12-21"
  },
  "IQ": {
-  "state": "KNIFE_FALLING",
+  "state": "CATCH",
   "since": "2026-12-29",
   "events": [
    {
@@ -2067,11 +2067,17 @@
     "from": "NORMAL",
     "to": "KNIFE_FALLING",
     "note": "刀落：dd52 -79.45% / 10日 -27.29%"
+   },
+   {
+    "d": "2026-12-29",
+    "from": "KNIFE_FALLING",
+    "to": "CATCH",
+    "note": "checklist 3/5"
    }
   ],
-  "catch_ref_price": 0.49729999899864197,
-  "catch_day_low": 0.4944,
-  "expires": "2026-12-14",
+  "catch_ref_price": 0.43799999356269836,
+  "catch_day_low": 0.431,
+  "expires": "2027-01-14",
   "cooldown_until": "2026-12-18"
  },
  "NIO": {

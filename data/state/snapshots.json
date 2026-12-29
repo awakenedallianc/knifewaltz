@@ -17893,7 +17893,14 @@
   "features_sha": "7dc506c6d10c4910",
   "realized": {
    "ledger_ref": "0881.HK@2026-11-30",
-   "fwd5_pct": -15.27
+   "fwd5_pct": -15.27,
+   "fwd20_pct": -16.43,
+   "mae20_pct": -19.31,
+   "atier": {
+    "pnl_pct": -9.8,
+    "exit": "X-STOP@2日",
+    "exit_bar": 2
+   }
   },
   "settled": false,
   "stier": {
@@ -18055,7 +18062,14 @@
   "engine_sha": "69e75ef468979668",
   "features_sha": "013d5cfc240fa5e6",
   "realized": {
-   "fwd5_pct": 5.98
+   "fwd5_pct": 5.98,
+   "fwd20_pct": -0.62,
+   "mae20_pct": -5.03,
+   "atier": {
+    "pnl_pct": -2.77,
+    "exit": "X-STOP@10日",
+    "exit_bar": 10
+   }
   },
   "settled": false
  },
@@ -22182,6 +22196,113 @@
   "features_sha": "e72d379fc8c685fa",
   "realized": {},
   "settled": false
+ },
+ {
+  "id": "S-CATCH:IQ:2026-12-29",
+  "kind": "S-CATCH",
+  "symbol": "IQ",
+  "date": "2026-12-29",
+  "trigger_px": 0.43799999356269836,
+  "stop_price": 0.431,
+  "features": {
+   "dd52w": -79.44,
+   "dd250": -79.44,
+   "ret10": -27.24,
+   "rsi14": 53.3,
+   "vol_ratio": 0.96,
+   "close_pos": 0.16,
+   "falling": true,
+   "capitulation": false,
+   "hammer": false,
+   "checklist": {
+    "reversal_day": false,
+    "no_new_low_3d": false,
+    "vol_compress": true,
+    "gate_ok": true,
+    "rsi_divergence": true
+   },
+   "checklist_n": 3,
+   "tier_time": "B",
+   "days_from_peak": 655,
+   "stop_price": 0.431,
+   "last_date": "2026-12-28",
+   "cls": "equity_single",
+   "tier": "ORNAMENT",
+   "state": "CATCH",
+   "score_parts": {
+    "fall_40": 38.2,
+    "capitulation_20": 0.0,
+    "checklist_20": 12.0,
+    "gate_20": 20.0
+   }
+  },
+  "score": 70,
+  "market": {
+   "blade_index": 7,
+   "gate_state": "GREEN",
+   "vix": 15.430000305175781,
+   "vix_ratio": 0.8454794687767552
+  },
+  "jev": {
+   "family": "unclear",
+   "p_terminal": 0.0,
+   "conf": 0.81,
+   "veto": false,
+   "warn": false,
+   "news_heat": 0.02,
+   "catch_prior": 0.273,
+   "outcome_defs": {
+    "p_terminal": "180 日内 X-EVENT 或较 veto 日再跌 90%",
+    "heat": "|5 日前向收益|>=2×ATR14%",
+    "catch_prior": "该笔 CATCH 按 A 档退出规则胜负"
+   }
+  },
+  "params_version": "v1.2-preregistered",
+  "engine_sha": "69e75ef468979668",
+  "features_sha": "4b934edbf5658a7d",
+  "realized": {
+   "ledger_ref": "IQ@2026-12-29"
+  },
+  "settled": false,
+  "stier": {
+   "rules_version": "s1",
+   "admitted": false,
+   "status": null,
+   "soft_score": 0.5232,
+   "hard_pass": {
+    "H1": true,
+    "H2": false,
+    "H3": true,
+    "H4": true,
+    "H5": true,
+    "H6": true,
+    "H7": false,
+    "H8": true
+   },
+   "shadow": {
+    "H9": {
+     "would_block": true,
+     "lr": 1.0,
+     "grade": "线索"
+    },
+    "H10": {
+     "would_block": false,
+     "flip_back_age_days": null
+    },
+    "H11": {
+     "would_block": true,
+     "close_pos": 0.16
+    }
+   },
+   "slice": {
+    "key": "unclear|GREEN|B|none|equity_single",
+    "lr": 1.0,
+    "n": 0,
+    "wins": 0,
+    "wilson95": null,
+    "grade": "线索"
+   }
+  }
  },
  {
   "id": "S-FALL:IQ:2026-12-29",

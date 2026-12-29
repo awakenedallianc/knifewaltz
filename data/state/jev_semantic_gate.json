@@ -141,7 +141,7 @@
  },
  "UNG": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-12-29",
   "clear_streak": 0,
   "top_headline": "Why Wall Street's Go-To Natural Gas ETF Just Hit an All-Time Low in the Dead of Winter - Benzinga"
@@ -162,7 +162,7 @@
  },
  "URA": {
   "veto": false,
-  "p": 0.05,
+  "p": 0.04,
   "date": "2026-12-29",
   "clear_streak": 0,
   "top_headline": "New regulations mandate special licensing for water and sewerage technicians - Howl.Link"
@@ -254,9 +254,9 @@
  "VNET": {
   "veto": false,
   "p": 0.0,
-  "date": "2026-12-11",
+  "date": "2026-12-29",
   "clear_streak": 0,
-  "top_headline": "VNET Group (NASDAQ:VNET) Stock Falls 9.2% - What's Next? - MarketBeat"
+  "top_headline": "Earnings Calendar for: - Yahoo Finance"
  },
  "WB": {
   "veto": false,
@@ -309,7 +309,7 @@
  },
  "BABA": {
   "veto": false,
-  "p": 0.02,
+  "p": 0.01,
   "date": "2026-12-29",
   "clear_streak": 0,
   "top_headline": "Alibaba's AI Sales Hit $2.7 Billion While Its Quarterly Cash Outflow Reached $5.1 Billion"
@@ -659,7 +659,7 @@
  },
  "ETH-USD": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2026-12-29",
   "clear_streak": 0,
   "top_headline": "Ethereum Declines As US Strike In Cuba Halts Momentum - MarketForces Africa"
@@ -743,7 +743,7 @@
  },
  "BTC-USD": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.0,
   "date": "2026-12-29",
   "clear_streak": 0,
   "top_headline": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses"
