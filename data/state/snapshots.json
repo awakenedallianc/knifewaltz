@@ -18147,7 +18147,14 @@
   "features_sha": "2211d292a06fded7",
   "realized": {
    "ledger_ref": "0960.HK@2026-12-01",
-   "fwd5_pct": -0.53
+   "fwd5_pct": -0.53,
+   "fwd20_pct": -12.75,
+   "mae20_pct": -13.53,
+   "atier": {
+    "pnl_pct": -8.8,
+    "exit": "X-STOP@13日",
+    "exit_bar": 13
+   }
   },
   "settled": false,
   "stier": {
