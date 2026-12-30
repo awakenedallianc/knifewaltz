@@ -1,37 +1,6 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "source": "yahoo-screener",
- "promoted": [
-  {
-   "symbol": "MAAS",
-   "key": "MAAS",
-   "name": "Maase Inc.",
-   "cls": "equity",
-   "pct_day": -40.63,
-   "mcap": 6025796608,
-   "dd52w": -50.33,
-   "ret10": -29.54,
-   "vol_ratio": 12.25,
-   "days_from_peak": 2,
-   "px": 12.069999694824219,
-   "asof": "2026-12-29",
-   "bars": 251
-  },
-  {
-   "symbol": "PLBL",
-   "key": "PLBL",
-   "name": "Polibeli Group Ltd",
-   "cls": "equity",
-   "pct_day": -15.39,
-   "mcap": 6025796608,
-   "dd52w": -39.55,
-   "ret10": -15.29,
-   "vol_ratio": 1.75,
-   "days_from_peak": 250,
-   "px": 6.650000095367432,
-   "asof": "2026-12-29",
-   "bars": 251
-  }
- ],
+ "promoted": [],
  "degraded_reason": null
 }
