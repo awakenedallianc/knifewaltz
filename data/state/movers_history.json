@@ -1960,59 +1960,86 @@
   "2026-12-31": [
    {
     "date": "2026-12-31",
+    "sym": "STRKUSDT",
+    "last": 0.08184,
+    "pct24": 30.008,
+    "quote_vol": 24289186.0,
+    "funding": null,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-31",
+    "sym": "NEARUSDT",
+    "last": 2.666,
+    "pct24": 19.659,
+    "quote_vol": 23566640.0,
+    "funding": null,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-31",
     "sym": "ZECUSDT",
-    "last": 947.84,
-    "pct24": 12.604,
-    "quote_vol": 75917003.0,
+    "last": 996.27,
+    "pct24": 14.259,
+    "quote_vol": 89833920.0,
     "funding": null,
     "source": "okx"
    },
    {
     "date": "2026-12-31",
     "sym": "ETHUSDT",
-    "last": 1564.65,
-    "pct24": 2.258,
-    "quote_vol": 149725472.0,
-    "funding": 3.97793564469e-05,
-    "source": "okx"
-   },
-   {
-    "date": "2026-12-31",
-    "sym": "BTCUSDT",
-    "last": 48474.2,
-    "pct24": 1.322,
-    "quote_vol": 192866056.0,
-    "funding": 3.70012851349e-05,
+    "last": 1646.33,
+    "pct24": 6.873,
+    "quote_vol": 225496782.0,
+    "funding": 5.34722511863e-05,
     "source": "okx"
    },
    {
     "date": "2026-12-31",
     "sym": "HYPEUSDT",
-    "last": 64.867,
-    "pct24": 1.236,
-    "quote_vol": 31939797.0,
+    "last": 69.536,
+    "pct24": 6.601,
+    "quote_vol": 28243371.0,
     "funding": null,
     "source": "okx"
    },
    {
     "date": "2026-12-31",
+    "sym": "BTCUSDT",
+    "last": 51120.0,
+    "pct24": 6.521,
+    "quote_vol": 409307217.0,
+    "funding": 9.52939417866e-05,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-31",
     "sym": "SOLUSDT",
-    "last": 58.98,
-    "pct24": 0.17,
-    "quote_vol": 48278110.0,
+    "last": 61.3,
+    "pct24": 3.652,
+    "quote_vol": 74104033.0,
     "funding": 0.0001,
     "source": "okx"
    },
    {
     "date": "2026-12-31",
+    "sym": "BTWUSDT",
+    "last": 0.3696,
+    "pct24": -13.443,
+    "quote_vol": 52179701.0,
+    "funding": -0.01,
+    "source": "okx"
+   },
+   {
+    "date": "2026-12-31",
     "sym": "TAOUSDT",
-    "last": 154.6,
-    "pct24": -10.563,
-    "quote_vol": 95996495.0,
-    "funding": -0.0015958962422263,
+    "last": 156.07,
+    "pct24": -12.907,
+    "quote_vol": 112780639.0,
+    "funding": -0.001209249709297,
     "source": "okx"
    }
   ]
  },
- "updated": "2026-12-31T01:44:51+07:00"
+ "updated": "2026-12-31T10:52:06+07:00"
 }

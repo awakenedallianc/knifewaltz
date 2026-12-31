@@ -1,61 +1,97 @@
 {
- "ZECUSDT": {
+ "STRKUSDT": {
   "family": "noise",
   "flavor": 0.23,
   "probs": {
    "noise": 0.77,
    "liquidation_cascade": 0.0,
+   "event_driven": 0.0,
+   "systemic": 0.1,
+   "unclear": 0.13
+  },
+  "date": "2026-12-31"
+ },
+ "NEARUSDT": {
+  "family": "systemic",
+  "flavor": 0.64,
+  "probs": {
+   "noise": 0.36,
+   "liquidation_cascade": 0.0,
+   "event_driven": 0.0,
+   "systemic": 0.42,
+   "unclear": 0.22
+  },
+  "date": "2026-12-31"
+ },
+ "ZECUSDT": {
+  "family": "unclear",
+  "flavor": 0.78,
+  "probs": {
+   "noise": 0.22,
+   "liquidation_cascade": 0.0,
    "event_driven": 0.01,
-   "systemic": 0.04,
-   "unclear": 0.18
+   "systemic": 0.37,
+   "unclear": 0.4
   },
   "date": "2026-12-31"
  },
  "ETHUSDT": {
   "family": "event_driven",
-  "flavor": 0.99,
+  "flavor": 1.0,
   "probs": {
-   "noise": 0.01,
+   "noise": 0.0,
    "liquidation_cascade": 0.0,
-   "event_driven": 0.51,
-   "systemic": 0.44,
-   "unclear": 0.04
-  },
-  "date": "2026-12-31"
- },
- "BTCUSDT": {
-  "family": "systemic",
-  "flavor": 0.98,
-  "probs": {
-   "noise": 0.02,
-   "liquidation_cascade": 0.0,
-   "event_driven": 0.14,
-   "systemic": 0.64,
-   "unclear": 0.2
+   "event_driven": 0.56,
+   "systemic": 0.43,
+   "unclear": 0.01
   },
   "date": "2026-12-31"
  },
  "HYPEUSDT": {
   "family": "noise",
-  "flavor": 0.54,
+  "flavor": 0.58,
   "probs": {
-   "noise": 0.46,
+   "noise": 0.42,
    "liquidation_cascade": 0.0,
    "event_driven": 0.0,
-   "systemic": 0.18,
-   "unclear": 0.36
+   "systemic": 0.28,
+   "unclear": 0.3
+  },
+  "date": "2026-12-31"
+ },
+ "BTCUSDT": {
+  "family": "systemic",
+  "flavor": 0.97,
+  "probs": {
+   "noise": 0.03,
+   "liquidation_cascade": 0.0,
+   "event_driven": 0.13,
+   "systemic": 0.76,
+   "unclear": 0.08
   },
   "date": "2026-12-31"
  },
  "SOLUSDT": {
   "family": "event_driven",
-  "flavor": 0.95,
+  "flavor": 0.99,
   "probs": {
-   "noise": 0.05,
+   "noise": 0.01,
    "liquidation_cascade": 0.0,
-   "event_driven": 0.79,
-   "systemic": 0.06,
-   "unclear": 0.1
+   "event_driven": 0.64,
+   "systemic": 0.34,
+   "unclear": 0.01
+  },
+  "date": "2026-12-31"
+ },
+ "BTWUSDT": {
+  "family": "liquidation_cascade",
+  "flavor": 0.83,
+  "probs": {
+   "noise": 0.17,
+   "liquidation_cascade": 0.39,
+   "event_driven": 0.05,
+   "systemic": 0.01,
+   "unclear": 0.38
   },
   "date": "2026-12-31"
  },
@@ -64,9 +100,9 @@
   "flavor": 1.0,
   "probs": {
    "noise": 0.0,
-   "liquidation_cascade": 0.04,
-   "event_driven": 0.96,
-   "systemic": 0.0,
+   "liquidation_cascade": 0.02,
+   "event_driven": 0.97,
+   "systemic": 0.01,
    "unclear": 0.0
   },
   "date": "2026-12-31"

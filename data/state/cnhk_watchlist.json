@@ -13,16 +13,16 @@
    "name": "China Hongqiao Group Ltd",
    "pool": "CN_HK",
    "dd250": -58.2,
-   "px": 16.81999969482422,
-   "asof": "2026-12-30"
+   "px": 16.799999237060547,
+   "asof": "2026-12-31"
   },
   {
    "symbol": "XPEV",
    "key": "XPEV",
    "name": "小鹏汽车",
    "pool": "CN_ADR",
-   "dd250": -57.8,
-   "px": 9.15999984741211,
+   "dd250": -57.9,
+   "px": 9.149999618530273,
    "asof": "2026-12-30"
   },
   {
@@ -30,35 +30,8 @@
    "key": "WB",
    "name": "微博",
    "pool": "CN_ADR",
-   "dd250": -55.3,
-   "px": 5.014999866485596,
-   "asof": "2026-12-30"
-  },
-  {
-   "symbol": "1928.HK",
-   "key": "1928_HK",
-   "name": "Sands China Ltd",
-   "pool": "CN_HK",
-   "dd250": -53.9,
-   "px": 9.600000381469727,
-   "asof": "2026-12-30"
-  },
-  {
-   "symbol": "FUTU",
-   "key": "FUTU",
-   "name": "富途控股",
-   "pool": "CN_ADR",
-   "dd250": -53.8,
-   "px": 86.95999908447266,
-   "asof": "2026-12-30"
-  },
-  {
-   "symbol": "0968.HK",
-   "key": "0968_HK",
-   "name": "Xinyi Solar Holdings Ltd",
-   "pool": "CN_HK",
-   "dd250": -53.8,
-   "px": 1.7100000381469727,
+   "dd250": -55.6,
+   "px": 4.980000019073486,
    "asof": "2026-12-30"
   },
   {
@@ -66,36 +39,63 @@
    "key": "BABA",
    "name": "阿里巴巴",
    "pool": "CN_ADR",
-   "dd250": -53.7,
-   "px": 82.01000213623047,
+   "dd250": -54.0,
+   "px": 81.58000183105469,
    "asof": "2026-12-30"
+  },
+  {
+   "symbol": "FUTU",
+   "key": "FUTU",
+   "name": "富途控股",
+   "pool": "CN_ADR",
+   "dd250": -54.0,
+   "px": 86.61000061035156,
+   "asof": "2026-12-30"
+  },
+  {
+   "symbol": "0968.HK",
+   "key": "0968_HK",
+   "name": "Xinyi Solar Holdings Ltd",
+   "pool": "CN_HK",
+   "dd250": -53.6,
+   "px": 1.715000033378601,
+   "asof": "2026-12-31"
   },
   {
    "symbol": "9988.HK",
    "key": "9988_HK",
    "name": "Alibaba Group Holding Ltd",
    "pool": "CN_HK",
-   "dd250": -52.7,
-   "px": 82.0,
-   "asof": "2026-12-30"
+   "dd250": -53.4,
+   "px": 80.8499984741211,
+   "asof": "2026-12-31"
+  },
+  {
+   "symbol": "1928.HK",
+   "key": "1928_HK",
+   "name": "Sands China Ltd",
+   "pool": "CN_HK",
+   "dd250": -53.0,
+   "px": 9.385000228881836,
+   "asof": "2026-12-31"
   },
   {
    "symbol": "0981.HK",
    "key": "0981_HK",
    "name": "Semiconductor Manufacturing International Corp",
    "pool": "CN_HK",
-   "dd250": -52.6,
-   "px": 42.380001068115234,
-   "asof": "2026-12-30"
+   "dd250": -52.4,
+   "px": 42.58000183105469,
+   "asof": "2026-12-31"
   },
   {
    "symbol": "0285.HK",
    "key": "0285_HK",
    "name": "BYD Electronic International Co Ltd",
    "pool": "CN_HK",
-   "dd250": -50.8,
-   "px": 17.760000228881836,
-   "asof": "2026-12-30"
+   "dd250": -50.4,
+   "px": 17.8799991607666,
+   "asof": "2026-12-31"
   }
  ]
 }
