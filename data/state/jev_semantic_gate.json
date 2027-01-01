@@ -92,14 +92,14 @@
  },
  "FICO": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2027-01-01",
   "clear_streak": 0,
   "top_headline": "The Company Behind Your Credit Score Is 2026’s Worst S&P 500 Stock. It Still Turned $1,000 Into More Than $4,500 in a Decade"
  },
  "APTV": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.0,
   "date": "2027-01-01",
   "clear_streak": 0,
   "top_headline": "What to Expect From Aptiv’s Q4 2026 Earnings Report"
@@ -127,7 +127,7 @@
  },
  "SLV": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.0,
   "date": "2027-01-01",
   "clear_streak": 0,
   "top_headline": "SLV Dec 2026 38.000 put (SLV261231P00038000) Stock Price, News, Quote & History - Yahoo! Finance Canada"
@@ -162,7 +162,7 @@
  },
  "URA": {
   "veto": false,
-  "p": 0.02,
+  "p": 0.03,
   "date": "2027-01-01",
   "clear_streak": 0,
   "top_headline": "The Broadway Theater receives Rocky Mountain Power Foundation grant - WyomingNews.com"
@@ -239,14 +239,14 @@
  },
  "NIO": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2027-01-01",
   "clear_streak": 0,
   "top_headline": "NIO (NIO) Ties Up With Goodyear, Is The Stock Cheap Or Expensive?"
  },
  "TCOM": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.02,
   "date": "2027-01-01",
   "clear_streak": 0,
   "top_headline": "TCOM DEADLINE: SueWallSt Reminds Trip.com Group Limited Investors of Upcoming Securities Class Action Deadline - PR Newswire"
@@ -309,7 +309,7 @@
  },
  "BABA": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2027-01-01",
   "clear_streak": 0,
   "top_headline": "This Week In E-Commerce - Alibaba Faces Legal Challenges Amid Alleged Business Ties"
@@ -372,7 +372,7 @@
  },
  "GDS": {
   "veto": false,
-  "p": 0.1,
+  "p": 0.14,
   "date": "2027-01-01",
   "clear_streak": 0,
   "top_headline": "Ramsay Santé Discloses Repurchase of 913,104 CDIs for A$3,496,843.47 in Transactions Dated 21–30 December 2026 - TipRanks"
@@ -393,14 +393,14 @@
  },
  "FIS": {
   "veto": false,
-  "p": 0.0,
+  "p": 0.01,
   "date": "2027-01-01",
   "clear_streak": 0,
   "top_headline": "Stroem claims Garmisch-Partenkirchen victory as home fans celebrate Scharfenberg’s surprise podium - International Ski and Snowboard Federation (FIS)"
  },
  "CTVA": {
   "veto": false,
-  "p": 0.04,
+  "p": 0.03,
   "date": "2027-01-01",
   "clear_streak": 0,
   "top_headline": "Faruqi & Faruqi, LLP Urges Corteva, Inc. (NYSE: CTVA) Investors to Seek Counsel Before the February 22, 2027 Lead Plaintiff Deadline in the Securities Class Act"
@@ -491,7 +491,7 @@
  },
  "HE_F": {
   "veto": false,
-  "p": 0.01,
+  "p": 0.0,
   "date": "2027-01-01",
   "clear_streak": 0,
   "top_headline": "Live Cattle futures climb as year-end cash prices improve. - CME Group"

@@ -13732,7 +13732,12 @@
   "realized": {
    "fwd5_pct": 8.9,
    "fwd20_pct": -1.78,
-   "mae20_pct": -3.56
+   "mae20_pct": -3.56,
+   "atier": {
+    "pnl_pct": -8.9,
+    "exit": "X-STOP@24日",
+    "exit_bar": 24
+   }
   },
   "settled": false
  },
