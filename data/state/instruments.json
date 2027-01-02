@@ -195,9 +195,9 @@
   "name": "比特币",
   "cls": "crypto",
   "tier": "T1",
-  "asof": "2027-01-01",
-  "px": 48921.16015625,
-  "bars": 1097
+  "asof": "2027-01-02",
+  "px": 47314.71875,
+  "bars": 1096
  },
  {
   "symbol": "ETH-USD",
@@ -205,9 +205,9 @@
   "name": "以太坊",
   "cls": "crypto",
   "tier": "T1",
-  "asof": "2027-01-01",
-  "px": 1610.8900146484375,
-  "bars": 1097
+  "asof": "2027-01-02",
+  "px": 1545.8800048828125,
+  "bars": 1096
  },
  {
   "symbol": "CL=F",
@@ -770,16 +770,6 @@
   "bars": 753
  },
  {
-  "symbol": "CRWV",
-  "key": "CRWV",
-  "name": "CRWV",
-  "cls": "equity_single",
-  "tier": "T2",
-  "asof": "2026-12-31",
-  "px": 51.56999969482422,
-  "bars": 443
- },
- {
   "symbol": "ALB",
   "key": "ALB",
   "name": "ALB",
@@ -850,16 +840,6 @@
   "bars": 753
  },
  {
-  "symbol": "ALNY",
-  "key": "ALNY",
-  "name": "ALNY",
-  "cls": "equity_single",
-  "tier": "T2",
-  "asof": "2026-12-31",
-  "px": 170.5800018310547,
-  "bars": 753
- },
- {
   "symbol": "RDDT",
   "key": "RDDT",
   "name": "RDDT",
@@ -927,6 +907,26 @@
   "tier": "T2",
   "asof": "2026-12-31",
   "px": 111.04000091552734,
+  "bars": 753
+ },
+ {
+  "symbol": "LULU",
+  "key": "LULU",
+  "name": "LULU",
+  "cls": "equity_single",
+  "tier": "T2",
+  "asof": "2026-12-31",
+  "px": 98.66000366210938,
+  "bars": 753
+ },
+ {
+  "symbol": "CSGP",
+  "key": "CSGP",
+  "name": "CSGP",
+  "cls": "equity_single",
+  "tier": "T2",
+  "asof": "2026-12-31",
+  "px": 30.90999984741211,
   "bars": 753
  },
  {
